@@ -248,6 +248,46 @@
       "metin": "Sistem kartı ya da model kartı, bir modelin ne için tasarlandığını, nasıl değerlendirildiğini ve hangi sınırlamaları olduğunu açıklayan teknik belgedir. Model kartı fikri, modellerin kullanım amacını ve performansını standart biçimde belgeleme önerisi olarak ortaya çıktı; büyük laboratuvarlar bugün yeni modelleri genellikle benchmark sonuçlarını, kırmızı takım bulgularını, tehlikeli yetenek değerlendirmelerini ve uygulanan önlemleri içeren bir sistem kartıyla yayımlıyor.\n\nSistem kartları, şirketlerin kendi risk çerçevelerinde bir modelin hangi eşiğe ulaştığını da kamuya duyurduğu başlıca yerdir; bu yüzden araştırmacılar, gazeteciler ve düzenleyiciler tarafından yakından okunur. Belgeyi çoğu zaman modeli geliştiren şirket hazırladığı için içerdiği değerlendirmeler bağımsız denetimin yerini tutmaz.",
       "eslesme": "sistem kart|system card|model kart|model card",
       "ilgili": ["kirmizi-takim", "benchmark", "sorumlu-olcekleme-politikasi"]
+    },
+    {
+      "slug": "perplexity",
+      "terim": "Perplexity (şaşkınlık ölçüsü)",
+      "kisa": "Bir dil modelinin metni ne kadar iyi tahmin ettiğini ölçen değer; düşük perplexity, modelin sonraki token'ı daha isabetli öngördüğünü gösterir.",
+      "metin": "Perplexity, bir dil modelinin bir metindeki her token'a verdiği olasılıklardan hesaplanır: token başına ortalama negatif log-olasılığın üstel değeridir. Sezgisel olarak modelin her adımda ortalama kaç seçenek arasında \"kararsız kaldığını\" anlatır; en düşük olası değer 1'dir ve değer küçüldükçe model metni daha isabetli öngörür. Dil modellerinin ön eğitimi doğrudan bu tahmin hatasını küçültmeye dayandığı için perplexity, eğitim sürecini izlemenin en temel ölçülerinden biridir.\n\nPerplexity değerleri yalnızca aynı tokenizer ve aynı değerlendirme metni kullanıldığında doğrudan karşılaştırılabilir; bu yüzden araştırmacılar bazen bayt ya da karakter başına bit gibi normalize edilmiş ölçekler kullanır ve farklı kaynaklardaki sayılar aynı ölçeği kullanmayabilir. Düşük perplexity genellikle daha güçlü bir dil modeline işaret etse de talimat izleme, akıl yürütme ya da güvenli davranış gibi özellikleri tek başına ölçmez; bu nedenle benchmark'larla birlikte kullanılır. Kasım 2026'da OpenAI'ın baş bilimcisi Jakub Pachocki, perplexity'nin genel yeteneğin ortak ölçüsü ve sektör çapında bir güvenlik eşiği olarak kullanılmasını önerdi.",
+      "eslesme": "perplexity(?:'(?:nin|yi|si|ye))? (?:değer|eşi|skor|ölçü|metri)|\"perplexity\"|perplexity'(?:nin|yi) \\(|perplexity adında|şaşkınlık (?:ölçü|değer)",
+      "ilgili": ["benchmark", "on-egitim", "token", "openai"]
+    },
+    {
+      "slug": "sifir-veri-saklama",
+      "terim": "Sıfır veri saklama (ZDR)",
+      "kisa": "Bir AI sağlayıcısının istem ve yanıtları isteği işledikten sonra saklamamayı ve eğitimde kullanmamayı taahhüt ettiği hizmet koşulu.",
+      "metin": "Sıfır veri saklama (zero data retention, ZDR), kurumsal müşterilerin modellere gönderdiği istemlerin ve modelin ürettiği yanıtların sağlayıcının sistemlerinde kalıcı olarak tutulmamasını öngören bir sözleşme ya da hizmet seçeneğidir. Veriler yalnızca isteği işlemek için kullanılır; kötüye kullanım incelemesi, hata ayıklama ya da model eğitimi amacıyla saklanmaz. Sağlık, finans ve hukuk gibi gizlilik yükümlülüğü yüksek sektörler büyük dil modellerini çoğu zaman bu koşulla kullanır.\n\nZDR teknik bir kanıt değil, bir taahhüttür: müşteri verisinin gerçekten silindiğini genellikle doğrudan denetleyemez; sağlayıcının sözleşmesine, beyanına ve denetim raporlarına güvenir. Kayıt tutulmaması kötüye kullanım izlemesini zorlaştırdığı için sağlayıcılar bazı modellerde ZDR'yi sınırlayabilir ya da izlemeyi müşterinin kendi altyapısına taşıyan çözümler sunabilir. Kasım 2026'da OpenRouter'ın, istem çaldığı belirlenen sağlayıcıların ardından 125 uç noktayı ZDR etiketinden çıkarması, bu güvenin nasıl sınanabileceğini gösterdi.",
+      "eslesme": "sıfır veri saklama|zero data retention|ZDR(?![a-zçğıöşü])",
+      "ilgili": ["cikarim", "anthropic", "sifirinci-gun-acigi"]
+    },
+    {
+      "slug": "sifirinci-gun-acigi",
+      "terim": "Sıfırıncı gün açığı (zero-day)",
+      "kisa": "Yazılım üreticisinin henüz bilmediği ya da yamasını yayımlamadığı, bu yüzden savunanlara hazırlık için hiç süre tanımayan güvenlik açığı.",
+      "metin": "Sıfırıncı gün (zero-day) açığı, keşfedildiği ya da kullanılmaya başlandığı anda üreticinin bir düzeltmesi bulunmayan güvenlik zaafıdır; adı, savunma tarafının açığı kapatmak için \"sıfır gün\" süreye sahip olmasından gelir. Bu açığı kullanan saldırı koduna sıfırıncı gün istismarı denir. Yama yayımlandıktan sonra açık bilinen bir açığa dönüşür, ancak sistemler güncellenene kadar risk sürer.\n\nSıfırıncı gün açıklarını bulmak geleneksel olarak uzman araştırmacıların uzun emeğini gerektirir; bu yüzden hem hata ödül programlarında hem de karaborsada yüksek fiyatlarla alınıp satılırlar. Yapay zekâ modelleri ve ajanlar kodu tarayıp açık bulmayı ve istismar yazmayı hızlandırdıkça açığın keşfi ile kötüye kullanımı arasındaki süre kısalıyor; büyük laboratuvarların siber güvenlik yetenek değerlendirmeleri de büyük ölçüde bu yeteneği ölçer.",
+      "eslesme": "sıfırıncı gün|zero[- ]?day|0-day",
+      "ilgili": ["yapay-zeka-ajani", "kirmizi-takim", "amazon"]
+    },
+    {
+      "slug": "niceleme",
+      "terim": "Niceleme (quantization)",
+      "kisa": "Model ağırlıklarını ve hesaplamalarını daha az bitle temsil ederek bellek ihtiyacını ve çıkarım maliyetini düşüren sıkıştırma yöntemi.",
+      "metin": "Niceleme, eğitim sırasında genellikle 16 ya da 32 bitlik kayan noktalı sayılarla tutulan model ağırlıklarının 8, 4 hatta daha az bitlik biçimlere dönüştürülmesidir. 16 bitten 4 bite geçmek ağırlıkların kapladığı belleği yaklaşık dörtte birine indirir; böylece büyük modeller daha az GPU'ya ya da tek bir iş istasyonuna sığabilir ve token üretimi hızlanabilir. Yöntem eğitim bittikten sonra uygulanabileceği gibi, modelin düşük hassasiyete eğitim sırasında uyum sağladığı niceleme farkındalıklı eğitimle de yapılabilir.\n\nBit sayısı azaldıkça her ağırlık daha kaba temsil edildiği için doğruluk kaybı riski artar; iyi niceleme yöntemleri bu kaybı ölçekleme katsayıları ve ağırlıkları gruplama gibi tekniklerle sınırlamaya çalışır. Çip üreticileri de FP8 ve FP4 gibi düşük hassasiyetli sayı biçimlerini doğrudan destekleyen donanımlar tasarlıyor. Uç örnekler arasında ağırlıkları yalnızca üç değerle (-1, 0, +1) temsil eden üçlü (ternary) modeller bulunur.",
+      "eslesme": "nicele|kuantiz|quantiz|[248]-bit|ternary|NVFP4|MXFP4",
+      "ilgili": ["parametre", "cikarim", "yapay-zeka-hizlandiricisi", "acik-agirlikli-model"]
+    },
+    {
+      "slug": "yorumlanabilirlik",
+      "terim": "Yorumlanabilirlik (interpretability)",
+      "kisa": "Bir yapay zekâ modelinin hangi iç temsiller ve mekanizmalarla belirli bir çıktıya ulaştığını anlamaya çalışan araştırma alanı.",
+      "metin": "Yorumlanabilirlik, büyük ölçüde \"kara kutu\" gibi çalışan sinir ağlarının kararlarını insanların anlayabileceği biçimde açıklamayı hedefler. Mekanistik yorumlanabilirlik adı verilen yaklaşım bunu modelin iç hesaplamasını tersine mühendislikle çözerek yapar: tek tek nöronların, katmanlar arasındaki bağlantıların ya da modelin kavramları temsil ettiği yönlerin (özelliklerin) neyi kodladığını inceler. Tek bir nöronun çoğu zaman birbiriyle ilgisiz birden fazla kavrama tepki vermesi, seyrek otokodlayıcılar gibi araçların geliştirilmesine yol açtı.\n\nAlan yapay zekâ güvenliği açısından önemlidir: aldatıcı davranış, ödül hilesi ya da gizli hedefler gibi sorunları yalnızca modelin dışarıdan görülen çıktılarına bakarak değil, iç işleyişine bakarak tespit etmeyi vaat eder. Ancak günümüz yöntemleri modellerin yalnızca bir kısmını açıklayabiliyor ve bulguların ne kadar eksiksiz olduğu tartışmalı; bu yüzden yorumlanabilirlik, davranış değerlendirmelerinin ve kırmızı takım çalışmalarının yerine değil yanında kullanılıyor.",
+      "eslesme": "yorumlanabilir|interpretab",
+      "ilgili": ["odul-hilesi", "kirmizi-takim", "sandbagging", "anthropic"]
     }
   ]
 }
