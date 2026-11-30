@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25T23:12:00+03:00",
+  "updated": "2026-11-30T03:55:00+03:00",
   "goal": {
     "daily_downloads": 300,
     "regular_listeners": 500,
@@ -142,6 +142,16 @@
       },
       "site_visits": 9,
       "youtube_views": 9
+    },
+    {
+      "date": "2026-11-29",
+      "downloads": 48,
+      "by_app": {
+        "GitHub (ham)": 539,
+        "OP3 (4-27 Kas toplam, Apple Podcasts %89, LinkedIn %11)": 59
+      },
+      "site_visits": null,
+      "youtube_views": null
     }
   ],
   "followers": [
@@ -273,9 +283,18 @@
     },
     {
       "date": "2026-11-29",
-      "spotify": null,
+      "spotify": 6,
       "apple": null,
       "youtube": 10,
+      "linkedin": 0,
+      "x": 0,
+      "instagram": 1
+    },
+    {
+      "date": "2026-11-30",
+      "spotify": null,
+      "apple": null,
+      "youtube": 11,
       "linkedin": null,
       "x": null,
       "instagram": null
@@ -411,9 +430,16 @@
     {
       "date": "2026-11-25",
       "title": "25 Kasım: GPT-6'nın protein tasarımı, Claude'un VP ≠ VNP ispatı, çip hisselerinde düşüş",
-      "downloads_7d": null,
-      "youtube_views": 3,
-      "shorts_views": 6
+      "downloads_7d": 7,
+      "youtube_views": 5,
+      "shorts_views": 10
+    },
+    {
+      "date": "2026-11-26",
+      "title": "26 Kasım: OpenAI'ın 9/4 iddiası, laboratuvarlarda güvenlik kaygısı, Anthropic'in Siren testi",
+      "downloads_7d": 3,
+      "youtube_views": 1,
+      "shorts_views": 21
     }
   ],
   "ads": [],
@@ -421,44 +447,44 @@
     {
       "name": "Yayın ajanı",
       "schedule": "Her gün 06:52",
-      "last_run": "2026-11-25T06:57:24+03:00",
-      "status": "ok",
-      "note": "25 Kasım bölümü feed.xml'de 06:57'de yayımlandı (release 06:57)."
+      "last_run": "2026-11-26T06:55:46+03:00",
+      "status": "bad",
+      "note": "Son bölüm 26 Kasım'da yayımlandı; 27, 28 ve 29 Kasım için release, transkript ve YouTube videosu yok."
     },
     {
       "name": "Transkript + görseller (Actions)",
       "schedule": "Yayından sonra",
-      "last_run": "2026-11-25T07:10:00+03:00",
-      "status": "ok",
-      "note": "25 Kasım transkripti depoda (episodes/2026-11-25); release'te audiogram.mp4 ve quote.png var."
+      "last_run": "2026-11-26T07:36:58+03:00",
+      "status": "warn",
+      "note": "Son transkript ve klip 26 Kasım; yeni bölüm olmadığı için 27-29 Kasım üretilmedi."
     },
     {
       "name": "İçerik ajanı",
       "schedule": "Her gün 07:36",
-      "last_run": "2026-11-25T07:37:00+03:00",
-      "status": "ok",
-      "note": "Onay kuyruğunda 25 Kasım X akşam maddesi işaretli; Instagram ve Shorts metinleri onaylı, arşivde."
+      "last_run": "2026-11-26T07:37:00+03:00",
+      "status": "warn",
+      "note": "Onay kuyruğu dokümanı okunamadı; yeni bölüm olmadığından 27-29 Kasım içeriği beklenmiyor, son LinkedIn gönderisi 26 Kasım."
     },
     {
       "name": "Dağıtım sabah (LinkedIn + X)",
       "schedule": "Her gün 08:41",
-      "last_run": "2026-11-25T08:41:00+03:00",
-      "status": "ok",
-      "note": "LinkedIn ve X thread arşivde (@halimizpodcast); X akşam maddesi Bugün altında bekliyor."
+      "last_run": "2026-11-26T08:41:00+03:00",
+      "status": "warn",
+      "note": "LinkedIn'de son gönderi 26 Kasım bölümüne ait; 27-29 Kasım için paylaşım görünmüyor."
     },
     {
       "name": "Dağıtım öğlen (Shorts + Reels)",
       "schedule": "Her gün 12:37",
-      "last_run": "2026-11-25T12:37:00+03:00",
-      "status": "ok",
-      "note": "25 Kasım için YouTube Shorts ve Instagram Reels linkleri arşivde."
+      "last_run": "2026-11-26T12:37:00+03:00",
+      "status": "warn",
+      "note": "Son Shorts (Siren testi) 26 Kasım bölümüne ait; sonrası için yeni Shorts yok."
     },
     {
       "name": "Ölçüm ajanı",
       "schedule": "Her gün 23:07",
-      "last_run": "2026-11-25T23:12:00+03:00",
+      "last_run": "2026-11-30T03:55:00+03:00",
       "status": "warn",
-      "note": "GitHub, OP3 (veri 24 Kasım'a kadar), Spotify, LinkedIn, X, Instagram, YouTube Studio ve Cloudflare alındı; Apple Podcasts Connect giriş istiyor (boş), reklam kampanyası yok; YouTube abone alanı iş akışında; push 23:40 runner'da."
+      "note": "GitHub, OP3 (veri 27 Kasım'a kadar), Spotify, LinkedIn, X, Instagram, YouTube Studio alındı; Apple Podcasts Connect ve Cloudflare giriş istiyor (boş); reklam yok; YouTube abone alanı iş akışında."
     },
     {
       "name": "Haftalık rapor + reklam önerisi",
