@@ -53,11 +53,12 @@
       "allowedVersions": "<3.15"
     },
     {
-      "description": "Majors never automerge: one grouped PR reviewed by the owning dev + devops, ADR if behaviour changes.",
+      "description": "Majors automerge on green CI, one PR per update (company#900).",
       "matchUpdateTypes": ["major"],
-      "automerge": false,
-      "groupName": "major dependency updates",
-      "labels": ["infra", "decision"]
+      "automerge": true,
+      "automergeType": "pr",
+      "automergeStrategy": "squash",
+      "labels": ["infra"]
     },
     {
       "description": "Group GitHub Actions bumps into one PR.",
