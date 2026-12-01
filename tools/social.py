@@ -4,10 +4,13 @@
 Usage:
   python3 tools/social.py --date 2026-11-04 [--audio file.mp3] [--out build/social]
 
-Reads episodes/<date>/clip.json when present:
-  {"start": 31.5, "duration": 60, "quote": "…", "quote_time": "03:12"}
+Reads episodes/<date>/clip.json (or the file given by --clip) when present:
+  {"start": 31.5, "duration": 60, "quote": "…", "quote_time": "03:12", "hook": "…", "topic": "…"}
 otherwise clips 60 s from 30 s in (after the welcome line) and quotes the summary.
-Subtitles come from episodes/<date>/transcript.json when it exists.
+Captions come from episodes/<date>/transcript.json (+ words.json) when they exist.
+
+The clip is drawn by tools/reel.py (ADR 0002). If that raises, the static audiogram below
+(`legacy_audiogram`) is rendered; if that fails too, this script exits non-zero.
 
 Outputs (in --out/<date>/): audiogram.mp4 (1080x1920, H.264/AAC), quote.png (1080x1350),
 clip.txt (what was used). Needs ffmpeg and Pillow. Same look as the cover: dark
@@ -15,15 +18,17 @@ background #0e1117, cream text #f3efe6, amber accent #f59e0b, Inter type.
 """
 import argparse
 import json
+import shutil
 import subprocess
+import sys
 import textwrap
-from datetime import datetime
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reel  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 BG, INK, MUTED, ACCENT = "#0e1117", "#f3efe6", "#9aa0ad", "#f59e0b"
-TR_MONTHS = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz",
-             "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
 FONT_CANDIDATES = {
     "bold": ["/usr/share/fonts/truetype/inter/Inter-Bold.ttf", "/usr/share/fonts/opentype/inter/Inter-Bold.otf",
              "/usr/share/fonts/truetype/inter/Inter-ExtraBold.ttf", "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf",
@@ -41,9 +46,7 @@ def font(kind):
     raise SystemExit("no usable font found; install fonts-inter or fonts-dejavu")
 
 
-def tr_date(iso):
-    d = datetime.fromisoformat(iso)
-    return f"{d.day} {TR_MONTHS[d.month - 1]} {d.year}"
+tr_date = reel.tr_date
 
 
 def load_episode(date):
@@ -54,11 +57,14 @@ def load_episode(date):
     return ep
 
 
-def clip_spec(date, ep):
-    spec = {"start": 30.0, "duration": 60.0, "quote": ep["summary"], "quote_time": ""}
-    p = ROOT / "episodes" / date / "clip.json"
-    if p.exists():
-        spec.update(json.loads(p.read_text(encoding="utf-8")))
+def clip_spec(date, ep, clip_file=None):
+    """Validated clip spec (reel.parse_clip); a bad or missing clip.json never fails."""
+    p = Path(clip_file) if clip_file else ROOT / "episodes" / date / "clip.json"
+    raw = p.read_text(encoding="utf-8") if p.exists() else None
+    tr = ROOT / "episodes" / date / "transcript.json"
+    doc = json.loads(tr.read_text(encoding="utf-8")) if tr.exists() else {}
+    spec = reel.parse_clip(raw, ep["title"], doc.get("duration"), doc.get("segments", []))
+    spec["quote"] = spec["quote"] or ep["summary"]
     return spec
 
 
@@ -80,7 +86,7 @@ def esc(s):
     return s.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’").replace("%", "\\%").replace(",", "\\,")
 
 
-def audiogram(ep, audio, spec, segs, out, workdir):
+def legacy_audiogram(ep, audio, spec, segs, out, workdir):
     start, dur = float(spec["start"]), float(spec["duration"])
     cover = ROOT / "assets" / "cover.jpg"
     bold, regular = font("bold"), font("regular")
@@ -143,11 +149,35 @@ def quote_card(ep, spec, out):
     im.save(out, "PNG", optimize=True)
 
 
+def load_json(path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+    except ValueError:
+        return None
+
+
+def render_clip(ep, audio, spec, out, work, renderers=None):
+    """Degrade ladder (ADR 0002): reel renderers in order, then the legacy audiogram.
+    Returns the name of the renderer that produced `out`; raises if even the legacy one fails."""
+    d = ROOT / "episodes" / ep["date"]
+    tr, words = load_json(d / "transcript.json") or {}, load_json(d / "words.json")
+    import seo
+    for name, fn in (renderers if renderers is not None else [("A", reel.render)]):
+        try:
+            fn(ep, audio, spec, tr.get("segments", []), words, out, work, seo.fix_text)
+            return name
+        except Exception as e:  # noqa: BLE001 - any failure degrades to the next renderer
+            print(f"social: renderer {name} failed ({type(e).__name__}: {e}); degrading")
+    legacy_audiogram(ep, audio, spec, segments(ep["date"], spec["start"], spec["duration"]), out, work)
+    return "legacy"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", required=True)
     ap.add_argument("--audio")
     ap.add_argument("--out", default=str(ROOT / "build" / "social"))
+    ap.add_argument("--clip", help="read this clip.json instead of episodes/<date>/clip.json (local checks)")
     a = ap.parse_args()
     ep = load_episode(a.date)
     audio = Path(a.audio) if a.audio else Path("/tmp") / f"halimiz-{a.date}.mp3"
@@ -155,19 +185,21 @@ def main():
         import transcribe
         print(f"fetching {ep['audio_url']}")
         transcribe.fetch(ep["audio_url"], audio)
-    spec = clip_spec(a.date, ep)
+    spec = clip_spec(a.date, ep, a.clip)
     segs = segments(a.date, spec["start"], spec["duration"])
     out = Path(a.out) / a.date
     out.mkdir(parents=True, exist_ok=True)
     work = out / "work"
     work.mkdir(exist_ok=True)
-    audiogram(ep, audio, spec, segs, out / "audiogram.mp4", work)
+    try:
+        used = render_clip(ep, audio, spec, out / "audiogram.mp4", work)
+    except Exception as e:  # noqa: BLE001
+        print(f"social: no audiogram could be rendered ({type(e).__name__}: {e})", file=sys.stderr)
+        raise SystemExit(1)
     quote_card(ep, spec, out / "quote.png")
-    (out / "clip.txt").write_text(json.dumps({**spec, "subtitled_segments": len(segs)}, ensure_ascii=False, indent=2),
-                                  encoding="utf-8")
-    for f in work.iterdir():
-        f.unlink()
-    work.rmdir()
+    (out / "clip.txt").write_text(json.dumps({**spec, "renderer": used, "subtitled_segments": len(segs)},
+                                             ensure_ascii=False, indent=2), encoding="utf-8")
+    shutil.rmtree(work, ignore_errors=True)
     print(f"wrote {out / 'audiogram.mp4'} and {out / 'quote.png'} ({len(segs)} subtitle segments)")
 
 
