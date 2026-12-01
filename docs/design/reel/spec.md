@@ -65,7 +65,7 @@ All options need a caption correction source (see "Caption text" below).
 
 ```json
 {"start": 94.5, "duration": 60, "quote": "…",
- "hook": "Anthropic frene bastı: en az 6 hafta",
+ "hook": "Anthropic frene bastı: 6 hafta",
  "topic": "Anthropic’in eğitim molası",
  "beats": [
    {"at": 107.6, "kind": "number", "value": "6 hafta", "label": "Ön eğitim ertelendi", "icon": "pause"},

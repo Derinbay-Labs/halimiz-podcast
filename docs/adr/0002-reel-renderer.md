@@ -87,9 +87,11 @@ no clip.
 2. For a name that appears for the first time today, içerik may add
    `"captions": [{"at": <segment start>, "text": "<corrected text>"}]` to `clip.json`.
    - `at` is snapped like a beat `at`.
-   - An override is accepted only if the segment lies inside the clip window and
-     `difflib.SequenceMatcher(casefold(glossary text), casefold(override)).ratio() ≥ 0.75`.
-     This lets the override fix spelling but not rewrite the segment.
+   - An override is accepted only if the segment lies inside the clip window and a `difflib`
+     token diff against the glossary text changes at most `max(2, 25%)` of the segment's
+     tokens. This lets the override fix names but not rewrite the segment. Measured on the
+     2026-12-01 segments: the three real fixes change 1/5, 3/13 and 1/16 tokens, so all pass.
+     A character-ratio rule was rejected because it penalises short segments.
    - A rejected override is logged and the segment keeps its glossary text.
 3. Corrected tokens are mapped onto Whisper's words with a `difflib` token diff. A replaced span
    takes the time span of the words it replaces, split in proportion to character count.
@@ -128,13 +130,19 @@ no clip.
 `next` is C-only and is not part of this contract. Every field is validated on its own. An
 invalid field falls back to its default and is logged. The file is never fatal.
 
+The spec's character limits (`hook` 32, `topic` 28, `value` 12, `label` 44, `tag` 12) are the
+prompt's target, not a reject rule, because overshooting a limit is the likeliest daily LLM
+error. The renderer shrinks the font to a floor and rejects a text field only when it still
+does not fit its box: the hook at 88 px in 3 lines, `topic` and `value` in 1 line, `label` in
+2 lines. It never truncates.
+
 | Field | Rule | When missing or invalid |
 |---|---|---|
 | file | parse error or not an object | defaults for every field (spec §5, "No `clip.json`") |
 | `start` | number, clamped to [0, episode duration − `duration`] | 30 |
 | `duration` | number, clamped to 45–60 | 60 |
-| `hook` | string ≤ 32 characters | A: the episode title shortened to 32; B: the first beat is the hook |
-| `topic` | string ≤ 28 characters | `hook`; with neither, B renders as A |
+| `hook` | string; fits its box (see below) | A: the episode title shortened to 32; B: the first beat is the hook |
+| `topic` | string; fits one line | `hook`; with neither, B renders as A |
 | `beats[]` | 2–4 items, with spec §4's rules: `kind`, the lengths of `value`/`label`/`tag`, ≥ 6 s apart, shown 3.5 s, never after `duration − 3`, unknown `icon` → no icon | an invalid beat is dropped and logged; < 2 valid beats → A |
 | `captions[]` | as above | the item is dropped and the glossary text is kept |
 
@@ -181,10 +189,13 @@ apart.
   standard library, so it runs in `tests.yml`.
 - A render smoke test is skipped unless Pillow and ffmpeg are present. It asserts 1080×1920,
   30 fps and the duration.
-- Each renderer slice is verified with `workflow_dispatch` of `transcribe.yml` on yesterday's
-  date. That re-uploads yesterday's release assets. Distribution posts only today's date, so
-  nothing is posted. The check records the render time and frame-checks the result against the
-  acceptance bounds.
+- Before merge, each renderer slice is checked locally:
+  `python3 tools/social.py --date <recent date> --clip <scratch clip.json>`, where `--clip` is a
+  new flag that reads a file outside `episodes/`. The check runs on a real episode and its
+  committed transcript, and the frames are checked against the acceptance bounds.
+- After merge, `transcribe.yml` (which checks out `master`) is dispatched for yesterday's date.
+  That re-uploads yesterday's release assets. Distribution posts only today's date, so nothing
+  is posted. The check records the runner's render time and the font file the log names.
 - Review rejects any Node or Chromium dependency and any new pip package in `transcribe.yml`.
 
 ## Pros and cons of the options
@@ -198,8 +209,8 @@ apart.
   starts.
 - **3 (clip window at render):** good, because the publish path does not slow down; bad,
   because re-transcribing gives different segments and text than the ones beats snap to, and
-  aligning the existing text needs faster-whisper's private `align` or a new aligner such as
-  torch or whisperX.
+  aligning the existing text appears to need either faster-whisper internals (unverified in
+  1.2.1) or a new aligner such as whisperX with torch.
 
 ### Caption correction
 - **4:** good, because today's new names are fixed where they are most visible and the
@@ -207,8 +218,8 @@ apart.
 - **5:** good, because it is deterministic and also fixes the site; bad, because it is reactive,
   so a new name shows wrong on day one, and a daily LLM edit of regexes could break the build.
 - **6:** good, because it fixes the source; bad, because it changes the whole transcript in ways
-  we cannot verify, has a hallucination risk, and `initial_prompt` affects only the first window
-  when `condition_on_previous_text=False`. It is worth a later trial, outside #66.
+  we cannot verify, has a hallucination risk, and `initial_prompt` probably affects only the first
+  window when `condition_on_previous_text=False` (unverified). It is worth a later trial, outside #66.
 
 ### Renderer
 - **7:** good, because it uses one text engine, an exact pill and underline, no new
@@ -239,17 +250,22 @@ order):
    - Files: `tools/reel.py` (contract parsing, captions, phrase chunks, states, A drawing,
      ffmpeg), `tools/social.py` (calls reel, `legacy_audiogram`, never fatal on `clip.json`),
      `.github/workflows/transcribe.yml` (per-date error isolation, `tools/reel.py` in `paths`)
-     and `tests/test_reel.py`.
-   - Verify with a dispatch on yesterday's date against the acceptance bounds.
+     and `tests/test_reel.py`. `social.py` also gets the `--clip` flag.
+   - Verify with the local smoke render before merge and the dispatch after merge
+     (Confirmation).
 3. **B layer.**
    - Files: `tools/reel.py` (beats validation and snapping, the topic card, beat cards with
      pop-in and exit, the recap end card, the `captions` override), `assets/reel/icons/*.png`
      (12 glyphs, no third-party marks) and `tests/test_reel.py`.
-   - Verify with a dispatch on yesterday's date, using a hand-written `clip.json` with three
-     beats.
+   - Verify before merge with a local render from a scratch `clip.json` with three beats,
+     passed with `--clip`, never committed to `episodes/`. The first production B clip comes
+     from slice 4.
 4. **İçerik prompt.**
    - Files: `agents/icerik.md` step 4 (`hook`, `topic`, `beats`, `captions`, a duration of
      45–60, `at` from `transcript.json`) and `agents/routines.json` if needed.
+   - İçerik writes `clip.json` every day, including the default start. Step 5's single commit
+     always includes it, because today it is written only when the start is not 30 s, and on
+     those days the clip would always render as A.
    - Apply it to the live cloud routine with `RemoteTrigger update`, sending the full
      `session_context` and ccr.
    - Verify with `python tools/check_routines.py <list dump>`, then the next day's clip.
