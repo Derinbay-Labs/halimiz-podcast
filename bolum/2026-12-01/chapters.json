@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Giriş"
+  },
+  {
+   "startTime": 99,
+   "title": "Anthropic bir sonraki modelin ön eğitimini erteledi; Amodei \"hız sınırı\" yasası istiyor",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-01/#anthropic-bir-sonraki-modelin-on-egitimini"
+  },
+  {
+   "startTime": 170,
+   "title": "OpenAI süper zekâya \"değişen sınırlar\" önerdi, Eylül'den beri süren eğitim duraklamasını doğruladı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-01/#openai-super-zekaya-degisen-sinirlar-onerdi"
+  },
+  {
+   "startTime": 319,
+   "title": "Güncelleme – Kriptografi bulgusu açıklandı: teorik bir kuantum saldırısı, bugünkü şifreleme güvende",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-01/#guncelleme-kriptografi-bulgusu-aciklandi-teorik"
+  },
+  {
+   "startTime": 424,
+   "title": "Nvidia ihracat uyumunu sıkılaştırdı; Huang bugün Kongre'de",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-01/#nvidia-ihracat-uyumunu-sikilastirdi-huang-bugun"
+  },
+  {
+   "startTime": 525,
+   "title": "Cursor artık Grok Build",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-01/#cursor-artik-grok-build"
+  },
+  {
+   "startTime": 555,
+   "title": "Amazon Trainium'u dışarıya satmaya hazırlanıyor; AWS Quick'e ofis araçları geliyor",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-01/#amazon-trainium-u-disariya-satmaya-hazirlaniyor"
+  },
+  {
+   "startTime": 594,
+   "title": "Nuvacore, ajan çağı için CPU geliştirmek üzere 2,2 milyar $ değerlemeyle 200 milyon $'ı aşkın yatırım aldı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-01/#nuvacore-ajan-cagi-icin-cpu-gelistirmek-uzere-2"
+  },
+  {
+   "startTime": 660,
+   "title": "Mistral'dan açık çok modlu gömme modeli \"Clipstral\"",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-01/#mistral-dan-acik-cok-modlu-gomme-modeli"
+  }
+ ]
+}

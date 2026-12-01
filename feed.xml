@@ -56,6 +56,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://halimiz.derinbay.com/assets/cover.jpg"/>
+<podcast:transcript url="https://halimiz.derinbay.com/bolum/2026-12-01/transkript.srt" type="application/x-subrip" language="tr"/>
+<podcast:chapters url="https://halimiz.derinbay.com/bolum/2026-12-01/chapters.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>30 Kasım: Kriptografi atılımı işaretleri, Kara Cuma'da AI ajanları, Huang Kongre'de</title>
