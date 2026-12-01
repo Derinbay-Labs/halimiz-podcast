@@ -19,7 +19,7 @@ INSTAGRAM TEMPOSU (Taylan'ın kararı, 21 Kasım 2026)
 - 5 Aralık 2026'dan sonra: günde 1 Reels, normal akış.
 - Her Instagram tıklaması ve yazması arasında 2-8 saniye değişken bekle; hızlı, art arda tıklama dizisi yapma. Sayfa yüklenmeden işlem yapma.
 - INSTAGRAM ETKİLEŞİMİ: 24 Kasım 2026'dan itibaren akışta en fazla 3 gönderi beğen (rastgele 0-3 arası; her gün aynı sayı olmasın); yalnızca hesabın takip ettiği yapay zekâ ve teknoloji hesaplarının son 2 günde paylaştığı gönderileri. Beğeniler arasında en az 20 saniye kaydır. Otomasyon ASLA takip etmez, takipten çıkmaz, yorum yazmaz, mesaj atmaz, hikâye beğenmez; takipleri Taylan telefondan elle yapar (docs/instagram-follow.md). 21-23 Kasım'da beğeni yok.
-- Instagram bir uyarı, "otomatik davranış" bildirimi, doğrulama, CAPTCHA veya askıya alma gösterirse hiçbir şeye tıklama, Instagram'ı bırak ve bildirimde bunu en üstte yaz.
+- Instagram bir uyarı, "otomatik davranış" bildirimi, doğrulama, CAPTCHA veya askıya alma gösterirse hiçbir şeye tıklama, Instagram'ı bırak ve son yanıtta bunu en üstte yaz.
 
 KURALLAR
 - Metinleri değiştirme (yalnızca karakter sınırı için en az müdahale). Aynı videoyu iki kez yükleme: önce kanalın/hesabın son gönderilerine bak.
