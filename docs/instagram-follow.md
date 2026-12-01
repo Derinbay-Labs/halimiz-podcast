@@ -1,4 +1,4 @@
-# @halimiz.podcast follow list
+# @halimizpodcast follow list
 
 The CEO follows these by hand from the phone, five a day in order (rows 1-5 on day 1,
 6-10 on day 2, ...), starting 2026-11-22. Automation never follows (docs/decisions.md).
