@@ -264,6 +264,17 @@
     "pub_date": "2026-11-26T06:55:06+03:00"
   },
   {
+    "date": "2026-11-27",
+    "title": "27 Kasım: Nvidia'nın Asya sevkiyatı durdu, SAP'de 10.000 kişilik kesinti, uzayda veri merkezi",
+    "summary": "Yeni ABD ihracat kuralı sonrası Nvidia'nın Güneydoğu Asya'ya AI sunucu sevkiyatını durdurduğu bildirilirken SAP yapay zekâ dönüşümü için en az 10.000 kişilik işten çıkarmayı değerlendiriyor; FCC ise SpaceX'in 1 milyon uydudan oluşan yörünge veri merkezi ağına onay verdi.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-11-27/halimiz-2026-11-27.mp3",
+    "audio_bytes": 9998520,
+    "duration_seconds": 833.1,
+    "guid": "halimiz-2026-11-27",
+    "notes_md": "episodes/2026-11-27/notes.md",
+    "pub_date": "2026-11-27T07:00:00+03:00"
+  },
+  {
     "date": "2026-11-30",
     "title": "30 Kasım: Kriptografi atılımı işaretleri, Kara Cuma'da AI ajanları, Huang Kongre'de",
     "summary": "AI laboratuvarlarının kriptografide teorik bir engeli aştığı yönündeki işaretler güçlenirken AI alışveriş ajanları Kara Cuma'da rekor kırdı; Jensen Huang ise bu hafta Kongre'nin karşısına çıkıyor.",
