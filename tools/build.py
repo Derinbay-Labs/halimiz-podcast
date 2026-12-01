@@ -124,13 +124,19 @@ def notes_html(ep):
 # ---------- feed ----------
 
 # YouTube trims an RSS-ingested description past 5,000 characters; stay well under it,
-# measured on the HTML string so the plain-text count is lower still (issue #40).
+# measured in UTF-8 bytes of the HTML string so every count YouTube might use is lower
+# still (issues #40, #69). YouTube reads <content:encoded>, so the item carries this fitted
+# text there too; the full notes stay on the episode page.
 DESCRIPTION_CAP = 4800
 NOTES_DROPPED = "<p>Tüm notlar bölüm sayfasında.</p>"
 
 
+def size(text):
+    return len(text.encode("utf-8"))
+
+
 def fit_description(head, notes, tail, cap=DESCRIPTION_CAP):
-    """head + as many whole show-note blocks as fit + tail, at most `cap` characters.
+    """head + as many whole show-note blocks as fit + tail, at most `cap` UTF-8 bytes.
 
     `notes` is md_to_html output: one block (<p>, <h3>, <li>, <ul>, </ul>) per line.
     Blocks are kept in order and cut only between them; an open list is closed, a heading
@@ -138,7 +144,7 @@ def fit_description(head, notes, tail, cap=DESCRIPTION_CAP):
     """
     lines = notes.splitlines()
     full = head + notes + tail
-    if len(full) <= cap:
+    if size(full) <= cap:
         return full
     kept, in_list = [], False
     for line in lines:
@@ -148,7 +154,7 @@ def fit_description(head, notes, tail, cap=DESCRIPTION_CAP):
             continue
         opening = line == "<ul>"
         closer = "\n</ul>" if in_list or opening else ""
-        if len(head + "\n".join(kept + [line]) + closer + NOTES_DROPPED + tail) > cap:
+        if size(head + "\n".join(kept + [line]) + closer + NOTES_DROPPED + tail) > cap:
             break
         kept.append(line)
         in_list = in_list or opening
@@ -210,7 +216,6 @@ def build_feed(show, episodes, extras=None):
         tail = (f"<p><em>{html.escape(show['ai_disclosure'])}</em></p>"
                 f'<p>Bölüm sayfası ve kaynaklar: <a href="{page}">{page}</a><br>'
                 f'Tüm dinleme platformları: <a href="{site}/">{site.split("//")[-1]}</a></p>')
-        body = head + notes + tail
         description = fit_description(head, notes, tail)
         x.append("<item>")
         x.append(f"<title>{escape(ep['title'])}</title>")
@@ -218,7 +223,7 @@ def build_feed(show, episodes, extras=None):
         x.append(f'<guid isPermaLink="false">{escape(ep["guid"])}</guid>')
         x.append(f"<pubDate>{format_datetime(datetime.fromisoformat(ep['pub_date']))}</pubDate>")
         x.append(f"<description><![CDATA[{description}]]></description>")
-        x.append(f"<content:encoded><![CDATA[{body}]]></content:encoded>")
+        x.append(f"<content:encoded><![CDATA[{description}]]></content:encoded>")
         x.append(f'<enclosure url="{escape(ep["play_url"])}" length="{ep["audio_bytes"]}" type="audio/mpeg"/>')
         x.append(f"<itunes:duration>{int(round(ep['duration_seconds']))}</itunes:duration>")
         x.append("<itunes:episodeType>full</itunes:episodeType>")

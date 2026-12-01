@@ -52,6 +52,22 @@ class FitDescription(unittest.TestCase):
             out = build.fit_description("<p>s</p>", build.notes_html(ep), TAIL)
             self.assertLessEqual(len(out), build.DESCRIPTION_CAP, ep["date"])
 
+    def test_built_feed_items_fit_in_bytes(self):
+        """YouTube reads <content:encoded> (issue #69): no item text may pass the cap."""
+        import re
+        import tempfile
+        show, episodes = build.load()
+        with tempfile.TemporaryDirectory() as t:
+            out = Path(t) / "feed.xml"  # absolute, so ROOT / feed_path lands here
+            build.build_feed(dict(show, feed_path=str(out)), episodes)
+            feed = out.read_text(encoding="utf-8")
+        items = re.findall(r"<item>(.*?)</item>", feed, re.S)
+        self.assertTrue(items)
+        for item in items:
+            for tag in ("description", "content:encoded"):
+                text = re.search(rf"<{tag}><!\[CDATA\[(.*?)\]\]></{tag}>", item, re.S).group(1)
+                self.assertLessEqual(len(text.encode("utf-8")), build.DESCRIPTION_CAP, tag)
+
 
 class PrivacyPage(unittest.TestCase):
     def test_page_built_linked_and_in_sitemap(self):
