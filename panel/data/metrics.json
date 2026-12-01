@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T03:55:00+03:00",
+  "updated": "2026-11-30T14:10:00+03:00",
   "goal": {
     "daily_downloads": 300,
     "regular_listeners": 500,
@@ -152,6 +152,16 @@
       },
       "site_visits": null,
       "youtube_views": null
+    },
+    {
+      "date": "2026-11-30",
+      "downloads": 19,
+      "by_app": {
+        "GitHub (ham)": 558,
+        "OP3 (4-29 Kas toplam, Apple Podcasts %90, LinkedIn %10)": 60
+      },
+      "site_visits": null,
+      "youtube_views": null
     }
   ],
   "followers": [
@@ -292,6 +302,15 @@
     },
     {
       "date": "2026-11-30",
+      "spotify": 6,
+      "apple": null,
+      "youtube": 11,
+      "linkedin": 0,
+      "x": 0,
+      "instagram": 1
+    },
+    {
+      "date": "2026-12-01",
       "spotify": null,
       "apple": null,
       "youtube": 11,
@@ -440,6 +459,13 @@
       "downloads_7d": 3,
       "youtube_views": 1,
       "shorts_views": 21
+    },
+    {
+      "date": "2026-11-30",
+      "title": "30 Kasım: Kriptografi atılımı işaretleri, Kara Cuma'da AI ajanları, Huang Kongre'de",
+      "downloads_7d": 16,
+      "youtube_views": 6,
+      "shorts_views": 7
     }
   ],
   "ads": [],
@@ -447,44 +473,44 @@
     {
       "name": "Yayın ajanı",
       "schedule": "Her gün 06:52",
-      "last_run": "2026-11-26T06:55:46+03:00",
-      "status": "bad",
-      "note": "Son bölüm 26 Kasım'da yayımlandı; 27, 28 ve 29 Kasım için release, transkript ve YouTube videosu yok."
+      "last_run": "2026-11-30T06:55:07+03:00",
+      "status": "ok",
+      "note": "30 Kasım bölümü feed.xml'de (06:55) ve release'te; 27-29 Kasım boşluğu kapanmadı."
     },
     {
       "name": "Transkript + görseller (Actions)",
       "schedule": "Yayından sonra",
-      "last_run": "2026-11-26T07:36:58+03:00",
-      "status": "warn",
-      "note": "Son transkript ve klip 26 Kasım; yeni bölüm olmadığı için 27-29 Kasım üretilmedi."
+      "last_run": "2026-11-30T06:56:00+03:00",
+      "status": "ok",
+      "note": "30 Kasım transkripti ve release'te audiogram.mp4 mevcut."
     },
     {
       "name": "İçerik ajanı",
       "schedule": "Her gün 07:36",
       "last_run": "2026-11-26T07:37:00+03:00",
       "status": "warn",
-      "note": "Onay kuyruğu dokümanı okunamadı; yeni bölüm olmadığından 27-29 Kasım içeriği beklenmiyor, son LinkedIn gönderisi 26 Kasım."
+      "note": "Onay kuyruğu dokümanının içeriği okunamadı; bugünün maddeleri doğrulanamadı."
     },
     {
       "name": "Dağıtım sabah (LinkedIn + X)",
       "schedule": "Her gün 08:41",
       "last_run": "2026-11-26T08:41:00+03:00",
       "status": "warn",
-      "note": "LinkedIn'de son gönderi 26 Kasım bölümüne ait; 27-29 Kasım için paylaşım görünmüyor."
+      "note": "X'te 74 gönderi, LinkedIn sayfasında 13 gösterim; bugünün paylaşımı kesin doğrulanamadı."
     },
     {
       "name": "Dağıtım öğlen (Shorts + Reels)",
       "schedule": "Her gün 12:37",
-      "last_run": "2026-11-26T12:37:00+03:00",
-      "status": "warn",
-      "note": "Son Shorts (Siren testi) 26 Kasım bölümüne ait; sonrası için yeni Shorts yok."
+      "last_run": "2026-11-30T12:37:00+03:00",
+      "status": "ok",
+      "note": "YouTube'da 'Kara Cuma'da sepeti AI ajanları doldurdu' Shorts'u bugün yayında."
     },
     {
       "name": "Ölçüm ajanı",
       "schedule": "Her gün 23:07",
-      "last_run": "2026-11-30T03:55:00+03:00",
+      "last_run": "2026-11-30T14:10:00+03:00",
       "status": "warn",
-      "note": "GitHub, OP3 (veri 27 Kasım'a kadar), Spotify, LinkedIn, X, Instagram, YouTube Studio alındı; Apple Podcasts Connect ve Cloudflare giriş istiyor (boş); reklam yok; YouTube abone alanı iş akışında."
+      "note": "GitHub, OP3 (29 Kas'a kadar), Spotify, LinkedIn, X, Instagram, YouTube Studio alındı; Apple Podcasts Connect ve Cloudflare giriş istiyor (boş); reklam yok."
     },
     {
       "name": "Haftalık rapor + reklam önerisi",
