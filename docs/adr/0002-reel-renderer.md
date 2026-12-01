@@ -119,8 +119,8 @@ no clip.
   renderer, with no contract change.
 - Fonts come from apt `fonts-inter`. The weights are tried in the order Black, then ExtraBold,
   then Bold, then DejaVu Bold, and a fallback is logged.
-- Icons are 12 alpha-mask PNGs (96 px) at `assets/reel/icons/<key>.png`, tinted at render
-  time. Source SVGs may be committed beside them, but CI never rasterises SVG.
+- Icons are 12 alpha-mask PNGs (128 px source) at `assets/reel/icons/<key>.png`, tinted at render
+  time and drawn at 132 px (beat card), 120 px (chapter card) or 84 px (recap list). Source SVGs may be committed beside them, but CI never rasterises SVG.
 - This departs from the spec's wording. libass `\k` karaoke only changes the fill colour, so it
   cannot draw the per-word pill that spec §8 requires.
 
@@ -143,7 +143,7 @@ does not fit its box: the hook at 88 px in 3 lines, `topic` and `value` in 1 lin
 | `duration` | number, clamped to 45–60 | 60 |
 | `hook` | string; fits its box (see below) | A: the episode title shortened to 32; B: the first beat is the hook |
 | `topic` | string; fits one line | `hook`; with neither, B renders as A |
-| `beats[]` | 2–4 items, with spec §4's rules: `kind`, the lengths of `value`/`label`/`tag`, ≥ 6 s apart, shown 3.5 s, never after `duration − 3`, unknown `icon` → no icon | an invalid beat is dropped and logged; < 2 valid beats → A |
+| `beats[]` | 2–4 items, with spec §4's rules: `kind`, a non-empty `value`, ≥ 6 s apart, shown 3.5 s, never after `duration − 3`, unknown `icon` → no icon. Spec §4's lengths (value ≤ 12, label ≤ 44, tag ≤ 12) are guidance for the content routine, not checked: the renderer checks fit. A beat whose value or label does not fit its card is dropped; a tag that does not fit is dropped and the beat is kept | an invalid beat is dropped and logged; < 2 valid beats → A |
 | `captions[]` | as above | the item is dropped and the glossary text is kept |
 
 **`at` is episode time.** Every `at` (beats and captions) is the segment `start` copied verbatim
