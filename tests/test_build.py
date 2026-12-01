@@ -53,10 +53,6 @@ class FitDescription(unittest.TestCase):
             self.assertLessEqual(len(out), build.DESCRIPTION_CAP, ep["date"])
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class PrivacyPage(unittest.TestCase):
     def test_page_built_linked_and_in_sitemap(self):
         import tempfile
@@ -81,3 +77,7 @@ class PrivacyPage(unittest.TestCase):
             self.assertIn('href="/gizlilik/"', (tmp / "hakkinda" / "index.html").read_text(encoding="utf-8"))
             self.assertIn(f"{show['site_url']}/gizlilik/", [u for u, _ in sitemap])
             self.assertIn("/gizlilik/</loc>", (tmp / "sitemap.xml").read_text(encoding="utf-8"))
+
+
+if __name__ == "__main__":
+    unittest.main()
