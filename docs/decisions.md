@@ -42,8 +42,8 @@ decision issue.
   posting Reels from a brand-new account, and reinstated it in late November. Its stand-in
   @halimiz.podcast (opened 2026-11-21) was permanently closed on 2026-12-01 with no appeal.
   The channel is @halimizpodcast again (CEO, 2026-12-01, #62). No browser Reels or likes on it:
-  Instagram posts only through the API (#51 step 2), first API Reel on or after 2026-12-05,
-  at most one a day. Posts end in "profildeki link".
+  Instagram posts only through the API (#51 step 2), enabled 2026-12-01 (CEO), at most one a
+  day. Posts end in "profildeki link".
 - Distribution (CEO, 2026-12-01, issue #46, `docs/adr/0001-api-distribution.md`): YouTube
   Shorts (step 1 of the cutover, issue #51; switches on when the YouTube secrets exist, #52), Instagram Reels and the LinkedIn page post move from Chrome to the official APIs
   (YouTube Data API v3, Instagram API with Unified login and a never-expiring system-user token, amended 2026-12-01, LinkedIn Community Management /

@@ -260,6 +260,9 @@ def run(root, date, channels, dry_run=False, commit=commit_posts, check=ready):
         if posts.get(name, {}).get("id"):
             print(f"distribute: {name} already posted")
             continue
+        if name not in social:
+            print(f"distribute: {name} skipped, no {name} entry in social.json")
+            continue
         post, url = POSTERS[name]
         try:
             post_id = post(root, date, social[name], dry_run)
