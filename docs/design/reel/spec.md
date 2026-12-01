@@ -65,19 +65,19 @@ All options need a caption correction source (see "Caption text" below).
 
 ```json
 {"start": 94.5, "duration": 60, "quote": "…",
- "hook": "Anthropic frene bastı: en az 6 hafta",
+ "hook": "Anthropic frene bastı: 6 hafta",
  "topic": "Anthropic’in eğitim molası",
  "beats": [
-   {"at": 13.1, "kind": "number", "value": "6 hafta", "label": "Ön eğitim ertelendi", "icon": "pause"},
-   {"at": 41.5, "kind": "number", "value": "14 gün", "label": "Yeni modeller karantinada", "icon": "shield", "tag": "GÜVENLİK"},
-   {"at": 50.9, "kind": "number", "value": "60–90 gün", "label": "İstenen yasal hız sınırı", "icon": "scales"}]}
+   {"at": 107.6, "kind": "number", "value": "6 hafta", "label": "Ön eğitim ertelendi", "icon": "pause"},
+   {"at": 136.0, "kind": "number", "value": "14 gün", "label": "Yeni modeller karantinada", "icon": "shield", "tag": "GÜVENLİK"},
+   {"at": 145.4, "kind": "number", "value": "60–90 gün", "label": "İstenen yasal hız sınırı", "icon": "scales"}]}
 ```
 
 Beat rules, which the renderer validates. An invalid beat is dropped and logged. With fewer
 than 2 valid beats, B renders as A.
 
-- `at` is the **start of a transcript segment**, in seconds relative to the clip, copied from
-  `transcript.json` minus `start`. The renderer snaps it to the nearest segment start within
+- `at` is the **start of a transcript segment** in episode time, copied verbatim from
+  `transcript.json` (ADR 0002). The renderer subtracts `start` and snaps it to the nearest segment start within
   0.5 s, else drops the beat. Beats are ≥ 6 s apart. A card shows for 3.5 s and never after
   `duration − 3`.
 - `kind` is `number`, `term` or `chapter`. `value` is ≤ 12 characters, `label` ≤ 44, `tag` ≤ 12.
@@ -99,6 +99,9 @@ writing a `captions` override for the clip window (the segment index plus correc
 This is an open question for the architect.
 
 ### Rendering approach and cost
+
+ADR 0002 settles the renderer: Pillow draws captions and cards, ffmpeg composes; the ASS
+karaoke route below is not used because libass cannot draw the per-word pill.
 
 These render times are **estimates** for a 60 s clip at 30 fps on a 4-vCPU `ubuntu-latest`
 runner. Today's audiogram takes well under a minute. The budget is içerik's stated 3–4 min
@@ -213,12 +216,10 @@ written by içerik.
 ## 10. Open questions
 
 1. ~~Which option~~: B, decided by the CEO on 2026-12-01; C+ not pursued.
-2. Where word timing comes from (whole-episode `word_timestamps`, or re-aligning the clip
-   window at render time) and the caption correction source (glossary or içerik `captions`
-   override). **Architect.**
-3. Pillow and ffmpeg, or Remotion (Node and Chromium runtime; free license only while the
-   company has ≤ 3 employees). **Architect.**
-4. Whether the içerik prompt changes for `hook`, `topic`, `beats` and `next` ship in the same
-   slice as the renderer. **Product-manager.**
+2. ~~Word timing and caption correction source~~: sidecar `words.json` from whole-episode
+   `word_timestamps`; glossary plus an optional validated `captions` override. See ADR 0002.
+3. ~~Pillow and ffmpeg, or Remotion~~: Pillow draws, ffmpeg composes; no Remotion. See ADR 0002.
+4. ~~İçerik prompt in the same slice~~: no, it ships last; the renderer degrades to A. Beat `at`
+   is episode time (ADR 0002, `clip.json` contract).
 5. C+ only: the image vendor, its unit price and the monthly cap. **Architect**, then CEO
    spend.
