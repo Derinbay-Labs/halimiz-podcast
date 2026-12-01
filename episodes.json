@@ -275,6 +275,17 @@
     "pub_date": "2026-11-27T07:00:00+03:00"
   },
   {
+    "date": "2026-11-28",
+    "title": "28 Kasım: Hava Kuvvetleri bulutuna sızma, Şanghay'da yasaklı Blackwell'ler, OpenAI–Apple davası",
+    "summary": "ABD Hava Kuvvetleri'nin hava savunma ve mühimmat sistemlerini barındıran Cloud One bulut platformunun hacklendiği ortaya çıkarken Nvidia'nın yasaklı Blackwell sunucularının Megaspeed bağlantılı bir Şanghay tesisinde görüldüğü bildirildi; OpenAI ise Apple'a karşı ticari sır davası açtı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-11-28/halimiz-2026-11-28.mp3",
+    "audio_bytes": 13337283,
+    "duration_seconds": 1111.4,
+    "guid": "halimiz-2026-11-28",
+    "notes_md": "episodes/2026-11-28/notes.md",
+    "pub_date": "2026-11-28T07:00:00+03:00"
+  },
+  {
     "date": "2026-11-30",
     "title": "30 Kasım: Kriptografi atılımı işaretleri, Kara Cuma'da AI ajanları, Huang Kongre'de",
     "summary": "AI laboratuvarlarının kriptografide teorik bir engeli aştığı yönündeki işaretler güçlenirken AI alışveriş ajanları Kara Cuma'da rekor kırdı; Jensen Huang ise bu hafta Kongre'nin karşısına çıkıyor.",
