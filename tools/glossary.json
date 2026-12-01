@@ -38,6 +38,6 @@
     ["Ül(tende(?:ki)?)", "Bül\\1", {"case": true}],
     ["Büten(de(?:ki)?)", "Bülten\\1"],
     ["o deyi", "Amodei"],
-    ["regulasyon", "regülasyon", {"suffix": true}]
+    ["([Rr])egulasyon([a-zçğıöşü]*)", "\\1egülasyon\\2", {"case": true}]
   ]
 }

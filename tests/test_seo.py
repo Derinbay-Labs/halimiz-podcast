@@ -11,7 +11,8 @@ class Glossary(unittest.TestCase):
         self.assertEqual(seo.fix_text("Antropic açıkladı"), "Anthropic açıkladı")
         self.assertEqual(seo.fix_text("CEO'su o deyi dedi"), "CEO'su Amodei dedi")
         self.assertEqual(seo.fix_text("yeni regulasyon geliyor"), "yeni regülasyon geliyor")
-        self.assertEqual(seo.fix_text("regulasyonlar"), "regülasyon'lar")
+        self.assertEqual(seo.fix_text("regulasyonlar"), "regülasyonlar")
+        self.assertEqual(seo.fix_text("Regulasyon geliyor."), "Regülasyon geliyor.")
 
     def test_existing_rows_still_work(self):
         self.assertEqual(seo.fix_text("Antropik"), "Anthropic")
