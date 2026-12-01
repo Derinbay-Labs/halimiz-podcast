@@ -28,7 +28,10 @@ DEFAULT_START, DEFAULT_DUR = 30.0, 60.0
 HOOK_END, END_CARD = 2.5, 3.0          # seconds: hook shown 0-2.5, end card the last 3
 FIRST_HOLD = 0.3                        # frame 0 stays static for its first 0.3 s
 MAX_LINES, MAX_CHARS, MIN_SHOWN = 2, 24, 0.7
-SAFE_L, SAFE_R = 100, 980               # 880 px wide content column inside x 60-940 + margin
+SAFE_L, SAFE_R = 60, 940                # spec safe content box x 60-940 (880 px wide)
+CX = (SAFE_L + SAFE_R) // 2             # 500: centre of the safe box, not of the frame
+CAP_PX, CAP_PAD = 64, 14                # spec 8: captions >= 64 px; highlight pad each side
+CAP_MAX_W = SAFE_R - SAFE_L - 2 * CAP_PAD
 LOG = []
 
 
@@ -233,7 +236,7 @@ def build_units(segments, words_doc, start, dur, fix=lambda t: t, overrides=()):
     return units
 
 
-def make_pages(units):
+def make_pages(units, width=None):
     """Group units into caption pages of <= 2 lines of <= 24 characters.
 
     A page is {"start", "end", "lines": [[unit_index, ...], ...]}. The first page is shown from
@@ -254,7 +257,8 @@ def make_pages(units):
     for i, (_s, _e, t) in enumerate(units):
         n = len(t)
         extra = n + (1 if line else 0)
-        if line and used + extra > MAX_CHARS:
+        too_wide = bool(width and line and width(" ".join(units[j][2] for j in line + [i])) > CAP_MAX_W)
+        if line and (used + extra > MAX_CHARS or too_wide):
             lines.append(line)
             line, used = [], 0
             extra = n
@@ -318,6 +322,13 @@ FONT_LAST = {"black": ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "
              "regular": ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "C:/Windows/Fonts/arial.ttf"]}
 
 
+def caption_pages(units):
+    """Caption pages broken by measured width at the fixed caption size."""
+    from PIL import ImageFont
+    f = ImageFont.truetype(font_path("black"), CAP_PX)
+    return make_pages(units, f.getlength)
+
+
 def font_path(kind):
     cands = [f"{d}/{n}{ext}" for n in FONT_FILES[kind] for d in FONT_DIRS for ext in (".ttf", ".otf")]
     for p in cands + FONT_LAST[kind]:
@@ -371,14 +382,7 @@ class Painter:
         topic = spec.get("topic") or spec.get("hook") or short_title(ep["title"])
         self.topic = fit_block(topic, self.black, range(44, 27, -2), SAFE_R - SAFE_L, 2) \
             or fit_block(short_title(topic, 28), self.black, [28], SAFE_R - SAFE_L, 2)
-        self.cap_size = 64
-        for sz in range(64, 51, -2):
-            f = ImageFont.truetype(self.black, sz)
-            widest = max((f.getlength(" ".join(units[i][2] for i in ln)) for p in pages for ln in p["lines"]),
-                         default=0)
-            self.cap_size = sz
-            if widest + 40 <= SAFE_R - SAFE_L:
-                break
+        self.cap_size = CAP_PX
         self.cap = ImageFont.truetype(self.black, self.cap_size)
         self.label = ImageFont.truetype(self.reg, 34)
         self.small = ImageFont.truetype(self.reg, 28)
@@ -390,7 +394,7 @@ class Painter:
         hook_on, end_on, page, cur = state
         im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         d = ImageDraw.Draw(im)
-        d.text((W // 2, 236), self.brand, font=self.label, fill=ACCENT, anchor="mt")
+        d.text((CX, 236), self.brand, font=self.label, fill=ACCENT, anchor="mt")
         if end_on:
             self.end_card(d)
         elif hook_on:
@@ -399,30 +403,30 @@ class Painter:
             self.centered(d, *self.topic, y=330, fill=ACCENT, lh=1.2)
         if page is not None:
             self.caption(d, self.pages[page], cur)
-        d.text((W // 2, 1482), "Bölümler yapay zekâ yardımı ile hazırlanır", font=self.small, fill=MUTED, anchor="mt")
+        d.text((CX, 1482), "Bölümler yapay zekâ yardımı ile hazırlanır", font=self.small, fill=MUTED, anchor="mt")
         im.save(out, "PNG", compress_level=1)
 
     @staticmethod
     def centered(d, font, lines, y, fill, lh):
         step = int(font.size * lh)
         for i, ln in enumerate(lines):
-            d.text((W // 2, y + i * step), ln, font=font, fill=fill, anchor="mt")
+            d.text((CX, y + i * step), ln, font=font, fill=fill, anchor="mt")
 
     def end_card(self, d):
         from PIL import ImageFont
         big = ImageFont.truetype(self.black, 76)
         mid = ImageFont.truetype(self.black, 40)
-        d.text((W // 2, 330), "Bölümün tamamı", font=self.label, fill=MUTED, anchor="mt")
-        d.text((W // 2, 392), "halimiz.derinbay.com", font=big, fill=INK, anchor="mt")
-        d.text((W // 2, 520), "Spotify  ·  Apple Podcasts  ·  YouTube", font=self.label, fill=MUTED, anchor="mt")
-        d.text((W // 2, 600), "Takip et: @halimizpodcast", font=mid, fill=ACCENT, anchor="mt")
+        d.text((CX, 330), "Bölümün tamamı", font=self.label, fill=MUTED, anchor="mt")
+        d.text((CX, 392), "halimiz.derinbay.com", font=big, fill=INK, anchor="mt")
+        d.text((CX, 520), "Spotify  ·  Apple Podcasts  ·  YouTube", font=self.label, fill=MUTED, anchor="mt")
+        d.text((CX, 600), "Takip et: @halimizpodcast", font=mid, fill=ACCENT, anchor="mt")
 
     def caption(self, d, page, cur):
-        f, y0, step, gap, padx = self.cap, 1170, int(self.cap_size * 1.25), self.cap.getlength(" "), 14
+        f, y0, step, gap, padx = self.cap, 1170, int(self.cap_size * 1.25), self.cap.getlength(" "), CAP_PAD
         for li, ln in enumerate(page["lines"]):
             texts = [self.units[i][2] for i in ln]
             total = sum(f.getlength(t) for t in texts) + gap * (len(texts) - 1)
-            x, y = (W - total) / 2, y0 + li * step
+            x, y = CX - total / 2, y0 + li * step
             for i, t in zip(ln, texts):
                 w = f.getlength(t)
                 key = any(ch.isdigit() for ch in t) or norm(t) in self.keys
@@ -453,7 +457,7 @@ def render(ep, audio, spec, segments, words_doc, out, workdir, fix=lambda t: t):
     """Render option A to `out`. Raises on any failure (the caller degrades)."""
     start, dur = float(spec["start"]), float(spec["duration"])
     units = build_units(segments, words_doc, start, dur, fix, spec.get("captions", []))
-    pages = make_pages(units)
+    pages = caption_pages(units)
     if not units:
         log("no captions in the window; hook, waveform and end card only")
     tl = timeline(units, pages, dur)
@@ -471,13 +475,13 @@ def render(ep, audio, spec, segments, words_doc, out, workdir, fix=lambda t: t):
     chain = (
         f"color=c=0x{bg}:s={W}x{H}:r={FPS}:d={dur}[bg];"
         f"[0:a]asplit=2[a1][a2];"
-        f"[a1]showwaves=s=880x220:mode=cline:colors=0x{acc}@0.9:rate={FPS}:scale=sqrt:draw=full,format=rgba[wave];"
+        f"[a1]showwaves=s={SAFE_R - SAFE_L}x220:mode=cline:colors=0x{acc}@0.9:rate={FPS}:scale=sqrt:draw=full,format=rgba[wave];"
         f"[bg][wave]overlay={SAFE_L}:850:shortest=1[b1];"
         f"[1:v]fps={FPS},format=rgba[ov];"
         f"[b1][ov]overlay=0:0:eof_action=repeat[b2];"
-        f"color=c=0x{TRACK.lstrip('#')}:s=880x12:r={FPS}:d={dur}[trk];"
-        f"color=c=0x{acc}:s=880x12:r={FPS}:d={dur}[fill];"
-        f"[trk][fill]overlay=x='-880+880*t/{dur}':y=0:shortest=1[bar];"
+        f"color=c=0x{TRACK.lstrip('#')}:s={SAFE_R - SAFE_L}x12:r={FPS}:d={dur}[trk];"
+        f"color=c=0x{acc}:s={SAFE_R - SAFE_L}x12:r={FPS}:d={dur}[fill];"
+        f"[trk][fill]overlay=x='-{SAFE_R - SAFE_L}+{SAFE_R - SAFE_L}*t/{dur}':y=0:shortest=1[bar];"
         f"[b2][bar]overlay={SAFE_L}:1452:shortest=1,format=yuv420p[v];"
         f"[a2]afade=t=out:st={dur - 0.5}:d=0.5[a]"
     )
@@ -496,7 +500,7 @@ def still(ep, spec, segments, words_doc, t, out, fix=lambda t: t):
     from PIL import Image
     dur = float(spec["duration"])
     units = build_units(segments, words_doc, float(spec["start"]), dur, fix, spec.get("captions", []))
-    pages = make_pages(units)
+    pages = caption_pages(units)
     painter = Painter(units, pages, spec, ep, dur)
     tmp = Path(out).with_suffix(".tmp.png")
     painter.draw(state_at(t, units, pages, dur), tmp)

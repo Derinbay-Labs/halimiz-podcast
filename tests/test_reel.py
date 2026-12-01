@@ -155,6 +155,63 @@ class Layout(unittest.TestCase):
         self.assertIn("anthropic", reel.keywords(["Anthropic frene bastı"]))
 
 
+class SafeZone(unittest.TestCase):
+    """Spec 8: content inside the safe box x 60-940; captions >= 64 px and fitted by width."""
+
+    WORDS = ("Anthropic yeni modelinin ön eğitimini düzenleyicilerin değerlendirmelerini "
+             "büyük ölçüde yavaşlatabileceğini açıkladı çünkü güvenlik testleri "
+             "WWWWWWWWWWWW MMMMMMMMMM beklenenden çok uzun sürdü").split()
+
+    def units(self):
+        return [(i * 0.5, i * 0.5 + 0.45, w) for i, w in enumerate(self.WORDS)]
+
+    def painter(self):
+        u = self.units()
+        pages = reel.caption_pages(u)
+        ep = {"title": "Test bölümü", "date": "2026-12-01"}
+        spec = {"hook": "Yapay zekâ düzenleyicilerle karşı karşıya", "topic": "Güvenlik testleri"}
+        return reel.Painter(u, pages, spec, ep, 60.0), pages
+
+    def test_safe_box_constants(self):
+        self.assertEqual((reel.SAFE_L, reel.SAFE_R, reel.CX), (60, 940, 500))
+
+    def test_every_state_stays_inside_safe_box(self):
+        painter, pages = self.painter()
+        states = [(True, False, 0, 0), (False, False, 0, 1), (False, True, None, None),
+                  (False, False, len(pages) - 1, len(self.WORDS) - 1)]
+        states += [(False, False, k, None) for k in range(len(pages))]
+        with tempfile.TemporaryDirectory() as tmp:
+            from PIL import Image
+            for n, st in enumerate(states):
+                out = Path(tmp) / f"{n}.png"
+                painter.draw(st, out)
+                box = Image.open(out).getchannel("A").getbbox()
+                self.assertIsNotNone(box)
+                self.assertGreaterEqual(box[0], 60, st)
+                self.assertLessEqual(box[2], 940, st)
+
+    def test_captions_are_64px_and_fit_the_column(self):
+        painter, pages = self.painter()
+        self.assertEqual(painter.cap_size, 64)
+        self.assertGreaterEqual(painter.cap.size, 64)
+        for p in pages:
+            self.assertLessEqual(len(p["lines"]), 2)
+            for ln in p["lines"]:
+                text = " ".join(self.WORDS[i] for i in ln)
+                if len(ln) > 1:
+                    self.assertLessEqual(painter.cap.getlength(text), reel.CAP_MAX_W, text)
+
+    def test_waveform_and_progress_bar_span_safe_box(self):
+        cmds = []
+        with mock.patch.object(reel.subprocess, "run", lambda c, **k: cmds.append(c)),                 tempfile.TemporaryDirectory() as tmp:
+            reel.render({"title": "T", "date": "2026-12-01"}, "a.mp3", {"start": 0, "duration": 10},
+                        [], {}, Path(tmp) / "o.mp4", tmp)
+        chain = cmds[0][cmds[0].index("-filter_complex") + 1]
+        self.assertIn("overlay=60:850", chain)
+        self.assertIn("overlay=60:1452", chain)
+        self.assertNotIn("overlay=100:", chain)
+
+
 class Ladder(unittest.TestCase):
     EP = {"date": "1999-01-01", "title": "T", "summary": "S"}
 
