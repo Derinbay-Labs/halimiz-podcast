@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Option A reel renderer: kinetic word captions, hook headline, moving waveform, progress bar.
+"""Option A and B reel renderers: kinetic word captions, hook, moving waveform, progress bar and,
+for B, graphic beat cards.
 
 ADR 0002 (docs/adr/0002-reel-renderer.md), spec docs/design/reel/spec.md. Output is a 1080x1920,
 30 fps H.264/AAC mp4. Pillow draws one RGBA PNG per visual state (a new state at every word
@@ -11,6 +12,7 @@ line breaking, the timeline). Pillow and ffmpeg are used only from `render` down
 """
 import difflib
 import json
+import math
 import re
 import shutil
 import subprocess
@@ -32,12 +34,25 @@ SAFE_L, SAFE_R = 60, 940                # spec safe content box x 60-940 (880 px
 CX = (SAFE_L + SAFE_R) // 2             # 500: centre of the safe box, not of the frame
 CAP_PX, CAP_PAD = 64, 14                # spec 8: captions >= 64 px; highlight pad each side
 CAP_MAX_W = SAFE_R - SAFE_L - 2 * CAP_PAD
+CARD_SECS, BEAT_GAP, MAX_BEATS = 3.5, 6.0, 4   # spec 4: a card shows 3.5 s; beats >= 6 s apart
+POP_F, FADE_F = 8, 6                    # spec 6: pop-in 8 frames, exit fade 6 frames
+BEAT_KINDS = ("number", "term", "chapter")
+ICON_KEYS = ("pause", "shield", "scales", "users", "chip", "clock", "chart-up", "chart-down", "money",
+             "lock", "globe", "rocket")
+ICON_DIR = ROOT / "assets" / "reel" / "icons"
 LOG = []
+
+
+class NoBeats(Exception):
+    """B cannot be drawn (fewer than 2 beats fit); the ladder degrades to A."""
 
 
 def log(msg):
     LOG.append(msg)
-    print(f"reel: {msg}")
+    try:
+        print(f"reel: {msg}")
+    except UnicodeEncodeError:  # a console that cannot show Turkish letters must not fail a render
+        print(f"reel: {msg}".encode("ascii", "replace").decode())
 
 
 # ---------- pure logic ----------
@@ -67,7 +82,8 @@ def parse_clip(raw, title="", episode_duration=None, segments=()):
     (`captions` is a list of {"at": snapped segment start, "text"}).
     """
     spec = {"start": DEFAULT_START, "duration": DEFAULT_DUR, "quote": "", "quote_time": "",
-            "hook": short_title(title) if title else "", "topic": "", "captions": []}
+            "hook": short_title(title) if title else "", "hook_given": False, "topic": "",
+            "captions": [], "beats": []}
     data = None
     if raw is not None:
         try:
@@ -100,7 +116,7 @@ def parse_clip(raw, title="", episode_duration=None, segments=()):
         elif k in data:
             log(f"clip.json {k} is not a string; ignored")
     if isinstance(data.get("hook"), str) and data["hook"].strip():
-        spec["hook"] = data["hook"].strip()
+        spec["hook"], spec["hook_given"] = data["hook"].strip(), True
     elif "hook" in data:
         log("clip.json hook invalid; episode title used")
     try:
@@ -109,7 +125,66 @@ def parse_clip(raw, title="", episode_duration=None, segments=()):
         def fix(t):
             return t
     spec["captions"] = valid_captions(data.get("captions"), spec, segments, fix)
+    spec["beats"] = valid_beats(data.get("beats"), spec, segments)
     return spec
+
+
+def valid_beats(items, spec, segments):
+    """Beats for B (spec 4, ADR 0002): 2-4, `at` = episode time snapped to a segment start, >= 6 s
+    apart, shown 3.5 s and gone before the end card. An invalid beat is dropped and logged.
+    Text length is the prompt's target, not a rule here: the drawing code fits or rejects it."""
+    if items is None:
+        return []
+    if not isinstance(items, list):
+        log("clip.json beats is not a list; ignored")
+        return []
+    starts = [s["start"] for s in segments]
+    ok = []
+    for it in items:
+        why = None
+        if not isinstance(it, dict):
+            why = "not an object"
+        elif it.get("kind") not in BEAT_KINDS:
+            why = "unknown kind"
+        elif not isinstance(it.get("value"), str) or not it["value"].strip():
+            why = "no value"
+        elif it.get("label") is not None and not isinstance(it["label"], str):
+            why = "label is not a string"
+        elif _num(it.get("at")) is None:
+            why = "at is not a number"
+        else:
+            at = snap(_num(it["at"]), starts)
+            t = None if at is None else at - spec["start"]
+            if at is None:
+                why = "at is not a transcript segment start"
+            elif t < 0:
+                why = "before the clip window"
+            elif t + CARD_SECS > spec["duration"] - END_CARD:
+                why = "too late: the card would overlap the end card"
+        if why:
+            log(f"beat dropped ({why}): {it!r}")
+            continue
+        icon = it.get("icon")
+        if icon is not None and icon not in ICON_KEYS:
+            log(f"beat icon {icon!r} unknown; no icon")
+            icon = None
+        tag = it.get("tag") if isinstance(it.get("tag"), str) and it["tag"].strip() else None
+        ok.append({"at": at, "t": t, "kind": it["kind"], "value": it["value"].strip(),
+                   "label": (it.get("label") or "").strip(), "tag": tag.strip() if tag else None, "icon": icon})
+    out = []
+    for b in sorted(ok, key=lambda b: b["t"]):
+        if out and b["t"] - out[-1]["t"] < BEAT_GAP:
+            log(f"beat at {b['at']} dropped: under {BEAT_GAP:g} s after the previous beat")
+        elif len(out) == MAX_BEATS:
+            log(f"beat at {b['at']} dropped: more than {MAX_BEATS} beats")
+        else:
+            out.append(b)
+    return out
+
+
+def wants_b(spec):
+    """B needs 2+ valid beats and a hook or a topic (ADR 0002); otherwise the clip is A."""
+    return len(spec.get("beats") or []) >= 2 and bool(spec.get("hook_given") or spec.get("topic"))
 
 
 def snap(at, starts, tol=0.5):
@@ -286,9 +361,12 @@ def state_at(t, units, pages, dur):
     return (t < HOOK_END, t >= dur - END_CARD, page, cur)
 
 
-def timeline(units, pages, dur):
-    """[(start, duration, state)]: a new entry only where the visual state changes."""
+def timeline(units, pages, dur, state=None, extra=()):
+    """[(start, duration, state)]: a new entry only where the visual state changes.
+    `state(t)` and `extra` (more change marks) are B's hooks; A uses state_at."""
+    state = state or (lambda t: state_at(t, units, pages, dur))
     marks = {0.0, dur, HOOK_END, dur - END_CARD}
+    marks.update(round(m, 6) for m in extra)
     for p in pages:
         marks.update((p["start"], p["end"]))
     marks.update(u[0] for u in units)
@@ -298,12 +376,58 @@ def timeline(units, pages, dur):
     for a, b in zip(ts, ts[1:]):
         if b - a < 1e-6:
             continue
-        st = state_at(a + 1e-6, units, pages, dur)
+        st = state(a + 1e-6)
         if out and out[-1][2] == st:
             out[-1] = (out[-1][0], out[-1][1] + (b - a), st)
         else:
             out.append((a, b - a, st))
     return out
+
+
+def card_anim(t, t0, t1, pop=True):
+    """Card animation at time t: ("in", frame) pop-in, ("out", frame) exit fade, or None."""
+    f = math.floor((t - t0) * FPS + 1e-3)
+    if pop and 0 <= f < POP_F:
+        return ("in", f)
+    g = math.floor((t - (t1 - FADE_F / FPS)) * FPS + 1e-3)
+    return ("out", min(g, FADE_F - 1)) if g >= 0 else None
+
+
+def beat_plan(beats, dur, topic=True):
+    """Windows of the B cards in clip time: an optional topic card and one window per beat."""
+    wins = [(i, max(b["t"], HOOK_END), b["t"] + CARD_SECS) for i, b in enumerate(beats)]
+    topic_win = None
+    if topic:
+        t1 = min(HOOK_END + CARD_SECS, wins[0][1] if wins else dur - END_CARD)
+        if t1 - HOOK_END >= 0.8:
+            topic_win = (HOOK_END, t1)
+    return {"topic": topic_win, "beats": wins}
+
+
+def plan_marks(plan):
+    """Times where a card starts, ends or animates: the timeline needs a state at each."""
+    marks = [HOOK_END - FADE_F / FPS + k / FPS for k in range(FADE_F + 1)]
+    wins = list(plan["beats"]) + ([(None,) + tuple(plan["topic"])] if plan["topic"] else [])
+    for _i, t0, t1 in wins:
+        marks += [t0, t1] + [t0 + k / FPS for k in range(POP_F + 1)]
+        marks += [t1 - FADE_F / FPS + k / FPS for k in range(FADE_F + 1)]
+    return marks
+
+
+def state_b(t, units, pages, dur, plan):
+    """Hashable B state at t: (phase, beat index, card animation, caption page, current word)."""
+    _h, end_on, page, cur = state_at(t, units, pages, dur)
+    if end_on:
+        return ("end", None, None, page, cur)
+    if t < HOOK_END:
+        return ("hook", None, card_anim(t, 0.0, HOOK_END, pop=False), page, cur)
+    for i, t0, t1 in plan["beats"]:
+        if t0 <= t < t1:
+            return ("beat", i, card_anim(t, t0, t1), page, cur)
+    tw = plan["topic"]
+    if tw and tw[0] <= t < tw[1]:
+        return ("topic", None, card_anim(t, tw[0], tw[1]), page, cur)
+    return ("line", None, None, page, cur)
 
 
 def keywords(text_sources):
@@ -315,10 +439,12 @@ def keywords(text_sources):
 
 FONT_FILES = {
     "black": ["Inter-Black", "Inter-ExtraBold", "Inter-Bold"],
+    "bold": ["Inter-Bold", "Inter-SemiBold", "Inter-ExtraBold"],
     "regular": ["Inter-Medium", "Inter-Regular"],
 }
 FONT_DIRS = ["/usr/share/fonts/truetype/inter", "/usr/share/fonts/opentype/inter"]
 FONT_LAST = {"black": ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "C:/Windows/Fonts/arialbd.ttf"],
+             "bold": ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "C:/Windows/Fonts/arialbd.ttf"],
              "regular": ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "C:/Windows/Fonts/arial.ttf"]}
 
 
@@ -327,6 +453,28 @@ def caption_pages(units):
     from PIL import ImageFont
     f = ImageFont.truetype(font_path("black"), CAP_PX)
     return make_pages(units, f.getlength)
+
+
+def split_wide(units, width):
+    """Split a multi-word unit that is wider than the caption column into its words, sharing its
+    time by letter count (phrase chunks of long words would otherwise leave the safe box)."""
+    out = []
+    for s, e, t in units:
+        ws = t.split()
+        if len(ws) < 2 or width(t) <= CAP_MAX_W:
+            out.append((s, e, t))
+            continue
+        total, cur = sum(len(w) for w in ws), s
+        for w in ws:
+            nxt = cur + (e - s) * len(w) / total
+            out.append((cur, nxt, w))
+            cur = nxt
+    return out
+
+
+def fit_units(units):
+    from PIL import ImageFont
+    return split_wide(units, ImageFont.truetype(font_path("black"), CAP_PX).getlength)
 
 
 def font_path(kind):
@@ -445,6 +593,256 @@ class Painter:
                 x += w + gap
 
 
+CARD_W, CARD_PAD, CARD_TOP = SAFE_R - SAFE_L, 64, 300
+WAVE_A, WAVE_B = (850, 220), (1000, 120)   # (y, height) of the waveform in A and in B
+
+
+def spaced(d, x, y, text, font, fill, sp):
+    """Baseline-anchored text with letter spacing; returns its width."""
+    x0 = x
+    for ch in text:
+        d.text((x, y), ch, font=font, fill=fill, anchor="ls")
+        x += font.getlength(ch) + sp
+    return x - sp - x0
+
+
+def spaced_width(text, font, sp):
+    return sum(font.getlength(c) for c in text) + sp * max(0, len(text) - 1)
+
+
+def icon_image(key, size):
+    """The alpha-mask icon tinted amber at `size` px, or None."""
+    from PIL import Image
+    f = ICON_DIR / f"{key}.png" if key else None
+    if not f or not f.exists():
+        return None
+    mask = Image.open(f).convert("RGBA").getchannel("A").resize((size, size), Image.LANCZOS)
+    im = Image.new("RGBA", (size, size), ACCENT)
+    im.putalpha(mask)
+    return im
+
+
+class PainterB(Painter):
+    """Option B: A's captions plus the hook card, a topic card, beat cards, a sticky topic line
+    and a recap end card. Every card is pre-drawn as a layer; a beat that does not fit is dropped."""
+
+    def __init__(self, units, pages, spec, ep, dur):
+        super().__init__(units, pages, spec, ep, dur)
+        self.bold = font_path("bold")
+        self.beats = []
+        for b in spec.get("beats", []):
+            layer = self.beat_layer(b)
+            if layer is not None:
+                self.beats.append(dict(b, layer=layer))
+        first = self.beats[0] if self.beats else None
+        hook = spec.get("hook") if spec.get("hook_given") else ""
+        self.hook_layer = self.hook_card(hook, first)
+        topic = spec.get("topic") or hook
+        self.topic_layer = self.topic_card(topic, first)
+        self.line_layer = self.topic_line(topic) or (self.topic_line(hook) if hook != topic else None)
+        self.end_layer = self.recap_layer()
+
+    # -- layers --
+    def card(self, tag, icon, blocks):
+        """A surface card. `blocks` = [(font, lines, fill, line step ratio, gap after)]."""
+        from PIL import Image, ImageDraw, ImageFont
+        inner = CARD_W - 2 * CARD_PAD
+        tagf = ImageFont.truetype(self.black, 30)
+        tag = tr_upper(tag) if tag else None
+        if tag and spaced_width(tag, tagf, 4) + 36 > inner:
+            log(f"beat tag {tag!r} does not fit; no tag")
+            tag = None
+        y = 56
+        plan = []
+        if tag:
+            plan.append(("tag", y))
+            y += 70
+        ic = icon_image(icon, 132)
+        if ic:
+            plan.append(("icon", y))
+            y += 132 + 24
+        for font, lines, fill, step, gap in blocks:
+            sz = font.size
+            base = y + int(0.74 * sz)
+            plan.append(("text", base, font, lines, fill, int(sz * step)))
+            y = base + int(sz * step) * (len(lines) - 1) + int(0.22 * sz) + gap
+        h = y + 56 - blocks[-1][4]
+        im = Image.new("RGBA", (CARD_W, h), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle([0, 0, CARD_W - 1, h - 1], radius=36, fill=SURFACE, outline=(245, 158, 11, 140), width=3)
+        for op in plan:
+            if op[0] == "tag":
+                w = spaced_width(tag, tagf, 4) + 36
+                d.rounded_rectangle([CARD_PAD, op[1], CARD_PAD + w, op[1] + 48], radius=10, fill=ACCENT)
+                spaced(d, CARD_PAD + 18, op[1] + 36, tag, tagf, BG, 4)
+            elif op[0] == "icon":
+                im.alpha_composite(ic, (CARD_PAD, op[1]))
+            else:
+                _k, base, font, lines, fill, step = op
+                for i, ln in enumerate(lines):
+                    d.text((CARD_PAD, base + i * step), ln, font=font, fill=fill, anchor="ls")
+        return im
+
+    def beat_layer(self, b):
+        inner = CARD_W - 2 * CARD_PAD
+        if b["kind"] == "chapter":
+            lay = self.chapter(b.get("tag") or "KONU", b["value"], b.get("label", ""), b.get("icon"))
+        else:
+            vf = fit_block(b["value"], self.black, range(190 if b["kind"] == "number" else 150, 95, -6), inner, 1)
+            lab = fit_block(b["label"], self.bold, range(50, 35, -2), inner, 2) if b.get("label") else (None, [])
+            lay = None
+            if vf and lab:
+                blocks = [(vf[0], vf[1], INK, 1.0, 20)]
+                if lab[1]:
+                    blocks.append((lab[0], lab[1], INK, 1.22, 0))
+                else:
+                    blocks[0] = (vf[0], vf[1], INK, 1.0, 0)
+                lay = self.card(b.get("tag"), b.get("icon"), blocks)
+        if lay is None:
+            log(f"beat at {b['at']} dropped: text does not fit its box")
+        return lay
+
+    def hook_card(self, hook, first):
+        if hook:
+            fb = fit_block(hook, self.black, range(112, 87, -4), CARD_W - 2 * CARD_PAD, 3)
+            if fb:
+                return self.card(None, first["icon"] if first else None, [(fb[0], fb[1], INK, 1.12, 0)])
+            log("hook does not fit its card; the first beat is the hook")
+        return first["layer"] if first else None
+
+    def chapter(self, kicker, title, label, icon):
+        """Unboxed title block: spaced amber kicker, big title, optional label, icon at the right."""
+        from PIL import Image, ImageDraw, ImageFont
+        ic = icon_image(icon, 120)
+        fb = fit_block(title, self.black, range(96, 51, -4), CARD_W - (150 if ic else 0), 2)
+        lb = fit_block(label, self.bold, range(44, 31, -2), CARD_W, 2) if label else (None, [])
+        if not fb or not lb:
+            return None
+        kf = ImageFont.truetype(self.bold, 32)
+        tsz = fb[0].size
+        base = 28 + 22 + int(0.74 * tsz)
+        step = int(tsz * 1.06)
+        y = base + step * (len(fb[1]) - 1) + int(0.22 * tsz) + 30
+        lstep = int(lb[0].size * 1.22) if lb[1] else 0
+        lbase = y + int(0.74 * lb[0].size) if lb[1] else y
+        h = (lbase + lstep * (len(lb[1]) - 1) + int(0.3 * lb[0].size)) if lb[1] else y
+        im = Image.new("RGBA", (CARD_W, max(h, 130)), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        spaced(d, 0, 28, tr_upper(kicker), kf, ACCENT, 8)
+        for i, ln in enumerate(fb[1]):
+            d.text((0, base + i * step), ln, font=fb[0], fill=INK, anchor="ls")
+        for i, ln in enumerate(lb[1]):
+            d.text((0, lbase + i * lstep), ln, font=lb[0], fill=MUTED, anchor="ls")
+        if ic:
+            im.alpha_composite(ic, (CARD_W - 120, 0))
+        return im
+
+    def topic_card(self, topic, first):
+        if not topic:
+            return None
+        return self.chapter("KONU", topic, "", first["icon"] if first else None)
+
+    def topic_line(self, text):
+        from PIL import Image, ImageDraw
+        if not text:
+            return None
+        fb = fit_block(text, self.black, range(54, 35, -2), CARD_W - 34, 1)
+        if not fb:
+            return None
+        f = fb[0]
+        h = int(f.size * 1.25)
+        im = Image.new("RGBA", (CARD_W, h), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.rectangle([0, 0, 9, h - 1], fill=ACCENT)
+        d.text((34, int(f.size * 0.98)), fb[1][0], font=f, fill=INK, anchor="ls")
+        return im
+
+    def recap_layer(self):
+        """Left-aligned recap of the beats plus the call to action, drawn at (60, 300)."""
+        from PIL import Image, ImageDraw, ImageFont
+        beats = self.beats
+        if not beats:
+            return None
+        row = 108 if len(beats) > 3 else 120
+        im = Image.new("RGBA", (CARD_W, 560 + row * len(beats)), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.text((0, 30), "Bugün kısaca", font=ImageFont.truetype(self.bold, 36), fill=MUTED, anchor="ls")
+        y = 62
+        room = CARD_W - 120
+        for b in beats:
+            ic = icon_image(b.get("icon"), 84)
+            if ic:
+                im.alpha_composite(ic, (0, y + 6))
+            vf = None
+            for sz in range(76, 47, -4):
+                f = ImageFont.truetype(self.black, sz)
+                if f.getlength(b["value"]) <= room:
+                    vf = f
+                    break
+            vf = vf or ImageFont.truetype(self.black, 48)
+            d.text((120, y + 72), b["value"], font=vf, fill=INK, anchor="ls")
+            left = room - vf.getlength(b["value"]) - 24
+            for sz in (40, 36, 32, 28):
+                lf = ImageFont.truetype(self.bold, sz)
+                if b.get("label") and lf.getlength(b["label"]) <= left:
+                    d.text((120 + vf.getlength(b["value"]) + 24, y + 72), b["label"], font=lf, fill=MUTED, anchor="ls")
+                    break
+            y += row
+        y += 30
+        d.text((0, y + 30), "Bölümün tamamı", font=ImageFont.truetype(self.bold, 36), fill=MUTED, anchor="ls")
+        d.text((0, y + 30 + 70), "halimiz.derinbay.com", font=ImageFont.truetype(self.black, 70), fill=ACCENT,
+               anchor="ls")
+        d.text((0, y + 30 + 70 + 66), "Spotify  ·  Apple Podcasts  ·  YouTube", font=ImageFont.truetype(self.bold, 40),
+               fill=INK, anchor="ls")
+        lead = ImageFont.truetype(self.bold, 44)
+        d.text((0, y + 30 + 70 + 66 + 66), "Takip et: ", font=lead, fill=INK, anchor="ls")
+        d.text((lead.getlength("Takip et: "), y + 30 + 70 + 66 + 66), "@halimizpodcast",
+               font=ImageFont.truetype(self.black, 44), fill=ACCENT, anchor="ls")
+        return im.crop((0, 0, CARD_W, y + 30 + 70 + 66 + 66 + 20))
+
+    # -- composition --
+    @staticmethod
+    def place(im, layer, top, anim):
+        """Composite a card layer at x = 60 with the spec 6 motion: pop 0.92 -> 1 + fade, exit fade."""
+        from PIL import Image
+        a, sc = 1.0, 1.0
+        if anim and anim[0] == "in":
+            a = (anim[1] + 1) / POP_F
+            sc = 0.92 + 0.08 * a
+        elif anim and anim[0] == "out":
+            a = 1 - (anim[1] + 1) / (FADE_F + 1)
+        if sc != 1.0:
+            layer = layer.resize((round(layer.width * sc), round(layer.height * sc)), Image.LANCZOS)
+        if a < 1.0:
+            layer = layer.copy()
+            layer.putalpha(layer.getchannel("A").point(lambda v: int(v * a)))
+        x = SAFE_L + (CARD_W - layer.width) // 2
+        y = top + (int(layer.height / sc) - layer.height) // 2
+        im.alpha_composite(layer, (x, y))
+
+    def draw(self, state, out):
+        from PIL import Image, ImageDraw
+        phase, idx, anim, page, cur = state
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.text((SAFE_L, 236), self.brand, font=self.label, fill=ACCENT, anchor="lt")
+        if phase == "end":
+            if self.end_layer is not None:
+                im.alpha_composite(self.end_layer, (SAFE_L, CARD_TOP))
+        elif phase == "hook" and self.hook_layer is not None:
+            self.place(im, self.hook_layer, CARD_TOP, anim)
+        elif phase == "beat":
+            self.place(im, self.beats[idx]["layer"], CARD_TOP, anim)
+        elif phase == "topic" and self.topic_layer is not None:
+            self.place(im, self.topic_layer, CARD_TOP + 30, anim)
+        elif phase == "line" and self.line_layer is not None:
+            self.place(im, self.line_layer, CARD_TOP + 30, None)
+        if page is not None:
+            self.caption(d, self.pages[page], cur)
+        d.text((CX, 1482), "Bölümler yapay zekâ yardımı ile hazırlanır", font=self.small, fill=MUTED, anchor="mt")
+        im.save(out, "PNG", compress_level=1)
+
+
 def ffconcat(tl, paths):
     lines = ["ffconcat version 1.0"]
     for (_t, dur, _st), p in zip(tl, paths):
@@ -455,13 +853,31 @@ def ffconcat(tl, paths):
 
 def render(ep, audio, spec, segments, words_doc, out, workdir, fix=lambda t: t):
     """Render option A to `out`. Raises on any failure (the caller degrades)."""
+    return _render(ep, audio, spec, segments, words_doc, out, workdir, fix, False)
+
+
+def render_b(ep, audio, spec, segments, words_doc, out, workdir, fix=lambda t: t):
+    """Render option B to `out`; raises NoBeats when fewer than 2 beats fit (the caller renders A)."""
+    return _render(ep, audio, spec, segments, words_doc, out, workdir, fix, True)
+
+
+def _render(ep, audio, spec, segments, words_doc, out, workdir, fix, b):
     start, dur = float(spec["start"]), float(spec["duration"])
-    units = build_units(segments, words_doc, start, dur, fix, spec.get("captions", []))
+    units = fit_units(build_units(segments, words_doc, start, dur, fix, spec.get("captions", [])))
     pages = caption_pages(units)
     if not units:
         log("no captions in the window; hook, waveform and end card only")
-    tl = timeline(units, pages, dur)
-    painter = Painter(units, pages, spec, ep, dur)
+    if b:
+        painter = PainterB(units, pages, spec, ep, dur)
+        if len(painter.beats) < 2:
+            raise NoBeats(f"{len(painter.beats)} usable beats")
+        plan = beat_plan(painter.beats, dur, painter.topic_layer is not None)
+        tl = timeline(units, pages, dur, lambda t: state_b(t, units, pages, dur, plan), plan_marks(plan))
+    else:
+        tl = timeline(units, pages, dur)
+        painter = Painter(units, pages, spec, ep, dur)
+    wave_y, wave_h = WAVE_B if b else WAVE_A
+    wave_on = f":enable='lt(t,{dur - END_CARD})'" if b else ""
     frames = Path(workdir) / "states"
     frames.mkdir(parents=True, exist_ok=True)
     paths = []
@@ -475,8 +891,8 @@ def render(ep, audio, spec, segments, words_doc, out, workdir, fix=lambda t: t):
     chain = (
         f"color=c=0x{bg}:s={W}x{H}:r={FPS}:d={dur}[bg];"
         f"[0:a]asplit=2[a1][a2];"
-        f"[a1]showwaves=s={SAFE_R - SAFE_L}x220:mode=cline:colors=0x{acc}@0.9:rate={FPS}:scale=sqrt:draw=full,format=rgba[wave];"
-        f"[bg][wave]overlay={SAFE_L}:850:shortest=1[b1];"
+        f"[a1]showwaves=s={SAFE_R - SAFE_L}x{wave_h}:mode=cline:colors=0x{acc}@0.9:rate={FPS}:scale=sqrt:draw=full,format=rgba[wave];"
+        f"[bg][wave]overlay={SAFE_L}:{wave_y}:shortest=1{wave_on}[b1];"
         f"[1:v]fps={FPS},format=rgba[ov];"
         f"[b1][ov]overlay=0:0:eof_action=repeat[b2];"
         f"color=c=0x{TRACK.lstrip('#')}:s={SAFE_R - SAFE_L}x12:r={FPS}:d={dur}[trk];"
@@ -499,7 +915,7 @@ def still(ep, spec, segments, words_doc, t, out, fix=lambda t: t):
     """One PNG frame (on the background colour) at clip time t, for review."""
     from PIL import Image
     dur = float(spec["duration"])
-    units = build_units(segments, words_doc, float(spec["start"]), dur, fix, spec.get("captions", []))
+    units = fit_units(build_units(segments, words_doc, float(spec["start"]), dur, fix, spec.get("captions", [])))
     pages = caption_pages(units)
     painter = Painter(units, pages, spec, ep, dur)
     tmp = Path(out).with_suffix(".tmp.png")

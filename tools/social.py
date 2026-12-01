@@ -162,7 +162,9 @@ def render_clip(ep, audio, spec, out, work, renderers=None):
     d = ROOT / "episodes" / ep["date"]
     tr, words = load_json(d / "transcript.json") or {}, load_json(d / "words.json")
     import seo
-    for name, fn in (renderers if renderers is not None else [("A", reel.render)]):
+    if renderers is None:  # B -> A -> legacy; B only when the clip has 2+ usable beats
+        renderers = ([("B", reel.render_b)] if reel.wants_b(spec) else []) + [("A", reel.render)]
+    for name, fn in renderers:
         try:
             fn(ep, audio, spec, tr.get("segments", []), words, out, work, seo.fix_text)
             return name
