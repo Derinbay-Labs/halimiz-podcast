@@ -5,6 +5,8 @@ name: Panel ölçümü
 # a kobe runner and commits it to master, where the panel worker reads it.
 on:
   schedule:
+    # GitHub fires this cron hours late, so kobe's "HALimiz panel-metrics" scheduled task
+    # dispatches the workflow at 23:40 Istanbul; the cron is only a fallback.
     - cron: "40 20 * * *" # 23:40 Istanbul, after the 23:07 metrics routine
   workflow_dispatch:
 

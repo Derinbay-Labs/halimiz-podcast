@@ -30,8 +30,9 @@ the source of truth; the live routine must match it.
 
 Daily chain (Istanbul time): AI bulletin 04:47 → NotebookLM audio 05:23 → publish 06:52 (pushes
 `inbox/<date>`; `.github/workflows/publish.yml` builds the release, feed and pages) → content
-07:36 → YouTube check 07:53 → distribution 08:41 and 12:37 → metrics 23:07. Publish catches up
-the previous three days when an episode is missing.
+07:36 → YouTube check 07:53 → distribution 08:41 and 12:37 → metrics 23:07. NotebookLM starts
+the audio for any of the previous three days that has no notebook, and publish catches up the
+previous four days whose audio is ready.
 
 To change a routine:
 
@@ -45,8 +46,16 @@ To change a routine:
 
 Kobe-bound routines (NotebookLM, publish, YouTube check, both distributions, metrics) run only
 while Claude Desktop is running on kobe and the PC is awake. Desktop quitting on 2026-11-18
-suspended them for three days. Keep Desktop starting at login and the PC from sleeping; after
-an outage, re-enable the suspended routines and run publish so its catch-up fills the gap.
+suspended them for three days, and again on 27–29 Nov. Keep Desktop starting at login and the
+PC from sleeping. The cloud içerik routine pushes a "⚠️ KESİNTİ" alert at 07:36 when the day's
+episode is missing. After an outage, re-enable the suspended routines, run NotebookLM (its
+catch-up starts the missing audio), then run publish once the audio is ready. A day older than
+the catch-up windows is backfilled by an agent following both prompts with the date overridden.
+
+GitHub fires this repo's cron schedules hours late (5–13 h in Nov 2026). `panel-metrics.yml` is
+therefore dispatched at 23:40 by the kobe Windows scheduled task `HALimiz panel-metrics`
+(`gh workflow run panel-metrics.yml -R Derinbay-Labs/halimiz-podcast`); its cron stays as a
+fallback and exits with "no new metrics" when the dispatch already committed.
 
 ## Product decisions
 
