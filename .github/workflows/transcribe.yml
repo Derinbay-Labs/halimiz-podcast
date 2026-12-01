@@ -105,6 +105,8 @@ jobs:
             git pull --rebase --autostash origin master
             git push origin HEAD:master
             gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref master
+            # re-rendered assets may unblock a held post (ADR 0001); the run is idempotent
+            gh workflow run distribute.yml --repo "$GITHUB_REPOSITORY" --ref master
           else
             echo "no changes"
           fi
