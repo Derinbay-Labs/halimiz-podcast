@@ -22,4 +22,4 @@ ADIMLAR
 - Bir kaynak okunamadıysa (giriş istiyor, sayfa değişmiş) şifre girmeye çalışma; o alanı boş bırak ve kapanışta belirt.
 
 KAPANIŞ
-- Kısa bildirim: "Ölçüm güncellendi: bugün N indirme, toplam takipçi M; eksik kaynaklar: …" + https://panel.derinbay.com
+- Telefona veya başka bir kanala bildirim GÖNDERME (PushNotification kullanma). Sonucu yalnızca oturumdaki son yanıtta kısaca yaz: "Ölçüm güncellendi: bugün N indirme, toplam takipçi M; eksik kaynaklar: …" + https://panel.derinbay.com

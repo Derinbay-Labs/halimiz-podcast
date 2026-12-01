@@ -47,8 +47,8 @@ To change a routine:
 Kobe-bound routines (NotebookLM, publish, YouTube check, both distributions, metrics) run only
 while Claude Desktop is running on kobe and the PC is awake. Desktop quitting on 2026-11-18
 suspended them for three days, and again on 27–29 Nov. Keep Desktop starting at login and the
-PC from sleeping. The cloud içerik routine pushes a "⚠️ KESİNTİ" alert at 07:36 when the day's
-episode is missing. After an outage, re-enable the suspended routines, run NotebookLM (its
+PC from sleeping. The cloud içerik routine writes a "⚠️ KESİNTİ" note in its session at 07:36 (no phone
+notification) when the day's episode is missing. After an outage, re-enable the suspended routines, run NotebookLM (its
 catch-up starts the missing audio), then run publish once the audio is ready. A day older than
 the catch-up windows is backfilled by an agent following both prompts with the date overridden.
 
