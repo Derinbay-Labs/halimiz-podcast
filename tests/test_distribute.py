@@ -8,7 +8,8 @@ from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 import distribute  # noqa: E402
 
-SOCIAL = {"date": "2026-12-02", "youtube": {"title": "Başlık", "description": "Açıklama"}}
+SOCIAL = {"date": "2026-12-02", "youtube": {"title": "Başlık", "description": "Açıklama"},
+          "instagram": {"caption": "Açıklama #a"}}
 
 
 def episode(root, date="2026-12-02", posts=None):
@@ -146,6 +147,115 @@ class YouTube(unittest.TestCase):
         items = [{"snippet": {"title": "Başlık ", "resourceId": {"videoId": "A"}}}]
         self.assertEqual(distribute.find_upload(items, "Başlık"), "A")
         self.assertIsNone(distribute.find_upload(items, "Başka"))
+
+
+class FakeGraph:
+    """Fake Graph API: records (method, path, params); `statuses` feeds the status polls."""
+
+    def __init__(self, statuses=("FINISHED",), media=()):
+        self.calls, self.statuses, self.media = [], list(statuses), list(media)
+
+    def __call__(self, path, token, params=None, post=False):
+        self.calls.append(("POST" if post else "GET", path, params))
+        if path.endswith("/media") and post:
+            return {"id": "CONT"}
+        if path.endswith("/media"):
+            return {"data": self.media}
+        if path == "CONT":
+            return {"status_code": self.statuses.pop(0) if len(self.statuses) > 1 else self.statuses[0]}
+        if path.endswith("/media_publish"):
+            return {"id": "MEDIA"}
+        return {"permalink": "https://instagram.com/reel/X/"}
+
+    def published(self):
+        return [c for c in self.calls if c[1].endswith("/media_publish")]
+
+
+ENV = {"INSTAGRAM_TOKEN": "tok", "INSTAGRAM_USER_ID": "17", "GITHUB_REPOSITORY": "o/r"}
+
+
+class Instagram(unittest.TestCase):
+    def setUp(self):
+        patches = [mock.patch.dict(distribute.os.environ, ENV),
+                   mock.patch.object(distribute, "resolve_redirect", lambda u: "https://signed/" + u.rsplit("/", 1)[1])]
+        for p in patches:
+            p.start()
+            self.addCleanup(p.stop)
+
+    def post(self, fake, dry_run=False):
+        sleeps = []
+        with mock.patch.object(distribute, "graph", fake):
+            out = distribute.post_instagram(Path("."), "2026-12-02", SOCIAL["instagram"], dry_run, sleeps.append)
+        return out, sleeps
+
+    def test_create_poll_publish(self):
+        fake = FakeGraph(["IN_PROGRESS", "FINISHED"])
+        out, sleeps = self.post(fake)
+        self.assertEqual(out, ("MEDIA", "https://instagram.com/reel/X/"))
+        self.assertEqual(sleeps, [60])
+        create = next(c for c in fake.calls if c[0] == "POST" and c[1] == "17/media")[2]
+        self.assertEqual(create["media_type"], "REELS")
+        self.assertEqual(create["video_url"], "https://signed/audiogram.mp4")
+        self.assertEqual(create["cover_url"], "https://signed/quote.png")
+        self.assertEqual(create["share_to_feed"], "true")
+        self.assertNotIn("is_ai_generated", create)
+        self.assertEqual(fake.published()[0][2], {"creation_id": "CONT"})
+
+    def test_error_status_never_publishes(self):
+        fake = FakeGraph(["ERROR"])
+        with self.assertRaises(RuntimeError):
+            self.post(fake)
+        self.assertEqual(fake.published(), [])
+
+    def test_timeout_never_publishes(self):
+        fake = FakeGraph(["IN_PROGRESS"])
+        with self.assertRaises(TimeoutError):
+            _, _ = self.post(fake)
+        self.assertEqual(fake.published(), [])
+
+    def test_already_posted_guard(self):
+        fake = FakeGraph(media=[{"id": "OLD", "caption": "Açıklama #a ", "permalink": "https://p"}])
+        out, _ = self.post(fake)
+        self.assertEqual(out, ("OLD", "https://p"))
+        self.assertEqual([c for c in fake.calls if c[0] == "POST"], [])
+
+    def test_dry_run_creates_nothing(self):
+        fake = FakeGraph()
+        out, _ = self.post(fake, dry_run=True)
+        self.assertIsNone(out)
+        self.assertEqual([c for c in fake.calls if c[0] == "POST"], [])
+
+    def test_missing_token_skips(self):
+        fake = FakeGraph()
+        with mock.patch.dict(distribute.os.environ, {"INSTAGRAM_TOKEN": ""}):
+            out, _ = self.post(fake)
+        self.assertIsNone(out)
+        self.assertEqual(fake.calls, [])
+
+    def test_probe_never_publishes_and_prints_status_only(self):
+        fake = FakeGraph()
+        with mock.patch.object(distribute, "graph", fake), mock.patch("builtins.print") as pr:
+            code = distribute.probe_instagram("2026-12-02", lambda s: None)
+        self.assertEqual(code, 0)
+        self.assertEqual(fake.published(), [])
+        pr.assert_called_once_with("probe: instagram FINISHED")
+
+    def test_probe_fails_on_error_status(self):
+        with mock.patch.object(distribute, "graph", FakeGraph(["ERROR"])):
+            self.assertEqual(distribute.probe_instagram("2026-12-02", lambda s: None), 1)
+
+    def test_run_records_id_and_permalink_once(self):
+        with tempfile.TemporaryDirectory() as t:
+            d = episode(t)
+            poster = mock.Mock(return_value=("MEDIA", "https://p"))
+            with mock.patch.dict(distribute.POSTERS, {"instagram": (poster, str)}):
+                run = lambda: distribute.run(Path(t), "2026-12-02", {"instagram"},
+                                             commit=mock.Mock(), check=lambda r, d: None)
+                self.assertEqual(run(), [])
+                self.assertEqual(run(), [])
+            poster.assert_called_once()
+            rec = json.loads((d / "posts.json").read_text())["instagram"]
+            self.assertEqual((rec["id"], rec["url"]), ("MEDIA", "https://p"))
 
 
 if __name__ == "__main__":

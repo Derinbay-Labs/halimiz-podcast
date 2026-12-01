@@ -9,6 +9,11 @@ on:
     branches: [master]
     paths: ["episodes/*/social.json"]
   workflow_dispatch:
+    inputs:
+      probe:
+        description: "Instagram probe: create a Reel container, wait for FINISHED, never publish"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -35,8 +40,9 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
         run: |
-          for v in "$YOUTUBE_CLIENT_ID" "$YOUTUBE_CLIENT_SECRET" "$YOUTUBE_REFRESH_TOKEN"; do
+          for v in "$YOUTUBE_CLIENT_ID" "$YOUTUBE_CLIENT_SECRET" "$YOUTUBE_REFRESH_TOKEN" "$INSTAGRAM_TOKEN"; do
             if [ -n "$v" ]; then echo "::add-mask::$v"; fi
           done
       - name: Distribute
@@ -46,4 +52,12 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-        run: python3 tools/distribute.py
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ vars.INSTAGRAM_USER_ID }}
+          PROBE: ${{ inputs.probe }}
+        run: |
+          if [ "$PROBE" = "true" ]; then
+            python3 tools/distribute.py --probe instagram
+          else
+            python3 tools/distribute.py
+          fi
