@@ -2,8 +2,10 @@ name: Transkript ve sosyal görseller
 
 # Runs after each "Bölüm yayımla" run, on demand, or when a clip.json / the tools change.
 # Transcribes with faster-whisper on the runner's CPU (~10 min for a 25-min episode),
-# renders the 60 s audiogram + quote card, uploads them to the episode's release and
-# commits the transcript so the episode page and search engines get the text.
+# renders the 60 s audiogram + quote card (tools/reel.py, ADR 0002), uploads them to the
+# episode's release and commits the transcript so the episode page and search engines get the
+# text. A date whose clip cannot be rendered at all is annotated ::error:: and skipped; the other
+# dates and the transcript commit still run.
 
 on:
   workflow_run:
@@ -24,6 +26,8 @@ on:
       - "episodes/*/clip.json"
       - "tools/transcribe.py"
       - "tools/social.py"
+      - "tools/reel.py"
+      - "tools/glossary.json"
       - ".github/workflows/transcribe.yml"
 
 permissions:
@@ -86,15 +90,24 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          set -e
+          failed=""
           for d in ${{ steps.pick.outputs.dates }}; do
             python3 tools/transcribe.py --date "$d" --threads 4 ${{ steps.pick.outputs.force == 'true' && '--force' || '' }}
-            python3 tools/social.py --date "$d"
-            gh release upload "$d" "build/social/$d/audiogram.mp4" "build/social/$d/quote.png" --repo "$GITHUB_REPOSITORY" --clobber
+            start=$(date +%s)
+            if python3 tools/social.py --date "$d"; then
+              echo "render $d: $(( $(date +%s) - start )) s"
+              gh release upload "$d" "build/social/$d/audiogram.mp4" "build/social/$d/quote.png" --repo "$GITHUB_REPOSITORY" --clobber
+            else
+              echo "::error::$d: no audiogram could be rendered; release assets not uploaded"
+              failed="$failed $d"
+            fi
           done
+          fc-match "Inter:bold" file | head -1 || true
           # assets for these dates were (re)uploaded, possibly with nothing to commit (a clip.json
           # re-render); the run is idempotent and posts only once (ADR 0001)
           gh workflow run distribute.yml --repo "$GITHUB_REPOSITORY" --ref master
+          # a render failure is reported after the transcript commit (next step), not before it
+          echo "$failed" > "$RUNNER_TEMP/render-failed"
       - name: Commit transcripts
         if: steps.pick.outputs.dates != ''
         run: |
@@ -113,3 +126,11 @@ jobs:
           fi
         env:
           GH_TOKEN: ${{ github.token }}
+      - name: Fail on unrendered clips
+        if: steps.pick.outputs.dates != ''
+        run: |
+          failed=$(cat "$RUNNER_TEMP/render-failed" 2>/dev/null || true)
+          if [ -n "${failed// /}" ]; then
+            echo "::error::no audiogram for:$failed"
+            exit 1
+          fi
