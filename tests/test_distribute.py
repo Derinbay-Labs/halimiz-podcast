@@ -87,6 +87,17 @@ class Run(unittest.TestCase):
                 distribute.run(Path(t), "2026-12-02", set(), check=lambda r, d: None)
             post.assert_not_called()
 
+    def test_channel_missing_from_social_json_is_skipped(self):
+        with tempfile.TemporaryDirectory() as t:
+            d = episode(t)
+            (d / "social.json").write_text(json.dumps({k: v for k, v in SOCIAL.items() if k != "instagram"}),
+                                           encoding="utf-8")
+            post = mock.Mock()
+            with mock.patch.dict(distribute.POSTERS, {"instagram": (post, str)}):
+                failed = distribute.run(Path(t), "2026-12-02", {"instagram"}, check=lambda r, d: None)
+            post.assert_not_called()
+            self.assertEqual(failed, [])
+
     def test_failure_is_reported(self):
         with tempfile.TemporaryDirectory() as t:
             episode(t)
