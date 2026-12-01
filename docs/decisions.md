@@ -73,9 +73,8 @@ decision issue.
     Email settings tab (the e-mail "From" name; the API calls do not set it).
 - Postiz was rejected because its stack is heavy and it needs a Meta review. Third-party
   schedulers stay out; the official APIs are called directly (ADR 0001).
-- Open (acting-ceo): the noon routine's Instagram feed scrolling and likes have no API. The
-  recommended default is to drop them when Reels move to the API and leave engagement to the
-  CEO's manual follows; the alternative is a browser-only noon routine for likes.
+- Instagram feed scrolling and likes have no API (CEO, 2026-12-01, #50): they are dropped when
+  Reels move to the API; engagement is left to the CEO's manual follows.
 - Site content: a glossary under `/sozluk/`, weekly and monthly archive pages, and per-topic
   "Son durum" paragraphs, refreshed weekly by `agents/haftalik-icerik.md`.
 

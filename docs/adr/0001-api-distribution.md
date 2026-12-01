@@ -1,5 +1,5 @@
 ---
-status: proposed
+status: accepted
 date: 2026-12-01
 deciders: architect
 consulted: team lead
@@ -144,10 +144,10 @@ browser routine's "already posted today" check prevents a double post.
 | 2 | Instagram Reels | Yes, Standard Access, no App Review | 1–2 days; first API Reel on or after 2026-12-05 | Meta developer app (Business type) with the Instagram product, Business Login for Instagram, permissions `instagram_business_basic` and `instagram_business_content_publish`; add @halimiz.podcast as an Instagram tester. Bootstrap the long-lived token. Probe: create a container with the resolved release URL and check it reaches `FINISHED`, **without publishing** (an unpublished container expires on its own). Enable `instagram`; remove step 3's upload from `dagitim-oglen.md`. | (a) Register as a Meta developer with a Facebook account and own the app; (b) accept the tester invite and approve the consent while logged in as @halimiz.podcast; (c) pass any second factor. |
 | 3 | LinkedIn page post | Yes, needs Community Management API approval | no published review time, plan for several weeks; apply on day 0 | New LinkedIn developer app associated with the HAL'imiz page, request **Community Management API** (Development tier: 500 calls/app/day, enough for one post; must reach Standard tier within 12 months by screencast review). Bootstrap the refresh token. Enable `linkedin`; remove step 2 of `dagitim-sabah.md` (X stays). | (a) Supply the legal organisation name, registered address and privacy-policy URL (access is limited to registered legal organisations; halimiz.derinbay.com has no privacy page yet); (b) verify the app as the page's super admin; (c) approve the consent as page admin; (d) verify podcast@derinbay.com if it is the form's business email. |
 
-**Open decision (acting-ceo, `decision` issue): Instagram scrolling and likes.** No API covers
+**Decided (CEO, 2026-12-01, #50): Instagram scrolling and likes are dropped.** No API covers
 feed scrolling or liking others' posts. Options: (a) keep a browser-only noon routine that
 scrolls and likes up to 3 posts; (b) drop them and leave engagement to the CEO's manual phone
-follows. Recommended default: **(b) drop**, because the likes are the only remaining browser
+follows. Chosen: **(b) drop**, because the likes are the only remaining browser
 automation on an account whose predecessor was closed for automation, and three likes a day
 add little reach. With (b), `dagitim-oglen` is retired once step 2 lands.
 
