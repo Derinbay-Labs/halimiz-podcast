@@ -41,26 +41,40 @@ decision issue.
 - Instagram: Meta permanently closed @halimizpodcast on 2026-11-20, most likely for browser
   automation posting Reels from a brand-new account. The CEO opened the business account
   @halimiz.podcast on 2026-11-21; it was suspended at signup and reinstated the same day on
-  appeal. Posting goes through Chrome, paced: no Reels for the first three days, at most one
-  a day until 2026-12-04, random start delay and waits between actions. Posts end in
-  "profildeki link".
+  appeal. Pacing: no Reels for the first three days, at most one a day until 2026-12-04, one a
+  day after that. While Reels still go through Chrome: random start delay and waits between
+  actions. Posts end in "profildeki link".
+- Distribution (CEO, 2026-12-01, issue #46, `docs/adr/0001-api-distribution.md`): YouTube
+  Shorts, Instagram Reels and the LinkedIn page post move from Chrome to the official APIs
+  (YouTube Data API v3, Instagram API with Instagram Login, LinkedIn Community Management /
+  Posts API); X stays in the browser. `içerik` commits the texts to
+  `episodes/<date>/social.json`; `.github/workflows/distribute.yml` posts them on a push or
+  dispatch trigger (never `schedule`), only for today's Istanbul date, only after the audiogram
+  is re-rendered from `clip.json`, and records post IDs in `episodes/<date>/posts.json` so a
+  channel posts once. Cutover is one channel at a time (YouTube, Instagram, LinkedIn); the PR
+  that enables a channel's API removes its browser step. Until a channel's cutover PR merges,
+  that channel keeps its browser flow. Tokens are created once by an OAuth flow piped into
+  `gh secret set` and are never printed.
 - Instagram engagement (CEO, 2026-11-21): the CEO follows accounts by hand from the phone,
   3-5 a day up to the 25 in `docs/instagram-follow.md`, more only after 2026-12-05 with no
   warnings. From 2026-11-24 the noon distribution likes at most 3 recent posts a day from
   followed AI and tech accounts; automation never follows, comments or sends messages.
-- Browser: the metrics and noon distribution routines use the dedicated kobe Chrome profile `HALimiz` (deviceId
+- Browser: the metrics routine, the X posts and, until their cutover, the noon distribution use the dedicated kobe Chrome profile `HALimiz` (deviceId
   `f17c296d-28c4-4570-a73d-01a63b5da930`), which holds only the podcast accounts. The YouTube
   subscriber count comes from the YouTube Data API (GCP project `halimiz-podcast-derinbay`, secret `YOUTUBE_API_KEY`).
 - Link order in posts:
-  - LinkedIn: the episode link first, so it becomes the preview card, then "Spotify'da takip et".
+  - LinkedIn: the episode link first, then "Spotify'da takip et". Through the API the post is an
+    article post whose card is the episode page with `quote.png` as its image.
   - X: the episode link last, after Spotify.
   - Shorts: both links.
 - Email newsletter: Buttondown, list `halimiz`. The publish workflow sends each episode. The repo
   secret is `BUTTONDOWN_API_KEY`.
   - Sender name: "HAL'imiz Ne Olacak? Günlük AI Bülteni", set as Author name on Buttondown's
     Email settings tab (the e-mail "From" name; the API calls do not set it).
-- Postiz was rejected because its stack is heavy and it needs a Meta review; the agents post
-  through Chrome.
+- Postiz was rejected because its stack is heavy and it needs a Meta review. Third-party
+  schedulers stay out; the official APIs are called directly (ADR 0001).
+- Instagram feed scrolling and likes have no API (CEO, 2026-12-01, #50): they are dropped when
+  Reels move to the API; engagement is left to the CEO's manual follows.
 - Site content: a glossary under `/sozluk/`, weekly and monthly archive pages, and per-topic
   "Son durum" paragraphs, refreshed weekly by `agents/haftalik-icerik.md`.
 
