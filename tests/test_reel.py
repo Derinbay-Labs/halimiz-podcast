@@ -155,6 +155,15 @@ class Layout(unittest.TestCase):
         self.assertIn("anthropic", reel.keywords(["Anthropic frene bastı"]))
 
 
+def _have_pillow():
+    try:
+        import PIL  # noqa: F401
+    except ImportError:
+        return False
+    return True
+
+
+@unittest.skipUnless(_have_pillow(), "needs Pillow")
 class SafeZone(unittest.TestCase):
     """Spec 8: content inside the safe box x 60-940; captions >= 64 px and fitted by width."""
 
