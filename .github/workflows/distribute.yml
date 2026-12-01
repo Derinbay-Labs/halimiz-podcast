@@ -1,0 +1,49 @@
+name: Dağıtım
+
+# Posts today's episode to the API channels (docs/adr/0001-api-distribution.md). No schedule:
+# the push trigger fires on içerik's social.json commit, transcribe.yml dispatches after a
+# re-render, and kobe's "HALimiz distribute" task dispatches at 12:45 as a backstop. The run is
+# idempotent and only ever takes today's Istanbul date.
+on:
+  push:
+    branches: [master]
+    paths: ["episodes/*/social.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: distribute
+  cancel-in-progress: false
+
+jobs:
+  distribute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # Enabled channels, comma separated. Enabling a channel is a one-line change here.
+      ENABLED_CHANNELS: youtube
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          # always the latest master, so a queued or re-run job sees the current posts.json
+          ref: master
+          fetch-depth: 0
+      - name: Mask tokens
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          for v in "$YOUTUBE_CLIENT_ID" "$YOUTUBE_CLIENT_SECRET" "$YOUTUBE_REFRESH_TOKEN"; do
+            if [ -n "$v" ]; then echo "::add-mask::$v"; fi
+          done
+      - name: Distribute
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 tools/distribute.py

@@ -92,6 +92,9 @@ jobs:
             python3 tools/social.py --date "$d"
             gh release upload "$d" "build/social/$d/audiogram.mp4" "build/social/$d/quote.png" --repo "$GITHUB_REPOSITORY" --clobber
           done
+          # assets for these dates were (re)uploaded, possibly with nothing to commit (a clip.json
+          # re-render); the run is idempotent and posts only once (ADR 0001)
+          gh workflow run distribute.yml --repo "$GITHUB_REPOSITORY" --ref master
       - name: Commit transcripts
         if: steps.pick.outputs.dates != ''
         run: |

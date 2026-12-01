@@ -45,7 +45,7 @@ decision issue.
   day after that. While Reels still go through Chrome: random start delay and waits between
   actions. Posts end in "profildeki link".
 - Distribution (CEO, 2026-12-01, issue #46, `docs/adr/0001-api-distribution.md`): YouTube
-  Shorts, Instagram Reels and the LinkedIn page post move from Chrome to the official APIs
+  Shorts (step 1 of the cutover, issue #51; switches on when the YouTube secrets exist, #52), Instagram Reels and the LinkedIn page post move from Chrome to the official APIs
   (YouTube Data API v3, Instagram API with Instagram Login, LinkedIn Community Management /
   Posts API); X stays in the browser. `içerik` commits the texts to
   `episodes/<date>/social.json`; `.github/workflows/distribute.yml` posts them on a push or
