@@ -569,7 +569,7 @@ def close_section(show):
 </section>
 <footer class="bot">
   <span>{e(show['copyright'])}</span>
-  <span><a href="/hakkinda/">Hakkında</a><a href="/konu/">Konular</a><a href="/sozluk/">Sözlük</a><a href="{show['publisher_url']}">Derinbay Labs</a><a href="{feed}">RSS</a></span>
+  <span><a href="/hakkinda/">Hakkında</a><a href="/konu/">Konular</a><a href="/sozluk/">Sözlük</a><a href="/gizlilik/">Gizlilik</a><a href="{show['publisher_url']}">Derinbay Labs</a><a href="{feed}">RSS</a></span>
 </footer>"""
 
 
@@ -934,6 +934,28 @@ def build_pages(root, show, episodes, notes_md, notes_html=None, extras=None):
             "HAL'imiz Ne Olacak? nasıl hazırlanıyor: kaynak seçimi, yapay zekâ kullanımı, doğrulama, tarafsızlık ve düzeltme ilkeleri.",
             f"{site}/hakkinda/", body, ld, og_image(root, site, show, "home")), encoding="utf-8")
         sitemap.append((f"{site}/hakkinda/", None))
+
+    # ----- privacy policy: /gizlilik/ -----
+    privacy_md = root / "gizlilik.md"
+    if privacy_md.exists():
+        md = privacy_md.read_text(encoding="utf-8")
+        h1 = next((l[2:].strip() for l in md.splitlines() if l.startswith("# ")), "Gizlilik politikası")
+        (root / "gizlilik").mkdir(exist_ok=True)
+        body = "\n".join([header(show, False), f"""<section class="page-head">
+  {crumbs([("Ana sayfa", "/"), (h1, None)])}
+  <h1>{e(h1)}</h1>
+  <p>Hesap yok, takip yok: sitenin hangi verileri topladığı ve topladığı veriyi nasıl kullandığı.</p>
+</section>
+<article class="prose">{md_block(md)}</article>""", close_section(show)])
+        ld = {"@context": "https://schema.org", "@graph": [
+            {"@type": "WebPage", "url": f"{site}/gizlilik/", "name": h1, "inLanguage": "tr",
+             "publisher": {"@id": org["@id"]}, "isPartOf": {"@id": f"{site}/#site"}},
+            breadcrumb_ld(site, [("Ana sayfa", "/"), (h1, "/gizlilik/")])]}
+        (root / "gizlilik" / "index.html").write_text(page(
+            show, f"{h1} | {show['title']}",
+            "HAL'imiz Ne Olacak? gizlilik politikası: hesap yok, çerezsiz ölçüm, isteğe bağlı bülten; yayıncının API erişimi yalnızca kendi içeriğini paylaşmak içindir.",
+            f"{site}/gizlilik/", body, ld, og_image(root, site, show, "home")), encoding="utf-8")
+        sitemap.append((f"{site}/gizlilik/", None))
 
     # ----- glossary: /sozluk/ -----
     _pm.build_glossary(root, show, episodes, extras, sitemap, site)
