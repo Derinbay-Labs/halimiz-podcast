@@ -17,7 +17,7 @@ GOOGLE DRIVE KOPYASI (NotebookLM için)
 - HTML yapısı: <h1>AI ve Teknoloji Bülteni: <tarih ve gün></h1>, ardından <p><b>Günün öne çıkanı:</b> …</p>, <h2>Öne çıkanlar</h2> altında her haber için <p><b>başlık</b> metin <a href="url">kaynak</a></p>, <h2>Diğer gelişmeler</h2> altında <ul><li>…</li></ul>. Elle "-" veya "•" yazma. İçerik Claude Docs bölümüyle aynı olsun.
 - Aynı başlıkta dosya zaten varsa yenisini oluşturma (önce search_files ile kontrol et: parentId = klasör id ve title = o günün başlığı).
 - Oluşturduktan sonra get_file_metadata ile içeriğin geldiğini doğrula.
-- Klasör bulunamazsa veya dosya oluşturulamazsa bunu kapanış bildiriminde açıkça belirt; Claude Docs güncellemesi yine de tamamlanmış olsun.
+- Klasör bulunamazsa veya dosya oluşturulamazsa bunu kapanış mesajında açıkça belirt; Claude Docs güncellemesi yine de tamamlanmış olsun.
 
 ARAŞTIRMA
 - Son 24 saatteki (gerekirse son 48 saat) yapay zeka dünyasında ses getiren haberleri, konuşmaları, açıklamaları ve yenilikleri tara. Odak: yeni model/ürün lansmanları, büyük şirketlerin (OpenAI, Anthropic, Google/DeepMind, Meta, Microsoft, xAI, Mistral, DeepSeek, Alibaba/Qwen, NVIDIA vb.) duyuruları, öne çıkan araştırmalar ve benchmark'lar, ajan/geliştirici araçları, yatırım ve satın almalar, regülasyon ve politika gelişmeleri, sektörde konuşulan önemli röportaj/açıklamalar. Genel teknolojide de büyük ses getiren haberleri ekle.
@@ -35,5 +35,6 @@ Her haber için: kalın başlık, 1-3 cümle ne olduğu ve neden önemli, sonund
 Daha az kritik ama bilinmeye değer haberler; her biri tek satır + kaynak linki.
 
 KAPANIŞ
-- Her iki yer güncellendikten sonra son mesajın, bildirime gidecek şekilde kısa olsun: günün en önemli 2-3 başlığını tek cümlede say, o ayın Claude Docs dokümanının linkini ve o günün Google Doc linkini ver. Yeni ay dokümanı açıldıysa bunu da belirt.
+- Telefona veya başka bir kanala bildirim GÖNDERME (PushNotification kullanma).
+- Her iki yer güncellendikten sonra son mesajın kısa olsun (yalnızca oturumdaki son yanıt): günün en önemli 2-3 başlığını tek cümlede say, o ayın Claude Docs dokümanının linkini ve o günün Google Doc linkini ver. Yeni ay dokümanı açıldıysa bunu da belirt.
 - Bir sorun çıkarsa (Arşiv veya aylık doküman açılmazsa, yazılamazsa, Drive dosyası oluşturulamazsa) bunu açıkça belirt.

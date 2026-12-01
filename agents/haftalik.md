@@ -11,7 +11,7 @@ ADIMLAR
 2. metrics.json'dan geçen 7 günü (pazartesi–pazar) ve önceki 7 günü çıkar: toplam ve ortalama günlük indirme, uygulama kırılımı, takipçi değişimi (platform başına), site ziyareti, YouTube ve Shorts izlenmesi, en çok dinlenen 3 bölüm, ajan arızaları (status bad/warn olan günler).
 3. Raporu sekmenin EN ÜSTÜNE "## <hafta aralığı>" başlığıyla yaz: tek cümle özet; sayılar tablosu (metrik | bu hafta | geçen hafta | değişim); hedefe göre durum (90 günlük hedefe doğrusal gidişte bu hafta nerede olmalıydık, neredeyiz); ne işe yaradı / ne yaramadı (3-5 madde, kanal bazında); gelecek hafta planı (3-5 madde).
 4. Reklam bölümü (kampanya varsa): kampanya başına harcama, tıklama başına maliyet, takipçi başına maliyet; plan dokümanındaki ölçütlere göre her kampanya için DURDUR / SÜRDÜR / BÜYÜT önerisi ve gerekçesi. Hiçbir bütçe değişikliğini kendin uygulama; öneriyi metrics.json'daki "suggestions" dizisine {date, text, status: "pending"} olarak ekle (add_repo ile depoyu push erişimiyle ekle, klonla; commit kimliği user.name "Derinbay Labs", user.email "podcast@derinbay.com"; mesaj "Öneri: <tarih>"; push). Taylan onaylarsa uygulama ayrı yapılır.
-5. Kapanış mesajını bildirime uygun kısa yaz: haftanın 2-3 ana sayısı, en önemli bulgu, bekleyen öneri sayısı, rapor linki.
+5. Telefona veya başka bir kanala bildirim GÖNDERME (PushNotification kullanma). Kapanış mesajını yalnızca oturumdaki son yanıtta kısa yaz: haftanın 2-3 ana sayısı, en önemli bulgu, bekleyen öneri sayısı, rapor linki.
 
 KURALLAR
 - Sayıları yalnızca metrics.json'dan al; eksik veriyi "veri yok" diye yaz, tahmin etme. Para harcayan hiçbir işlem yapma.

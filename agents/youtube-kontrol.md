@@ -19,4 +19,4 @@ KURALLAR
 - Giriş ekranı, doğrulama kodu, hesap uyarısı veya beklenmedik diyalog çıkarsa şifre/kod girmeye çalışma; dur ve bildir.
 
 KAPANIŞ
-- Kısa bildirim: "YouTube: N bölüm RSS'ten geldi, M tanesi herkese açık yapıldı; bugünkü bölüm <geldi/henüz gelmedi>." Sorun varsa hangi adımda takıldığını yaz.
+- Telefona veya başka bir kanala bildirim GÖNDERME (PushNotification kullanma). Sonucu yalnızca oturumdaki son yanıtta kısaca yaz: "YouTube: N bölüm RSS'ten geldi, M tanesi herkese açık yapıldı; bugünkü bölüm <geldi/henüz gelmedi>." Sorun varsa hangi adımda takıldığını yaz.

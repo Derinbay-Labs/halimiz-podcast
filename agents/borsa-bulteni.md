@@ -10,7 +10,7 @@ HEDEF DOKÜMAN
 PORTFÖY VERİSİ (Taylan'ın kendi pozisyonları)
 - Kaynak: Google Drive'da "personal-finance-export" klasöründeki "portfoy.csv" dosyası (Taylan'ın personal-finance uygulaması her gece PostgreSQL'den buraya yazar). Google Drive araçlarıyla (mcp__Google_Drive__search_files, ardından read_file_content veya download_file_content) bul ve oku. Aynı adlı Google Sheet varsa onu da kabul et.
 - Beklenen sütunlar: sembol, ad, tur (hisse/etf/fon), piyasa (US/BIST/TEFAS vb.), adet, ort_maliyet, para_birimi, guncelleme_tarihi. Sütun adları biraz farklıysa anlamına göre eşleştir.
-- Dosya yoksa, okunamıyorsa veya guncelleme_tarihi 3 günden eskiyse: portföy bölümüne tek satır yaz ("Portföy dosyası bulunamadı/eski — son güncelleme: …") ve bunu kapanış bildiriminde de belirt. Bülteni yine de tamamla.
+- Dosya yoksa, okunamıyorsa veya guncelleme_tarihi 3 günden eskiyse: portföy bölümüne tek satır yaz ("Portföy dosyası bulunamadı/eski — son güncelleme: …") ve bunu kapanış mesajında da belirt. Bülteni yine de tamamla.
 - GİZLİLİK: Dokümana adet, toplam tutar, maliyet tutarı veya portföy değeri YAZMA; yalnızca yüzdeler (günlük %, maliyete göre %) ve yorum. Bu veriyi doküman dışında hiçbir yere gönderme.
 
 ZAMANLAMA BAĞLAMI
@@ -53,5 +53,6 @@ Bugünkü bilançolar, makro veriler, Fed konuşmaları (saatleri İstanbul saat
 Sonuna tek satır: "Bu bülten yatırım tavsiyesi değildir."
 
 KAPANIŞ
-- Doküman güncellendikten sonra son mesajın kısa olsun (bildirime gidecek): günün en önemli 2-3 başlığını tek cümlede say (portföyde kayda değer bir hareket varsa onu da kat) ve doküman linkini ver.
+- Telefona veya başka bir kanala bildirim GÖNDERME (PushNotification kullanma).
+- Doküman güncellendikten sonra son mesajın kısa olsun (yalnızca oturumdaki son yanıt): günün en önemli 2-3 başlığını tek cümlede say (portföyde kayda değer bir hareket varsa onu da kat) ve doküman linkini ver.
 - Bir sorun çıkarsa (portföy dosyası dahil) açıkça belirt.

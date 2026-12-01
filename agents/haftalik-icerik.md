@@ -20,4 +20,4 @@ KURALLAR
 - Hiçbir platforma gönderi atma, hiçbir hesaba giriş yapma.
 
 KAPANIŞ
-- Kısa bildirim: "Haftalık içerik güncellendi: <hafta> özeti yazıldı, N konu özeti güncellendi, sözlüğe eklenenler: …" + https://halimiz.derinbay.com/hafta/<yıl>-w<hafta>/ . Sorun olduysa hangi adımda takıldığını yaz.
+- Telefona veya başka bir kanala bildirim GÖNDERME (PushNotification kullanma). Sonucu yalnızca oturumdaki son yanıtta kısaca yaz: "Haftalık içerik güncellendi: <hafta> özeti yazıldı, N konu özeti güncellendi, sözlüğe eklenenler: …" + https://halimiz.derinbay.com/hafta/<yıl>-w<hafta>/ . Sorun olduysa hangi adımda takıldığını yaz.

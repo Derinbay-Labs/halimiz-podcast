@@ -22,4 +22,4 @@ KURALLAR
 - Yorumlara yanıt verme, başka hesapları takip etme, beğeni atma; sadece belirtilen gönderiler. Panel verisine (metrics.json) dokunma.
 
 KAPANIŞ
-- Kısa bildirim: "LinkedIn ve X gönderileri yayında" + linkler; atlanan veya başarısız olanları açıkça yaz.
+- Telefona veya başka bir kanala bildirim GÖNDERME (PushNotification kullanma). Sonucu yalnızca oturumdaki son yanıtta kısaca yaz: "LinkedIn ve X gönderileri yayında" + linkler; atlanan veya başarısız olanları açıkça belirt.
