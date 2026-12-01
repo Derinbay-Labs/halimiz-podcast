@@ -303,5 +303,249 @@ class RenderSmoke(unittest.TestCase):
             self.assertAlmostEqual(float(st["duration"]), 12.0, delta=0.1)
 
 
+BSEGS = [{"start": 100.0 + 3 * i, "end": 102.8 + 3 * i, "text": f"Cümle {i} burada."} for i in range(30)]
+BSPEC = {"start": 100.0, "duration": 60.0}
+
+
+def beat(at, **kw):
+    return {"at": at, "kind": "number", "value": "6 hafta", "label": "Ön eğitim ertelendi", "icon": "pause", **kw}
+
+
+def parse_beats(beats, **extra):
+    raw = json.dumps({**BSPEC, "hook": "Kanca", "topic": "Konu", "beats": beats, **extra})
+    return reel.parse_clip(raw, "Başlık", 600.0, BSEGS)
+
+
+class Beats(unittest.TestCase):
+    def test_at_is_episode_time_and_snaps_to_a_segment_start(self):
+        spec = parse_beats([beat(115.2), beat(136.0)])
+        self.assertEqual([(b["at"], b["t"]) for b in spec["beats"]], [(115.0, 15.0), (136.0, 36.0)])
+        self.assertTrue(reel.wants_b(spec))
+
+    def test_invalid_beats_are_dropped_not_fatal(self):
+        bad = [beat(115.0, kind="gif"), beat(118.0, value=" "), beat(121.0, label=5), beat(7.0),
+               beat(100.9), "x", beat(124.0), beat(130.0), dict(beat(110.9), at="a")]
+        spec = parse_beats(bad)
+        self.assertEqual([b["at"] for b in spec["beats"]], [124.0, 130.0])
+
+    def test_beat_before_the_clip_or_too_late_is_dropped(self):
+        spec = parse_beats([beat(99.0), beat(103.0), beat(151.0), beat(157.0)])
+        self.assertEqual([b["at"] for b in spec["beats"]], [103.0, 151.0])   # 151 + 3.5 <= 160 - 3
+
+    def test_beats_are_at_least_6_s_apart_and_at_most_4(self):
+        spec = parse_beats([beat(106.0), beat(109.0), beat(112.0), beat(118.0), beat(124.0), beat(130.0),
+                            beat(136.0)])
+        self.assertEqual([b["at"] for b in spec["beats"]], [106.0, 112.0, 118.0, 124.0])
+
+    def test_unknown_icon_keeps_the_beat_without_an_icon(self):
+        spec = parse_beats([beat(106.0, icon="openai-logo"), beat(115.0, icon="chip")])
+        self.assertEqual([b["icon"] for b in spec["beats"]], [None, "chip"])
+
+    def test_fewer_than_two_valid_beats_or_no_hook_and_topic_means_A(self):
+        self.assertFalse(reel.wants_b(parse_beats([beat(106.0)])))
+        self.assertFalse(reel.wants_b(parse_beats([])))
+        two = [beat(106.0), beat(115.0)]
+        self.assertFalse(reel.wants_b(reel.parse_clip(json.dumps({**BSPEC, "beats": two}), "Başlık", 600.0, BSEGS)))
+        self.assertTrue(reel.wants_b(reel.parse_clip(json.dumps({**BSPEC, "topic": "Konu", "beats": two}),
+                                                     "Başlık", 600.0, BSEGS)))
+        self.assertFalse(reel.wants_b({}))
+
+    def test_beats_field_not_a_list_is_ignored(self):
+        self.assertEqual(parse_beats("x")["beats"], [])
+        self.assertEqual(reel.parse_clip(None, "T")["beats"], [])
+
+
+class BTimeline(unittest.TestCase):
+    BEATS = [{"t": 10.0}, {"t": 30.0}, {"t": 45.0}]
+
+    def setUp(self):
+        self.plan = reel.beat_plan(self.BEATS, 60.0)
+        self.units = [(i * 0.5, i * 0.5 + 0.45, "söz") for i in range(110)]
+        self.pages = reel.make_pages(self.units)
+
+    def state(self, t):
+        return reel.state_b(t, self.units, self.pages, 60.0, self.plan)
+
+    def test_plan_windows(self):
+        self.assertEqual(self.plan["topic"], (2.5, 6.0))
+        self.assertEqual(self.plan["beats"], [(0, 10.0, 13.5), (1, 30.0, 33.5), (2, 45.0, 48.5)])
+        self.assertIsNone(reel.beat_plan([{"t": 3.0}], 60.0)["topic"])   # under 0.8 s left for it
+        self.assertEqual(reel.beat_plan([{"t": 4.0}], 60.0)["topic"], (2.5, 4.0))
+        self.assertEqual(reel.beat_plan([{"t": 1.0}], 60.0)["beats"], [(0, 2.5, 4.5)])  # held until the hook ends
+
+    def test_phases(self):
+        self.assertEqual([self.state(t)[0] for t in (0.0, 2.6, 7.0, 11.0, 20.0, 57.5)],
+                         ["hook", "topic", "line", "beat", "line", "end"])
+        self.assertEqual(self.state(11.0)[1], 0)
+        self.assertEqual(self.state(31.0)[1], 1)
+
+    def test_card_motion_is_8_frames_in_and_6_frames_out(self):
+        def a(t):
+            return reel.card_anim(t, 10.0, 13.5)
+        self.assertEqual(a(10.0), ("in", 0))
+        self.assertEqual(a(10.0 + 7 / 30), ("in", 7))
+        self.assertIsNone(a(10.0 + 8 / 30))
+        self.assertIsNone(a(12.0))
+        self.assertEqual(a(13.5 - 6 / 30), ("out", 0))
+        self.assertEqual(a(13.49), ("out", 5))
+        self.assertIsNone(reel.card_anim(0.0, 0.0, 2.5, pop=False))   # frame 0 is fully composed
+        self.assertEqual(reel.card_anim(2.4, 0.0, 2.5, pop=False)[0], "out")
+
+    def test_timeline_changes_exactly_at_card_frames(self):
+        tl = reel.timeline(self.units, self.pages, 60.0, self.state, reel.plan_marks(self.plan))
+        self.assertAlmostEqual(sum(d for _t, d, _s in tl), 60.0, places=3)
+        for (t0, d0, _s), (t1, _d, _s2) in zip(tl, tl[1:]):
+            self.assertAlmostEqual(t0 + d0, t1, places=3)
+        starts = [round(t, 3) for t, _d, s in tl if s[0] == "beat"]
+        self.assertIn(10.0, starts)
+        self.assertIn(round(10.0 + 8 / 30, 3), starts)          # pop-in is over: a new state
+        self.assertEqual([s[2] for t, _d, s in tl if s[0] == "beat" and 10 <= t < 10.3][:2], [("in", 0), ("in", 1)])
+        self.assertEqual(tl[0][0], 0.0)
+        self.assertGreaterEqual(tl[0][1], reel.FIRST_HOLD)       # frame 0 holds
+
+
+class Icons(unittest.TestCase):
+    def test_the_12_icon_files_match_the_spec_keys(self):
+        self.assertEqual(len(reel.ICON_KEYS), 12)
+        self.assertEqual(sorted(reel.ICON_KEYS), sorted(p.stem for p in reel.ICON_DIR.glob("*.png")))
+
+    @unittest.skipUnless(_have_pillow(), "needs Pillow")
+    def test_icons_are_square_alpha_masks(self):
+        from PIL import Image
+        for k in reel.ICON_KEYS:
+            im = Image.open(reel.ICON_DIR / f"{k}.png")
+            self.assertEqual(im.mode, "RGBA", k)
+            self.assertEqual(im.size[0], im.size[1], k)
+            self.assertIsNotNone(im.getchannel("A").getbbox(), k)
+            self.assertEqual(im.getchannel("A").getpixel((0, 0)), 0, k)
+
+
+class SplitWide(unittest.TestCase):
+    def test_wide_phrase_chunk_is_split_into_words_sharing_its_time(self):
+        out = reel.split_wide([(0.0, 3.0, "bir ikiiii"), (3.0, 4.0, "tek")], lambda t: 900 if " " in t else 10)
+        self.assertEqual([u[2] for u in out], ["bir", "ikiiii", "tek"])
+        self.assertAlmostEqual(out[0][1], 1.0)
+        self.assertEqual((out[1][0], out[1][1]), (out[0][1], 3.0))
+
+
+@unittest.skipUnless(_have_pillow(), "needs Pillow")
+class BSafeZone(unittest.TestCase):
+    EP = {"title": "Test bölümü", "date": "2026-12-01"}
+    SPEC = {"hook": "Yapay zekâ düzenleyicilerle karşı karşıya", "hook_given": True, "topic": "Güvenlik testleri",
+            "beats": [dict(beat(106.0), t=6.0, tag="GÜVENLİK", label="Yeni modeller karantinada bekletilecek",
+                           value="60–90 gün"),
+                      dict(beat(120.0), t=20.0, kind="term", value="Alignment", label="", icon="shield"),
+                      dict(beat(130.0), t=30.0, kind="chapter", value="Yeni bir bölüm başlıyor", tag="KONU"),
+                      dict(beat(140.0), t=40.0, icon="chart-down", value="−%8")]}
+
+    def painter(self, spec=None):
+        words = "Anthropic yeni modelin ön eğitimini erteledi ve güvenlik testleri beklenenden çok uzun sürdü"
+        units = [(i * 0.5, i * 0.5 + 0.45, w) for i, w in enumerate(words.split())]
+        return reel.PainterB(units, reel.caption_pages(units), spec or self.SPEC, self.EP, 60.0)
+
+    def test_every_phase_stays_inside_the_safe_box(self):
+        from PIL import Image
+        p = self.painter()
+        self.assertEqual(len(p.beats), 4)
+        states = [("hook", None, None, 0, 0), ("hook", None, ("out", 2), 0, 1), ("topic", None, ("in", 3), 0, 1),
+                  ("line", None, None, 0, None), ("end", None, None, None, None)]
+        states += [("beat", i, a, 0, 0) for i in range(4) for a in (None, ("in", 0), ("in", 7), ("out", 5))]
+        with tempfile.TemporaryDirectory() as tmp:
+            for n, st in enumerate(states):
+                out = Path(tmp) / f"{n}.png"
+                p.draw(st, out)
+                box = Image.open(out).getchannel("A").getbbox()
+                self.assertGreaterEqual(box[0], reel.SAFE_L, st)
+                self.assertLessEqual(box[2], reel.SAFE_R, st)
+                self.assertGreaterEqual(box[1], 220, st)
+                self.assertLessEqual(box[3], 1540, st)
+
+    def test_cards_end_above_the_waveform_and_captions(self):
+        p = self.painter()
+        self.assertLessEqual(reel.CARD_TOP + p.hook_layer.height, reel.WAVE_B[0])
+        for b in p.beats:
+            self.assertLessEqual(reel.CARD_TOP + b["layer"].height, reel.WAVE_B[0])
+        self.assertLessEqual(reel.CARD_TOP + p.end_layer.height, 1170)
+
+    def test_a_beat_whose_value_cannot_fit_one_line_is_dropped(self):
+        spec = dict(self.SPEC, beats=[dict(self.SPEC["beats"][0], value="çok uzun bir değer " * 3),
+                                      self.SPEC["beats"][1], self.SPEC["beats"][3]])
+        self.assertEqual([b["kind"] for b in self.painter(spec).beats], ["term", "number"])
+
+    def test_missing_hook_uses_the_first_beat_as_the_hook(self):
+        p = self.painter(dict(self.SPEC, hook="Başlıktan", hook_given=False))
+        self.assertIs(p.hook_layer, p.beats[0]["layer"])
+
+    def test_captions_stay_64px(self):
+        self.assertGreaterEqual(self.painter().cap.size, 64)
+
+
+@unittest.skipUnless(_have_render_tools(), "needs Pillow and ffmpeg")
+class RenderBSmoke(unittest.TestCase):
+    EP = {"date": "2026-12-01", "title": "Deneme bölümü", "summary": "x"}
+
+    def test_b_renders_1080x1920_30fps_with_duration_and_overlay_positions(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            audio = tmp / "a.wav"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "sine=f=220:d=20", str(audio)],
+                           check=True)
+            out = tmp / "o.mp4"
+            spec = {"start": 0.0, "duration": 12.0, "hook": "Kanca metni", "hook_given": True, "topic": "Konu",
+                    "captions": [], "beats": [dict(beat(0), t=3.0, at=3.0), dict(beat(0), t=7.0, at=7.0)]}
+            seen = []
+            real = subprocess.run
+
+            def spy(cmd, **kw):
+                seen.append(cmd)
+                return real(cmd, **kw)
+            with mock.patch.object(reel.subprocess, "run", spy):
+                reel.render_b(self.EP, audio, spec, SEGS, WORDS, out, tmp / "w", fix)
+            chain = seen[0][seen[0].index("-filter_complex") + 1]
+            self.assertIn("overlay=60:1000", chain)
+            self.assertIn("enable='lt(t,9.0)'", chain)
+            r = real(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                      "stream=width,height,r_frame_rate,duration", "-of", "json", str(out)],
+                     capture_output=True, text=True, check=True)
+            st = json.loads(r.stdout)["streams"][0]
+            self.assertEqual((st["width"], st["height"], st["r_frame_rate"]), (1080, 1920, "30/1"))
+            self.assertAlmostEqual(float(st["duration"]), 12.0, delta=0.1)
+
+    def test_b_raises_nobeats_when_fewer_than_two_beats_fit(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            spec = {"start": 0.0, "duration": 12.0, "hook": "K", "hook_given": True, "captions": [],
+                    "beats": [dict(beat(0), t=3.0, at=3.0)]}
+            with self.assertRaises(reel.NoBeats):
+                reel.render_b(self.EP, "a.wav", spec, SEGS, WORDS, Path(tmp) / "o.mp4", tmp, fix)
+
+
+class LadderB(unittest.TestCase):
+    EP = {"date": "1999-01-01", "title": "T", "summary": "S"}
+    SPEC = {"start": 0, "duration": 50, "hook_given": True, "hook": "K", "beats": [{"t": 5.0}, {"t": 15.0}]}
+
+    def run_default(self, b, a, legacy, spec=None):
+        with mock.patch.object(reel, "render_b", b), mock.patch.object(reel, "render", a), \
+                mock.patch.object(social, "legacy_audiogram", legacy), \
+                mock.patch.object(social, "segments", lambda *x: []):
+            return social.render_clip(self.EP, "a.mp3", spec or self.SPEC, "o", "w")
+
+    def test_default_ladder_is_B_then_A_then_legacy(self):
+        b, a, legacy = mock.Mock(), mock.Mock(), mock.Mock()
+        self.assertEqual(self.run_default(b, a, legacy), "B")
+        a.assert_not_called()
+        b, a = mock.Mock(side_effect=reel.NoBeats("1")), mock.Mock()
+        self.assertEqual(self.run_default(b, a, legacy), "A")
+        a.assert_called_once()
+        legacy.assert_not_called()
+        self.assertEqual(self.run_default(mock.Mock(side_effect=ValueError), mock.Mock(side_effect=RuntimeError),
+                                          legacy), "legacy")
+        legacy.assert_called_once()
+
+    def test_clip_without_two_beats_skips_B(self):
+        b, a = mock.Mock(), mock.Mock()
+        self.assertEqual(self.run_default(b, a, mock.Mock(), dict(self.SPEC, beats=[{"t": 5.0}])), "A")
+        b.assert_not_called()
+
+
 if __name__ == "__main__":
     unittest.main()
