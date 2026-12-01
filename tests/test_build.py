@@ -53,5 +53,31 @@ class FitDescription(unittest.TestCase):
             self.assertLessEqual(len(out), build.DESCRIPTION_CAP, ep["date"])
 
 
+class PrivacyPage(unittest.TestCase):
+    def test_page_built_linked_and_in_sitemap(self):
+        import tempfile
+        import shutil
+        import pages
+        import json
+        root = build.ROOT
+        show, episodes = build.load()
+        extras = {ep["date"]: build.seo.episode_extras(root, ep, build.notes_md(ep)) for ep in episodes}
+        # build into a scratch copy so the committed output is untouched
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            for name in ("hakkinda.md", "gizlilik.md"):
+                shutil.copy(root / name, tmp / name)
+            for d in ("assets", "episodes"):
+                if (root / d).exists():
+                    shutil.copytree(root / d, tmp / d)
+            sitemap = pages.build_pages(tmp, show, episodes[:3], build.notes_md, build.notes_html, extras)
+            html = (tmp / "gizlilik" / "index.html").read_text(encoding="utf-8")
+            self.assertIn("Gizlilik politikası", html)
+            self.assertIn("podcast@derinbay.com", html)
+            self.assertIn('href="/gizlilik/"', (tmp / "hakkinda" / "index.html").read_text(encoding="utf-8"))
+            self.assertIn(f"{show['site_url']}/gizlilik/", [u for u, _ in sitemap])
+            self.assertIn("/gizlilik/</loc>", (tmp / "sitemap.xml").read_text(encoding="utf-8"))
+
+
 if __name__ == "__main__":
     unittest.main()

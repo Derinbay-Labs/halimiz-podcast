@@ -99,7 +99,7 @@ jobs:
           git config user.name "Derinbay Labs"
           git config user.email "podcast@derinbay.com"
           # every file build.py writes, so nothing generated is left unstaged
-          git add -A episodes bolum konu sozluk hafta arsiv hakkinda feed.xml index.html sitemap.xml 404.html robots.txt
+          git add -A episodes bolum konu sozluk hafta arsiv hakkinda gizlilik feed.xml index.html sitemap.xml 404.html robots.txt
           git status --short
           if git commit -m "Transkript: ${{ steps.pick.outputs.dates }}"; then
             git pull --rebase --autostash origin master
