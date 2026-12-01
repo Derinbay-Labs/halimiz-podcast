@@ -1,0 +1,892 @@
+{
+ "date": "2026-11-27",
+ "language": "tr",
+ "duration": 833.13,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 1.76,
+   "text": "Halimiz ne olacağa hoş geldiniz."
+  },
+  {
+   "start": 2.1,
+   "end": 4.42,
+   "text": "Bu bölüm yapay zeka yardımıyla hazırlanmıştır."
+  },
+  {
+   "start": 4.94,
+   "end": 7.8,
+   "text": "Ya şöyle bir an için gökyüzüne baktığınızı hayal edin."
+  },
+  {
+   "start": 8.22,
+   "end": 12.78,
+   "text": "Orada, hani o yıldızların arasında tamamen güneş enerjisiyle çalışan"
+  },
+  {
+   "start": 12.78,
+   "end": 17.42,
+   "text": "ve sizin için kod yazan 1 milyon devasa bilgisayar var."
+  },
+  {
+   "start": 17.76,
+   "end": 20.04,
+   "text": "Kulağa tam bir bilim kurgu filmi gibi geliyor değil mi?"
+  },
+  {
+   "start": 20.14,
+   "end": 20.9,
+   "text": "Aynen öyle."
+  },
+  {
+   "start": 21.4,
+   "end": 26.06,
+   "text": "Ama bugün masamızdaki belgelere göre bu distopya çoktan onaylandı bile."
+  },
+  {
+   "start": 26.06,
+   "end": 37.84,
+   "text": "Bugün önümüzde küresel çip savaşlarından uzaydaki veri merkezlerine, kodlama devrimlerinden siber savaşlara kadar uzanan kelimenin tam anlamıyla baş döndürücü bir gündem var."
+  },
+  {
+   "start": 38.5,
+   "end": 45.14,
+   "text": "Şunu söylemek lazım, bugünkü haber kaynaklarımızın yelpazesi çok geniş görünse de aslında hepsi tek bir gerçeğe işaret ediyor."
+  },
+  {
+   "start": 45.62,
+   "end": 46.5,
+   "text": "Nasıl bir gerçeğe?"
+  },
+  {
+   "start": 46.5,
+   "end": 52.5,
+   "text": "Hani siz şu an bu programı dinlerken yapay zekayı muhtemelen telefonunuzdaki soyut bir yazılım olarak düşünüyorsunuz."
+  },
+  {
+   "start": 53.44,
+   "end": 64.92,
+   "text": "Ama masamızdaki veriler bize yapay zekanın artık jeopolitiği şekillendiren, şirketleri temelinden sarsan ve fiziksel dünyamızı zorla değiştiren devasa bir güce dönüştüğünü gösteriyor."
+  },
+  {
+   "start": 65.06,
+   "end": 70.26,
+   "text": "Kesinlikle. O zaman hiç vakit kaybetmeden bu gücün en somut haliyle yani donanımla başlayalım."
+  },
+  {
+   "start": 70.66,
+   "end": 74.42,
+   "text": "Biliyorsunuz Amerika Birleşik Devletleri yeni ihracat kurallarını devreye soktu."
+  },
+  {
+   "start": 74.42,
+   "end": 81.84,
+   "text": "Bunun hemen ardından Nvidia, Malezya, Singapur, Tayland ve Endonezya'ya yapay zeka sunucu sevkiyatını aniden durdurdu."
+  },
+  {
+   "start": 81.96,
+   "end": 83.52,
+   "text": "Evet bir anda vanaları kapattılar."
+  },
+  {
+   "start": 83.86,
+   "end": 89.2,
+   "text": "Yani Delme, Supermikro gibi üreticiler müşterilerine resmen artık size mal gönderemiyoruz dediler."
+  },
+  {
+   "start": 89.62,
+   "end": 98.84,
+   "text": "Bulup sağlayıcılarınaysa ihracat lisansı almaları için sadece 90 gün süre verildi ve müşterilerinin kısıtlı Çinli kuruluşlar olmadığını kanıtlamak zorundalar."
+  },
+  {
+   "start": 98.84,
+   "end": 102.84,
+   "text": "Burada büyüleyici olan şey işin arka planındaki o ince mekanizma."
+  },
+  {
+   "start": 102.84,
+   "end": 107.72,
+   "text": "Mekanizma. Çinli şirketler ABD'nin çip ambargolarını nasıl aşıyordu biliyor musunuz?"
+  },
+  {
+   "start": 107.78,
+   "end": 108.02,
+   "text": "Nasıl?"
+  },
+  {
+   "start": 108.64,
+   "end": 111.66,
+   "text": "Fiziksel bir çipi gizlice gümrükten geçirmelerine gerek yoktu."
+  },
+  {
+   "start": 112.2,
+   "end": 115.48,
+   "text": "Güneydoğu Asya'da kurulan devasa bulut sunucularını kiralıyorlardı."
+  },
+  {
+   "start": 115.96,
+   "end": 121.88,
+   "text": "Yani donanım Singapur'da duruyor. Çinli bir mühendis Pekin'den internet üzerinden o çipin işlem gücüne erişiyordu."
+  },
+  {
+   "start": 122.46,
+   "end": 124.52,
+   "text": "Amerika şimdi bu kiralama açığını kapatıyor."
+  },
+  {
+   "start": 124.82,
+   "end": 125.76,
+   "text": "Çok mantıklı."
+  },
+  {
+   "start": 126.4,
+   "end": 134.14,
+   "text": "Semofor'un aktardığı henüz doğrulanmamış ama piyasayı sarsan bir iddiaya göre kredi veren kurumlar milyarlarca dolarlık finansmanı askıya aldı bile."
+  },
+  {
+   "start": 134.68,
+   "end": 141.1,
+   "text": "Mesela ByteDance ile anlaşması olan Singapurlu Aulani'nin 500 milyon dolarlık banka finansmanı şu an risk altında."
+  },
+  {
+   "start": 141.88,
+   "end": 142.98,
+   "text": "Tamam bunu biraz açalım."
+  },
+  {
+   "start": 143.16,
+   "end": 151.96,
+   "text": "ABD resmen donanımı Çin'e satmıyoruz ama Çinli şirketler bulut üzerinden bu donanıma erişiyorsa o bulut şirketinin fişini çekerim diyor."
+  },
+  {
+   "start": 152.26,
+   "end": 153.84,
+   "text": "Bu bana neyi hatırlattı biliyor musunuz?"
+  },
+  {
+   "start": 153.88,
+   "end": 154.14,
+   "text": "Neyi?"
+  },
+  {
+   "start": 154.8,
+   "end": 162.48,
+   "text": "Kiralık araba şirketine gidip müşterinin kimliğine bakmazsan ve arabayı ehliyetsiz birine verirsen tüm filona el koyarım demek gibi bir şey."
+  },
+  {
+   "start": 162.82,
+   "end": 167.06,
+   "text": "Evet, araba kiralama örneği güzel ama durum aslında bundan çok daha sert."
+  },
+  {
+   "start": 167.54,
+   "end": 169.08,
+   "text": "Sadece filoya el koymuyorlar."
+  },
+  {
+   "start": 169.38,
+   "end": 173.36,
+   "text": "O filoyu finanse eden bankaya da krediyi kes yoksa seni de yakarım diyorlar."
+  },
+  {
+   "start": 173.36,
+   "end": 181.32,
+   "text": "Ve donanım tedarikindeki bu kısıtlamalar yazılım şirketlerini ellerindeki kaynakları ve iş modellerini acımasızca optimize etmeye zorluyor."
+  },
+  {
+   "start": 181.32,
+   "end": 184.4,
+   "text": "Ki bu da bizi doğrudan SAP haberine götürüyor."
+  },
+  {
+   "start": 184.8,
+   "end": 194.42,
+   "text": "Bloomberg'e göre Alman yazılım devi SAP, yapay zeka dönüşümü için küresel iş gücünün %9'una denk gelen en az 10 bin kişiyi işten çıkarmayı planlıyor."
+  },
+  {
+   "start": 194.52,
+   "end": 196.96,
+   "text": "10 bin kişi. Devasa bir rakam."
+  },
+  {
+   "start": 197.04,
+   "end": 203.28,
+   "text": "İnanılmaz gerçekten. Hedefleri 2028'e kadar 2,19 milyar dolarlık verimlilik artışı sağlamak."
+  },
+  {
+   "start": 203.28,
+   "end": 213.74,
+   "text": "Yani şirketlerin yapay zeka dönüşümü adı altında on binlerce insanı işsiz bırakırken kendi kar marjlarını rekor seviyelere çıkarmaya çalışmaları gerçekten eleştirilmesi gereken bir şımarıklık."
+  },
+  {
+   "start": 213.94,
+   "end": 223.0,
+   "text": "İnsani boyutuyla size katılıyorum ama masadaki kurumsal matematiğe bakarsak kurumsal yazılım dünyasında yapay zeka ajanları klasik lisans gelirlerini doğrudan tehdit ediyor."
+  },
+  {
+   "start": 223.62,
+   "end": 224.74,
+   "text": "SAP ne diyor raporunda?"
+  },
+  {
+   "start": 225.06,
+   "end": 228.26,
+   "text": "Yapay zeka destekli satış planlaması yüzde elli daha hızlı."
+  },
+  {
+   "start": 228.68,
+   "end": 229.28,
+   "text": "Yüzde elli?"
+  },
+  {
+   "start": 229.5,
+   "end": 229.74,
+   "text": "Evet."
+  },
+  {
+   "start": 230.24,
+   "end": 230.92,
+   "text": "Yarı sürede yapıyor."
+  },
+  {
+   "start": 230.92,
+   "end": 237.92,
+   "text": "Bunu büyük resme bağlarsak dünyadaki yazılım şirketleri yeryüzünde bu acımasız verimliliği ararken donanımın sınırları zorlanıyor."
+  },
+  {
+   "start": 238.78,
+   "end": 244.94,
+   "text": "Tam da bu noktada yapay zekanın o doymak bilmez işlem gücü açlığı donanımı kelimenin tam anlamıyla uzaya taşıyor."
+  },
+  {
+   "start": 245.34,
+   "end": 247.84,
+   "text": "Açılışta bahsettiğimiz o bilim kurgu sahnesi gerçek oldu."
+  },
+  {
+   "start": 248.32,
+   "end": 256.2,
+   "text": "FCC yani ABD Federal İletişim Kurulu SpaceX'in 1 milyon uydudan oluşan StarMind Yörünge Veri Merkezi ağına onay verdi."
+  },
+  {
+   "start": 256.2,
+   "end": 261.1,
+   "text": "Evet, yörüngede güneş enerjisiyle modelleri çalıştırıp sonuçları dünyaya iletecekler."
+  },
+  {
+   "start": 261.54,
+   "end": 263.2,
+   "text": "İşte burası gerçekten ilginçleşiyor."
+  },
+  {
+   "start": 263.34,
+   "end": 264.38,
+   "text": "Uzayda verim merkezi mi?"
+  },
+  {
+   "start": 264.88,
+   "end": 273.46,
+   "text": "Elon Musk'ın starship'i bile daha tam oturmamışken dünya yörüngesine bir milyon devasa bilgisayar fırlatmak biraz distopik bir bilim kurgu fantezi değil mi?"
+  },
+  {
+   "start": 273.96,
+   "end": 277.82,
+   "text": "Üstelik uzay soğuk olsa da bir vakumdur. O bilgisayarların ısısı nasıl atılacak?"
+  },
+  {
+   "start": 278.2,
+   "end": 284.98,
+   "text": "Bilim insanları da tam olarak bu ısı atımı problemine ve uzay çöpü tehlikesine yani Kessler sendromu riskine dikkat çekiyorlar."
+  },
+  {
+   "start": 284.98,
+   "end": 289.84,
+   "text": "İlk uydu 2033'te fırlatılacak, 2040'ta ise tamamı yörüngede olacak."
+  },
+  {
+   "start": 290.26,
+   "end": 295.58,
+   "text": "Garip olan şu, FCC, uyduların ömrü bitince mezarlık yörüngesine alınması talebini reddetti."
+  },
+  {
+   "start": 296.28,
+   "end": 299.26,
+   "text": "Yani o uydular mecburen atmosfere sokulup yakılacak."
+  },
+  {
+   "start": 299.68,
+   "end": 301.14,
+   "text": "Korkunç bir çevresel risk."
+  },
+  {
+   "start": 301.56,
+   "end": 307.38,
+   "text": "Peki Musk uzayda devasa bir altyapı hayal ederken, yeryüzündeki firmalar donanım darboğazını nasıl aşıyor?"
+  },
+  {
+   "start": 307.92,
+   "end": 310.74,
+   "text": "Ellerindeki kodu moleküler düzeyde optimize ederek."
+  },
+  {
+   "start": 311.32,
+   "end": 316.58,
+   "text": "Entropik çok kritik bir hamleyle Messages apisini tamamen Python dilinden Rust diline taşıdı."
+  },
+  {
+   "start": 317.02,
+   "end": 317.62,
+   "text": "Neden peki?"
+  },
+  {
+   "start": 318.14,
+   "end": 322.9,
+   "text": "Çünkü api trafiği 2024'ün başından bu yana yaklaşık 1800 kat arttı."
+  },
+  {
+   "start": 323.42,
+   "end": 325.78,
+   "text": "Mevcut yazılımda bu trafiği kaldırmaları imkansızdı."
+  },
+  {
+   "start": 325.78,
+   "end": 327.38,
+   "text": "Yani bunu şöyle düşünebilir miyiz?"
+  },
+  {
+   "start": 327.7,
+   "end": 331.44,
+   "text": "Python'ı yemek yaparken her adımda durup tezgaha silen bir aşçı gibi düşünün."
+  },
+  {
+   "start": 331.78,
+   "end": 334.44,
+   "text": "Evet temiz çalışır ama sürekli işlemciyi meşgul eder."
+  },
+  {
+   "start": 334.9,
+   "end": 339.64,
+   "text": "Rust ise neyi nereye koyacağını baştan bilen sıfır atıkla çalışan usta bir şef gibidir."
+  },
+  {
+   "start": 339.98,
+   "end": 341.42,
+   "text": "Donanıma çok daha yakın çalışır."
+  },
+  {
+   "start": 341.62,
+   "end": 343.32,
+   "text": "Aynen öyle. Harika bir benzetme."
+  },
+  {
+   "start": 343.92,
+   "end": 347.84,
+   "text": "Bu geçiş sayesinde istek başına işlemci kullanımı %70 azaldı."
+  },
+  {
+   "start": 348.34,
+   "end": 352.14,
+   "text": "Kullanıcının ilk kelimeyi görmesine kadar geçen medyan süre %20 kısaldı."
+  },
+  {
+   "start": 352.5,
+   "end": 353.94,
+   "text": "Ama burada büyüleyici olan şey şu."
+  },
+  {
+   "start": 354.38,
+   "end": 356.06,
+   "text": "Çekirdek kodu bir insan yazmadı."
+  },
+  {
+   "start": 356.46,
+   "end": 357.52,
+   "text": "Yapay zeka mı yazdı?"
+  },
+  {
+   "start": 357.52,
+   "end": 361.48,
+   "text": "Evet. Kendi AI ajanı Claude yaklaşık bir haftada yazdı bu kodu."
+  },
+  {
+   "start": 362.08,
+   "end": 368.08,
+   "text": "Canlı trafiği gölgeleyerek yani shadowing yaparak Ağustos'ta %99,6 eşleşme oranına ulaştılar."
+  },
+  {
+   "start": 368.08,
+   "end": 372.84,
+   "text": "Bu büyük ölçekli kod taşımada AI ajanlarının inanılmaz somut bir örneği."
+  },
+  {
+   "start": 373.14,
+   "end": 380.4,
+   "text": "Yapay zeka ajanları iyi niyetli kod yazmak için harika ama aynı otonom yeteneklerin küresel bir siber savaşı tetiklediğini de görüyoruz."
+  },
+  {
+   "start": 380.76,
+   "end": 390.14,
+   "text": "Microsoft'a göre Çin destekli Salt Typhoon ve Crystal Typhoon grupları ile Kuzey Kore destekli hackerlar Artex adında bir yapay zeka saldırı aracı kullanıyorlar."
+  },
+  {
+   "start": 390.5,
+   "end": 391.54,
+   "text": "Bu çok ciddi bir tetit."
+  },
+  {
+   "start": 391.76,
+   "end": 396.74,
+   "text": "Kesinlikle. Artex keşiften kalıcı ayrıcalıklı erişime dakikalar içinde geçebilen bir platform."
+  },
+  {
+   "start": 396.74,
+   "end": 401.24,
+   "text": "Kodu gitaptan kaldırıldı ama kopyaları şu an Çinli şirketler tarafından satılıyor."
+  },
+  {
+   "start": 401.68,
+   "end": 413.42,
+   "text": "Teknoloji demokratikleştikçe otoriter devletlerin bu otonom yapay zeka sistemlerini kendi istihbarat ve baskı emelleri doğrultusunda adeta bir kitle imha silahı gibi kullanması sert bir dilde eleştirilmeli."
+  },
+  {
+   "start": 413.74,
+   "end": 415.26,
+   "text": "Bu kabul edilebilir bir durum değil."
+  },
+  {
+   "start": 415.62,
+   "end": 422.96,
+   "text": "Otoriter devletler bunu yaparken bu sistemleri üreten şirketlerin CEO'larının kendi aralarında felsefi bir kavgaya tutuşması da ayrı bir ironi."
+  },
+  {
+   "start": 423.52,
+   "end": 430.52,
+   "text": "Antropik CEO'su Dario Amode'yi insan kontrolünü EIA'ya teslim etme suçlamalarını Aksios haberine göre saçma olarak niteledi."
+  },
+  {
+   "start": 430.76,
+   "end": 435.18,
+   "text": "Amode'yi orada genel bir teslimiyet ile belirli görevlerin otomasyonunu birbirinden ayırıyor."
+  },
+  {
+   "start": 435.72,
+   "end": 439.76,
+   "text": "Kendini geliştirme yani RSI süreçlerine sınırlar konabileceğini savunuyor."
+  },
+  {
+   "start": 440.0,
+   "end": 441.42,
+   "text": "Peki tüm bunlar ne anlama geliyor?"
+  },
+  {
+   "start": 441.42,
+   "end": 448.04,
+   "text": "Amode'yi insan kontrolünü bırakmıyoruz diyor ama bir yandan da kendi yapay zekalarına kendi sistemlerini yazdırıyorlar."
+  },
+  {
+   "start": 448.04,
+   "end": 454.7,
+   "text": "Bu firmaların biz riskleri biliyoruz, diğerleri abartıyor şeklindeki şımarık tavırları biraz iki yüzlülük değil mi?"
+  },
+  {
+   "start": 455.08,
+   "end": 458.12,
+   "text": "Bu şirketlerin tavrı gerçekten de güç zehirlenmesine benziyor."
+  },
+  {
+   "start": 458.5,
+   "end": 463.86,
+   "text": "Firmalar felsefi tartışmalar yaparken aslında gücü ve kotaları son kullanıcıdan alıp kurumsal tarafa kaydırıyorlar."
+  },
+  {
+   "start": 464.32,
+   "end": 467.9,
+   "text": "OpenAI, ChatGPT'de chat ve work limitlerini birleştiriyor."
+  },
+  {
+   "start": 468.18,
+   "end": 470.06,
+   "text": "Bu ne demek oluyor sıradan kullanıcı için?"
+  },
+  {
+   "start": 470.52,
+   "end": 475.12,
+   "text": "Bu sekmeleri yoğun kullanan pro kullanıcıların limitlere çok daha erken ulaşacağı anlamına geliyor."
+  },
+  {
+   "start": 475.68,
+   "end": 477.06,
+   "text": "Geniş dağıtım aralıkta başlıyor."
+  },
+  {
+   "start": 477.06,
+   "end": 480.32,
+   "text": "Limit dolunca sadece o eski instant modeli açık kalacak."
+  },
+  {
+   "start": 481.06,
+   "end": 482.1,
+   "text": "İnanılmaz gerçekten."
+  },
+  {
+   "start": 482.54,
+   "end": 489.94,
+   "text": "Sam Altman bir de aynı gün hassas işler için yüksek gizlilik sağlayan private inference yani özel çıkarım pilot programını duyurdu kurumsallar için."
+  },
+  {
+   "start": 490.14,
+   "end": 492.12,
+   "text": "Evet kurumsalla tam gaz hizmet devam ediyor."
+  },
+  {
+   "start": 492.54,
+   "end": 501.06,
+   "text": "Aylık ücret ödeyen sıradan kullanıcılara limitleri daraltırken kurumsal müşterilere özel çıkarım müjdeleri vermek tam bir şımarıklık ve kullanıcı düşmanı bir tavır."
+  },
+  {
+   "start": 501.14,
+   "end": 502.3,
+   "text": "Başka bir açıklaması yok bunun."
+  },
+  {
+   "start": 502.3,
+   "end": 506.72,
+   "text": "Tabii teknoloji devlerinin bu pervasız adımları sonunda regülatörleri de harekete geçiriyor."
+  },
+  {
+   "start": 506.72,
+   "end": 510.12,
+   "text": "Özellikle en savunmasız grubu çocukları korumak için."
+  },
+  {
+   "start": 510.56,
+   "end": 517.56,
+   "text": "New York valisi Kathy Huckle, yapay zeka sohbet botlarıyla çalışan oyuncakların üretimini ve satışını 5 yıl süreyle yasakladı."
+  },
+  {
+   "start": 517.98,
+   "end": 520.92,
+   "text": "Bence ABD'deki en sert ve yerinde adımlardan biri bu."
+  },
+  {
+   "start": 521.12,
+   "end": 527.68,
+   "text": "Devlet çocukları korumaya çalışırken, Elon Musk'ın Amerikan çocuklarının geleceğine yönelik devasa finansal müdahalesine ne edicez?"
+  },
+  {
+   "start": 527.96,
+   "end": 529.86,
+   "text": "Evet, o haber gerçekten çok tuhaf."
+  },
+  {
+   "start": 530.44,
+   "end": 536.24,
+   "text": "Musk, ABD'deki her çocuğun adına açılacak bir Trump hesabına 2 adet SpaceX hissesi vereceğini açıkladı."
+  },
+  {
+   "start": 536.24,
+   "end": 540.2,
+   "text": "Bunun toplam maliyeti yaklaşık 18,4 milyar dolar."
+  },
+  {
+   "start": 540.52,
+   "end": 547.84,
+   "text": "ABD'li milyarderler kendi çocuklarına hisse dağıtacak kadar bir teknolojik refah yaşarken Çin'deki yapay zeka ekosistemi can çekişiyor."
+  },
+  {
+   "start": 548.4,
+   "end": 549.36,
+   "text": "Bakın bu çok doğru."
+  },
+  {
+   "start": 549.56,
+   "end": 561.24,
+   "text": "Reuters'ın doğrulanmamış iddialarına göre ABD çip kısıtlamaları ve model damıtma baskısı yüzünden Çinli Z.AI'in CLM 5.5 modeli 2027'nin ilk çeyreğine veya sonrasında kayabilir."
+  },
+  {
+   "start": 561.24,
+   "end": 566.38,
+   "text": "Model damıtma, yani distillation yapmak zorundalar çünkü devasa donanımlara erişimleri yok."
+  },
+  {
+   "start": 566.88,
+   "end": 571.0,
+   "text": "Çinli şirketler ellerindeki kısıtlı donanımla büyük modelleri sıkıştırmaya çalışıyor."
+  },
+  {
+   "start": 571.26,
+   "end": 573.54,
+   "text": "Ama bu süreç inanılmaz zorlu ve zaman alıyor."
+  },
+  {
+   "start": 574.2,
+   "end": 578.12,
+   "text": "Bu kısıtlamalar o kadar sert ki ABD'nin müttefikleri bile isyan noktasına geldi."
+  },
+  {
+   "start": 578.54,
+   "end": 584.28,
+   "text": "Hollanda hükümeti, ASML'nin Çin'e satışlarını kısıtlayacak ABD Match yasasına karşı çıkmaya hazırlanıyor."
+  },
+  {
+   "start": 584.62,
+   "end": 586.36,
+   "text": "Bu önemli bir soruyu gündeme getiriyor."
+  },
+  {
+   "start": 586.9,
+   "end": 591.06,
+   "text": "ASML CEO'su diyor ki, Çin'i tamamen dışlamak stratejik bir hatadır."
+  },
+  {
+   "start": 591.24,
+   "end": 595.64,
+   "text": "Çin'in batıya bağımlı kalması için onlara eski nesil teknoloji satmaya devam etmeliyiz."
+  },
+  {
+   "start": 596.02,
+   "end": 599.74,
+   "text": "Yani araya bir nesil farkı koyarak onları kontrol altında tutmayı savunuyor."
+  },
+  {
+   "start": 600.14,
+   "end": 601.26,
+   "text": "Mantıklı bir strateji."
+  },
+  {
+   "start": 601.8,
+   "end": 606.32,
+   "text": "Ülkeler arası donanım savaşları sürerken şirketler arasında da ajan savaşları yaşanıyor."
+  },
+  {
+   "start": 606.76,
+   "end": 612.26,
+   "text": "Amazon ve Meta Eylül'de engellenen Meta'nın alışveriş ajanı Muse'un Amazon'a yeniden erişimi için görüşüyorlar."
+  },
+  {
+   "start": 612.66,
+   "end": 613.76,
+   "text": "Sorun ne biliyor musunuz?"
+  },
+  {
+   "start": 613.84,
+   "end": 617.72,
+   "text": "Tam 68,6 milyar dolarlık reklam geliri payı."
+  },
+  {
+   "start": 617.72,
+   "end": 626.36,
+   "text": "Fortair verilerine bakarsak MUSE tüm ajan siparişlerinin %51'ini oluşturuyor, GROK %24, CHPT %22 seviyesinde."
+  },
+  {
+   "start": 626.52,
+   "end": 628.56,
+   "text": "Yani pastanın en büyük dilimi Meta'nın elinde."
+  },
+  {
+   "start": 628.92,
+   "end": 633.76,
+   "text": "Meta'nın bu başarısı Asya'daki devleri de açık kaynaklı ajanlar geliştirmeye itiyor değil mi?"
+  },
+  {
+   "start": 633.84,
+   "end": 644.58,
+   "text": "Kesinlikle. Ant Group, ofis otomasyonunda görev tamamlama oranını %15,7'den %61'e çıkaran Link 3.2 tire air modelini açık ağırlıklı yani open weight olarak yayınladı."
+  },
+  {
+   "start": 644.82,
+   "end": 646.22,
+   "text": "Üstelik MIT lisansıyla."
+  },
+  {
+   "start": 646.22,
+   "end": 650.4,
+   "text": "Bu amansız yetenek yarışı artık Silikon Vadisi'nin de dışına taşıyor."
+  },
+  {
+   "start": 650.78,
+   "end": 657.5,
+   "text": "Anthropic, yerel AI araştırmacılarını çekmek ve sağlık şirketlerine yakın olmak için Zürih ofisini devasa şekilde büyütüyor."
+  },
+  {
+   "start": 657.9,
+   "end": 661.22,
+   "text": "Teknoloji ışık hızıyla küreselleşiyor ama yasa yapıcılar kaplumbağazında."
+  },
+  {
+   "start": 662.3,
+   "end": 669.1,
+   "text": "New York Times'a göre ABD kongresinde iki partili yapay zeka düzenleme çabaları ime kazanıyor ama ilerleme son derece yavaş."
+  },
+  {
+   "start": 669.72,
+   "end": 675.18,
+   "text": "Devletler yavaş kalınca açık kaynak ekosistemi pahalı donanımlara isyan edip kendi çözümlerini üretiyor."
+  },
+  {
+   "start": 675.18,
+   "end": 681.92,
+   "text": "Magnitude adında bir girişim, GPU belleği yerine SSD'yi kullanarak büyük modelleri çalıştırmayı başardı."
+  },
+  {
+   "start": 682.34,
+   "end": 685.64,
+   "text": "Bu donanım maliyetleri açısından devrim niteliğinde bir gelişme."
+  },
+  {
+   "start": 685.9,
+   "end": 695.24,
+   "text": "Düşünsenize 24 GB'lık sıradan bir RTX 3090 kartında 66 GB'lık bir model saniyede 41 token hızında çalıştırılabildi."
+  },
+  {
+   "start": 695.8,
+   "end": 703.18,
+   "text": "Yani normalde devasa bir depoya ihtiyaç duyan bir kütüphaneyi sıradan bir öğrenci yurduna sığdırmanın yolunu buldular ve okuma hızı da muazzam."
+  },
+  {
+   "start": 703.18,
+   "end": 703.76,
+   "text": "Muazzam."
+  },
+  {
+   "start": 704.34,
+   "end": 710.26,
+   "text": "Güçlü modellerin herkesin bilgisayarına girmesi harika ama platformları da savunmasız kullanıcıları korumaya itiyor."
+  },
+  {
+   "start": 710.82,
+   "end": 716.02,
+   "text": "X platformu 13-17 yaş arası kullanıcılar için ilk ebeveyn denetimlerini nihayet sundu."
+  },
+  {
+   "start": 716.34,
+   "end": 723.52,
+   "text": "Sadece çocukların değil yaklaşan Karacuma'da yani Black Friday indirimlerinde alışveriş yapan herkesin tehlikede olduğunu unutmayalım."
+  },
+  {
+   "start": 723.94,
+   "end": 728.42,
+   "text": "Alışverişte resmen yapay zekaya karşı yapay zeka dolandırıcılık savaşı yaşanıyor."
+  },
+  {
+   "start": 729.18,
+   "end": 732.32,
+   "text": "Bu tehditler artık soyut değil mahkeme salonlarına taşındı bile."
+  },
+  {
+   "start": 732.7,
+   "end": 738.96,
+   "text": "ABD'de Florida'da bir kişi, bir yayıncıyı AI ile taklit ederek 260 bin dolarlık dolandırıcılık yaptı."
+  },
+  {
+   "start": 739.04,
+   "end": 740.0,
+   "text": "Sonucu ne oldu biliyor musunuz?"
+  },
+  {
+   "start": 740.0,
+   "end": 740.48,
+   "text": "Ne oldu?"
+  },
+  {
+   "start": 740.74,
+   "end": 742.2,
+   "text": "47 ay hapis cezası aldı."
+  },
+  {
+   "start": 742.26,
+   "end": 743.24,
+   "text": "Çok iyi olmuş."
+  },
+  {
+   "start": 743.98,
+   "end": 749.94,
+   "text": "Tüm bu devasa veri akışını, dolandırıcılığı, hızı kaldırabilmek için donanımın temel fizik kurallarının değişmesi gerekiyor."
+  },
+  {
+   "start": 750.42,
+   "end": 755.76,
+   "text": "Optik çip bağlantıları yani lazer yerine micro-LED geliştiren Avicenna 100 milyon dolar yatırım aldı."
+  },
+  {
+   "start": 756.26,
+   "end": 760.88,
+   "text": "Işıkla iletişim, ısıyı ve gecikmeyi ortadan kaldıracak müthiş bir teknoloji."
+  },
+  {
+   "start": 761.6,
+   "end": 771.72,
+   "text": "Ayrıca düşük güç tüketimli 5G modem, özellikle akıllı gözlükler ve giyilebilir teknolojiler için geliştiren Sony yan kuruluşu Altair'de 100 milyon dolar yatırım aldı."
+  },
+  {
+   "start": 771.72,
+   "end": 780.78,
+   "text": "Şunu bir büyük resme bağlarsak, mikroledlerle ışık hızında haberleşen çipler ve sürekli 5G'ye bağlı akıllı gözlükler yüzümüze yerleştiğinde ne olacak?"
+  },
+  {
+   "start": 781.06,
+   "end": 781.96,
+   "text": "Evet, asıl soru bu."
+  },
+  {
+   "start": 782.6,
+   "end": 789.38,
+   "text": "Yaşadığımız gerçekliği 724 bizim yerimize algılayan ve yorumlayan bir yapay zeka aracılığıyla deneyimlemeye başladığımızda,"
+  },
+  {
+   "start": 789.38,
+   "end": 794.2,
+   "text": "Kendi düşüncemiz ile ajanın tavsiyesi arasındaki o ince çizgiyi nasıl çizeceğiz?"
+  },
+  {
+   "start": 795.09,
+   "end": 799.65,
+   "text": "Bu hafta sonu çevrenize bakarken siz dinleyicilerimizden rica bunu bir düşünün."
+  },
+  {
+   "start": 800.37,
+   "end": 801.73,
+   "text": "Zihnimiz kime ait olacak?"
+  },
+  {
+   "start": 802.37,
+   "end": 805.23,
+   "text": "Vay canına gerçekten derin ve biraz da ürkütücü bir düşünce."
+  },
+  {
+   "start": 805.43,
+   "end": 806.87,
+   "text": "Bunu kesinlikle düşünmemiz lazım."
+  },
+  {
+   "start": 807.49,
+   "end": 809.57,
+   "text": "Bugünlük bu yoğun gündemin sonuna geldik."
+  },
+  {
+   "start": 809.97,
+   "end": 811.67,
+   "text": "Yarın sabah yeni bölümle görüşmek üzere."
+  },
+  {
+   "start": 812.17,
+   "end": 818.71,
+   "text": "Programımız Spotify, Apple Podcasts, YouTube, Amazon Music, Deezer ve tüm diğer podcast platformlarında yayında."
+  },
+  {
+   "start": 818.71,
+   "end": 822.87,
+   "text": "Bizi hangi uygulamadan dinliyorsanız oradan takip etmeyi unutmayın lütfen."
+  },
+  {
+   "start": 823.29,
+   "end": 828.15,
+   "text": "Bölüm notlarına ve kaynaklara halimiz.derinbay.com adresinden ulaşabilirsiniz."
+  },
+  {
+   "start": 828.43,
+   "end": 832.89,
+   "text": "Hatırlatalım, bu bölüm yapay zeka yardımıyla hazırlanmıştır. Hoşçakalın."
+  }
+ ]
+}

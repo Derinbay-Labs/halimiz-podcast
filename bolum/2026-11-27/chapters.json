@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Giriş"
+  },
+  {
+   "startTime": 74,
+   "title": "Nvidia, ortaklarına Malezya, Singapur, Tayland ve Endonezya'ya AI sunucu sevkiyatını durdurmalarını söyledi",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-27/#nvidia-ortaklarina-malezya-singapur-tayland-ve"
+  },
+  {
+   "startTime": 181,
+   "title": "SAP, AI dönüşümü kapsamında en az 10.000 kişiyi işten çıkarmayı değerlendiriyor",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-27/#sap-ai-donusumu-kapsaminda-en-az-10-000-kisiyi"
+  },
+  {
+   "startTime": 248,
+   "title": "FCC, SpaceX'in 1 milyon uyduluk yörünge veri merkezi ağı Starmind'a onay verdi",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-27/#fcc-spacex-in-1-milyon-uyduluk-yorunge-veri"
+  },
+  {
+   "startTime": 311,
+   "title": "Anthropic, Messages API'sini Claude ajanlarıyla Python'dan Rust'a taşıdı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-27/#anthropic-messages-api-sini-claude-ajanlariyla"
+  },
+  {
+   "startTime": 380,
+   "title": "Microsoft: Çin ve Kuzey Kore destekli hackerlar AI saldırı aracı Artex'i kullanıyor",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-27/#microsoft-cin-ve-kuzey-kore-destekli-hackerlar"
+  },
+  {
+   "startTime": 423,
+   "title": "Dario Amodei, \"insan kontrolünü AI'a teslim etme\" suçlamalarını \"saçma\" diye niteledi",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-27/#dario-amodei-insan-kontrolunu-ai-a-teslim-etme"
+  },
+  {
+   "startTime": 464,
+   "title": "OpenAI: ChatGPT'de Chat ve Work limitleri birleşiyor, \"Private Inference\" pilotu başladı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-27/#openai-chatgpt-de-chat-ve-work-limitleri"
+  },
+  {
+   "startTime": 510,
+   "title": "New York, AI sohbet botlu oyuncakları beş yıllığına yasakladı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-27/#new-york-ai-sohbet-botlu-oyuncaklari-bes"
+  }
+ ]
+}
