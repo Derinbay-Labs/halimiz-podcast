@@ -1,7 +1,7 @@
 {
   "_doc": "Transkript düzeltme sözlüğü. Whisper'ın yanlış duyduğu özel adları sitede ve RSS transkriptinde düzeltir; episodes/<tarih>/transcript.* dosyaları değişmez. Her satır: [kalıp (regex), doğru yazım, seçenekler]. Kalıp kelime sınırında ve varsayılan olarak büyük/küçük harf duyarsız eşleşir. 'case' büyük/küçük harfe duyarlı yapar; 'suffix' kalıba yapışık Türkçe eki ('analisisin') yakalayıp kesme işaretiyle ayırır. Doğru yazımda \\1 gibi grup referansları kullanılabilir. Yeni bir hata görünce buraya bir satır eklemek yeterli.",
   "fixes": [
-    ["Entropi[ck]|Antropik?|Anthropik", "Anthropic"],
+    ["Entropi[ck]|Antropi[ck]?|Anthropik", "Anthropic"],
     ["Marval|Marvel", "Marvell"],
     ["Palatayr|Palantayr|Palantır", "Palantir"],
     ["QN ?3\\.5", "Qwen3.5"],
@@ -36,6 +36,8 @@
     ["Huawei Ascent", "Huawei Ascend"],
     ["Jill Hazel Baker", "Jill Hazelbaker"],
     ["Ül(tende(?:ki)?)", "Bül\\1", {"case": true}],
-    ["Büten(de(?:ki)?)", "Bülten\\1"]
+    ["Büten(de(?:ki)?)", "Bülten\\1"],
+    ["o deyi", "Amodei"],
+    ["regulasyon", "regülasyon", {"suffix": true}]
   ]
 }

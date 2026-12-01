@@ -4,7 +4,8 @@
 Usage: python3 tools/transcribe.py --date 2026-11-04 [--audio file.mp3] [--model large-v3-turbo]
 
 Writes episodes/<date>/transcript.json (segments with timestamps), transcript.srt
-and transcript.md (readable paragraphs with [mm:ss] markers). The audio is fetched
+and transcript.md (readable paragraphs with [mm:ss] markers), plus words.json (word timings
+per segment, for the reel renderer, ADR 0002). The audio is fetched
 from the episode's release when --audio is not given. Idempotent: skips episodes that
 already have a transcript unless --force.
 """
@@ -53,15 +54,17 @@ def transcribe(audio, model_name, threads):
     segments, info = model.transcribe(
         decode(audio), language="tr", beam_size=3, vad_filter=True,
         vad_parameters={"min_silence_duration_ms": 500},
-        condition_on_previous_text=False, word_timestamps=False)
-    out = []
+        condition_on_previous_text=False, word_timestamps=True)
+    out, words = [], []
     for s in segments:
         text = s.text.strip()
         if not text:
             continue
         out.append({"start": round(s.start, 2), "end": round(s.end, 2), "text": text})
+        words.append([[round(w.start, 2), round(w.end, 2), w.word.strip()]
+                      for w in (s.words or []) if w.word.strip()])
         print(f"[{hms(s.start)}] {text}", flush=True)
-    return out, info
+    return out, words, info
 
 
 def paragraphs(segs, every=45.0):
@@ -79,12 +82,26 @@ def paragraphs(segs, every=45.0):
     return paras
 
 
-def write_outputs(date, segs, info):
+def words_json(date, segs, words):
+    """words.json text: one entry per transcript segment, same order; compact, one segment per line."""
+    lines = [json.dumps({"start": s["start"], "words": w}, ensure_ascii=False, separators=(",", ":"))
+             for s, w in zip(segs, words)]
+    head = json.dumps({"date": date}, ensure_ascii=False, separators=(",", ":"))[:-1]
+    return head + ',"segments":[
+' + ",
+".join(lines) + "
+]}
+"
+
+
+def write_outputs(date, segs, info, words=None):
     ep_dir = ROOT / "episodes" / date
     ep_dir.mkdir(parents=True, exist_ok=True)
     (ep_dir / "transcript.json").write_text(json.dumps(
         {"date": date, "language": info.language, "duration": round(info.duration, 2),
          "segments": segs}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    if words is not None:
+        (ep_dir / "words.json").write_text(words_json(date, segs, words), encoding="utf-8")
     srt = []
     for i, s in enumerate(segs, 1):
         srt.append(f"{i}\n{hms(s['start'], True)} --> {hms(s['end'], True)}\n{s['text']}\n")
@@ -121,8 +138,8 @@ def main():
         audio = Path("/tmp") / f"halimiz-{a.date}.mp3"
         print(f"fetching {ep['audio_url']}")
         fetch(ep["audio_url"], audio)
-    segs, info = transcribe(audio, a.model, a.threads)
-    write_outputs(a.date, segs, info)
+    segs, words, info = transcribe(audio, a.model, a.threads)
+    write_outputs(a.date, segs, info, words)
 
 
 if __name__ == "__main__":
