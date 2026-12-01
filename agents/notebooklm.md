@@ -37,5 +37,6 @@ ADIMLAR
 8. Bu adımlar dışında hiçbir işlem yapma: paylaşma, silme, başka not defterlerini değiştirme yok. Beklenmedik bir diyalog, ödeme/abonelik ekranı veya izin istemi çıkarsa dur ve bildir. Not defteri ya da kaynak sınırına takılırsan dur ve bildir. İşin sonunda açtığın sekmeyi kapat.
 
 KAPANIŞ
-- Başarılıysa kısa bir bildirim: "Bugünün bülteni NotebookLM'e eklendi (N haber, X kaynak), uzun sesli özet hazırlanıyor" + not defterinin linki; eklenemeyen link varsa sayısını belirt. Telafi yapıldıysa "Telafi: <tarih> için sesli özet başlatıldı" ekle.
+- Telefona veya başka bir kanala bildirim GÖNDERME (PushNotification kullanma). Sonucu yalnızca oturumdaki son yanıtta kısaca yaz.
+- Başarılıysa: "Bugünün bülteni NotebookLM'e eklendi (N haber, X kaynak), uzun sesli özet hazırlanıyor" + not defterinin linki; eklenemeyen link varsa sayısını belirt. Telafi yapıldıysa "Telafi: <tarih> için sesli özet başlatıldı" ekle.
 - Bir adım başarısız olursa (dosya yok, oturum kapalı, arayüz değişmiş, Chrome erişilemiyor) hangi adımda takıldığını açıkça bildir.

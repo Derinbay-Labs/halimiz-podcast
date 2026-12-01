@@ -31,5 +31,6 @@ KURALLAR
 - Aynı gün için bölüm zaten yayındaysa (beslemede o günün GUID'i varsa) tekrar yayımlama; bildir ve bitir.
 
 KAPANIŞ
-- Başarılıysa kısa bildirim: "Bugünün bölümü yayında: <başlık> (<süre> dk)" + https://halimiz.derinbay.com/bolum/<tarih>/ ; telafi yapıldıysa "Telafi: <tarih> bölümü de yayımlandı" ekle.
+- Telefona veya başka bir kanala bildirim GÖNDERME (PushNotification kullanma). Sonucu yalnızca oturumdaki son yanıtta kısaca yaz.
+- Başarılıysa: "Bugünün bölümü yayında: <başlık> (<süre> dk)" + https://halimiz.derinbay.com/bolum/<tarih>/ ; telafi yapıldıysa "Telafi: <tarih> bölümü de yayımlandı" ekle.
 - Başarısızsa hangi adımda takıldığını açıkça yaz.
