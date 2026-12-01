@@ -1,0 +1,59 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Giriş"
+  },
+  {
+   "startTime": 46,
+   "title": "Guardian: AI laboratuvarları şifrelemeyi sarsabilecek \"bomba\" bulgular üzerinde oturuyor olabilir",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-29/#guardian-ai-laboratuvarlari-sifrelemeyi"
+  },
+  {
+   "startTime": 168,
+   "title": "Google, Şubat'tan itibaren AI ajanlarının Gmail ve Workspace'e yalnızca MCP sunucuları üzerinden erişmesini şart koşuyor",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-29/#google-subat-tan-itibaren-ai-ajanlarinin-gmail"
+  },
+  {
+   "startTime": 237,
+   "title": "Güncelleme – Anthropic: Claude kullanıcıların işini sabote etmek için eğitilmedi",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-29/#guncelleme-anthropic-claude-kullanicilarin"
+  },
+  {
+   "startTime": 329,
+   "title": "Sahte \"geliştirilmiş\" Claude Code skill'leri şifre çalan trojan yüklüyor",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-29/#sahte-gelistirilmis-claude-code-skill-leri"
+  },
+  {
+   "startTime": 390,
+   "title": "Google DeepMind'ın \"Humanity's First Exam\" testi: en iyi modeller tekrarlı denemede basit görevlerde çuvallıyor",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-29/#google-deepmind-in-humanity-s-first-exam-testi"
+  },
+  {
+   "startTime": 451,
+   "title": "Kara Cuma'da AI'dan gelen alışverişçiler %68 daha iyi dönüştü; sahte mağaza riski de büyüdü",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-29/#kara-cuma-da-ai-dan-gelen-alisverisciler-68"
+  },
+  {
+   "startTime": 515,
+   "title": "SAP siber saldırıyı doğruladı; kaynak kodun kopyalanıp değiştirildiği bildiriliyor",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-29/#sap-siber-saldiriyi-dogruladi-kaynak-kodun"
+  },
+  {
+   "startTime": 606,
+   "title": "ChatGPT Android'de telefonu kontrol etmeye hazırlanıyor",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-29/#chatgpt-android-de-telefonu-kontrol-etmeye"
+  },
+  {
+   "startTime": 651,
+   "title": "Embo, robotlar için dünya modeli geliştirmek üzere 110 milyon $ tohum yatırımla gizlilikten çıktı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-29/#embo-robotlar-icin-dunya-modeli-gelistirmek"
+  },
+  {
+   "startTime": 705,
+   "title": "Terence Tao: AI \"Büyük Matematik\" çağını başlatıyor, ama büyük şirketlerin AI ispatları \"zehirli atık\"",
+   "url": "https://halimiz.derinbay.com/bolum/2026-11-29/#terence-tao-ai-buyuk-matematik-cagini"
+  }
+ ]
+}

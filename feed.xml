@@ -151,6 +151,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://halimiz.derinbay.com/assets/cover.jpg"/>
+<podcast:transcript url="https://halimiz.derinbay.com/bolum/2026-11-29/transkript.srt" type="application/x-subrip" language="tr"/>
+<podcast:chapters url="https://halimiz.derinbay.com/bolum/2026-11-29/chapters.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>28 Kasım: Hava Kuvvetleri bulutuna sızma, Şanghay'da yasaklı Blackwell'ler, OpenAI–Apple davası</title>
