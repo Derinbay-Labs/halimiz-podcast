@@ -19,4 +19,4 @@ KURALLAR
 - Yorum, beğeni, takip yok; yalnızca belirtilen gönderiler.
 
 KAPANIŞ
-- Telefona veya başka bir kanala bildirim GÖNDERME (PushNotification kullanma). Sonucu yalnızca oturumdaki son yanıtta kısaca yaz: "Reels yayında" + link; atlanan veya başarısız olanı açıkça yaz.
+- Telefona veya başka bir kanala bildirim GÖNDERME (PushNotification kullanma). Sonucu yalnızca oturumdaki son yanıtta kısaca yaz: "Instagram atlandı (API bekleniyor), doküman güncellendi"; başarısız olanı açıkça yaz.
