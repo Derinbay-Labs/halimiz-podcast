@@ -87,11 +87,7 @@ def words_json(date, segs, words):
     lines = [json.dumps({"start": s["start"], "words": w}, ensure_ascii=False, separators=(",", ":"))
              for s, w in zip(segs, words)]
     head = json.dumps({"date": date}, ensure_ascii=False, separators=(",", ":"))[:-1]
-    return head + ',"segments":[
-' + ",
-".join(lines) + "
-]}
-"
+    return head + ',"segments":[\n' + ",\n".join(lines) + "\n]}\n"
 
 
 def write_outputs(date, segs, info, words=None):
