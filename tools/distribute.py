@@ -1,18 +1,22 @@
-"""Post today's episode to the API channels (ADR 0001): YouTube Shorts for now.
+"""Post today's episode to the API channels (ADR 0001): YouTube Shorts and Instagram Reels.
 
 Standard library only. Takes today's Istanbul date and never a date argument, so a back-dated or
 catch-up episode is never posted. Idempotent: a channel with an id in episodes/<date>/posts.json
 is skipped, and YouTube's latest uploads are checked for today's title before uploading.
 
 Environment: ENABLED_CHANNELS (comma list, default none), YOUTUBE_CLIENT_ID,
-YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN, YOUTUBE_API_KEY, GITHUB_REPOSITORY, GH_TOKEN.
-Usage: python tools/distribute.py [--dry-run]
+YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN, YOUTUBE_API_KEY, INSTAGRAM_TOKEN (system-user
+token, never expires), INSTAGRAM_USER_ID, GITHUB_REPOSITORY, GH_TOKEN.
+Usage: python tools/distribute.py [--dry-run | --probe instagram]
+--probe instagram creates the Reel container, waits for FINISHED and never publishes.
 """
 import json
 import os
 import subprocess
 import sys
 import tempfile
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -21,6 +25,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ISTANBUL = timezone(timedelta(hours=3))  # no DST; zoneinfo needs tzdata on some runners
 YOUTUBE_CHANNEL_ID = "UC2XMdwm1ir56RYxp6kAdtTA"
+GRAPH = "https://graph.facebook.com/v25.0"
 ORDER = ("youtube", "instagram", "linkedin")
 ASSETS = ("audiogram.mp4", "quote.png")
 
@@ -130,7 +135,100 @@ def post_youtube(root, date, social, dry_run):
     return youtube_upload(youtube_token(), social, video)
 
 
-POSTERS = {"youtube": (post_youtube, lambda vid: f"https://youtube.com/shorts/{vid}")}
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+def resolve_redirect(url):
+    """Return the Location a URL answers 302 with (the signed release asset URL)."""
+    try:
+        with urllib.request.build_opener(_NoRedirect).open(urllib.request.Request(url), timeout=60):
+            return url
+    except urllib.error.HTTPError as err:
+        if err.code in (301, 302, 303, 307, 308) and err.headers.get("Location"):
+            return err.headers["Location"]
+        raise
+
+
+def graph(path, token, params=None, post=False):
+    """One Graph API call. The token travels in a header, never in the URL."""
+    head = {"Authorization": f"Bearer {token}"}
+    if post:
+        req = urllib.request.Request(f"{GRAPH}/{path}", data=urllib.parse.urlencode(params or {}).encode(),
+                                     headers=head, method="POST")
+    else:
+        req = urllib.request.Request(f"{GRAPH}/{path}?{urllib.parse.urlencode(params or {})}", headers=head)
+    _, _, data = request(req, 120)
+    return json.loads(data)
+
+
+def instagram_already_posted(token, ig_id, caption):
+    """Return (media id, permalink) when one of the account's latest media carries today's caption."""
+    items = graph(f"{ig_id}/media", token, {"fields": "caption,permalink,timestamp", "limit": 5}).get("data", [])
+    for item in items:
+        if (item.get("caption") or "").strip() == caption.strip():
+            return item["id"], item.get("permalink", "")
+    return None
+
+
+def instagram_container(token, ig_id, date, caption):
+    """Create the Reels container from the release assets' freshly resolved signed URLs."""
+    base = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/releases/download/{date}"
+    return graph(f"{ig_id}/media", token, {
+        "media_type": "REELS", "video_url": resolve_redirect(f"{base}/audiogram.mp4"),
+        "cover_url": resolve_redirect(f"{base}/quote.png"), "caption": caption,
+        "share_to_feed": "true"}, post=True)["id"]
+
+
+def instagram_wait(token, container, sleep=time.sleep, tries=5):
+    """Poll once a minute, up to `tries` minutes. Returns FINISHED, raises on ERROR/EXPIRED/timeout."""
+    for attempt in range(tries + 1):
+        status = graph(container, token, {"fields": "status_code"}).get("status_code")
+        if status == "FINISHED":
+            return status
+        if status in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"instagram container {status}")
+        if attempt < tries:
+            sleep(60)
+    raise TimeoutError("instagram container not FINISHED in time")
+
+
+def post_instagram(root, date, social, dry_run, sleep=time.sleep):
+    token, ig_id = os.environ.get("INSTAGRAM_TOKEN"), os.environ.get("INSTAGRAM_USER_ID")
+    if not token or not ig_id:
+        print("distribute: instagram skipped, INSTAGRAM_TOKEN or INSTAGRAM_USER_ID missing")
+        return None
+    caption = social["caption"]
+    existing = instagram_already_posted(token, ig_id, caption)
+    if existing:
+        return existing
+    if dry_run:
+        print("dry-run: would publish instagram Reel")
+        return None
+    container = instagram_container(token, ig_id, date, caption)
+    instagram_wait(token, container, sleep)
+    media_id = graph(f"{ig_id}/media_publish", token, {"creation_id": container}, post=True)["id"]
+    link = graph(media_id, token, {"fields": "permalink"}).get("permalink", "")
+    return media_id, link
+
+
+def probe_instagram(date, sleep=time.sleep):
+    """Create a container and wait for FINISHED; never publishes. Prints only the status."""
+    token, ig_id = os.environ.get("INSTAGRAM_TOKEN"), os.environ.get("INSTAGRAM_USER_ID")
+    if not token or not ig_id:
+        print("probe: INSTAGRAM_TOKEN or INSTAGRAM_USER_ID missing", file=sys.stderr)
+        return 1
+    try:
+        print(f"probe: instagram {instagram_wait(token, instagram_container(token, ig_id, date, 'probe'), sleep)}")
+        return 0
+    except Exception as exc:  # status only: a message could echo a token
+        print(f"probe: instagram failed ({type(exc).__name__}: {exc if isinstance(exc, RuntimeError) else ''})")
+        return 1
+
+
+POSTERS = {"youtube": (post_youtube, lambda vid: f"https://youtube.com/shorts/{vid}"),
+           "instagram": (post_instagram, lambda mid: "")}
 
 
 def commit_posts(root, date):
@@ -167,7 +265,8 @@ def run(root, date, channels, dry_run=False, commit=commit_posts, check=ready):
             post_id = post(root, date, social[name], dry_run)
             if not post_id:
                 continue
-            posts[name] = {"id": post_id, "url": url(post_id),
+            post_id, link = post_id if isinstance(post_id, tuple) else (post_id, url(post_id))
+            posts[name] = {"id": post_id, "url": link,
                            "at": datetime.now(ISTANBUL).isoformat(timespec="seconds")}
             posts_path.write_text(json.dumps(posts, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             commit(root, date)
@@ -179,6 +278,11 @@ def run(root, date, channels, dry_run=False, commit=commit_posts, check=ready):
 
 
 def main(argv):
+    if "--probe" in argv:
+        if argv[argv.index("--probe") + 1:][:1] != ["instagram"]:
+            print("usage: --probe instagram", file=sys.stderr)
+            return 2
+        return probe_instagram(today_istanbul())
     channels = {c.strip() for c in os.environ.get("ENABLED_CHANNELS", "").split(",") if c.strip()}
     failed = run(ROOT, today_istanbul(), channels, dry_run="--dry-run" in argv)
     return 1 if failed else 0

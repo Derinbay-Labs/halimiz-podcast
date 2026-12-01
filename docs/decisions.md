@@ -46,7 +46,7 @@ decision issue.
   at most one a day. Posts end in "profildeki link".
 - Distribution (CEO, 2026-12-01, issue #46, `docs/adr/0001-api-distribution.md`): YouTube
   Shorts (step 1 of the cutover, issue #51; switches on when the YouTube secrets exist, #52), Instagram Reels and the LinkedIn page post move from Chrome to the official APIs
-  (YouTube Data API v3, Instagram API with Instagram Login, LinkedIn Community Management /
+  (YouTube Data API v3, Instagram API with Unified login and a never-expiring system-user token, amended 2026-12-01, LinkedIn Community Management /
   Posts API); X stays in the browser. `içerik` commits the texts to
   `episodes/<date>/social.json`; `.github/workflows/distribute.yml` posts them on a push or
   dispatch trigger (never `schedule`), only for today's Istanbul date, only after the audiogram

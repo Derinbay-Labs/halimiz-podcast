@@ -8,6 +8,11 @@ supersedes:
 superseded-by:
 ---
 
+> **Amendment 2026-12-01 (#51 step 2).** New Meta apps cannot use Instagram API with Instagram
+> Login. Instagram uses Unified login on `graph.facebook.com` (pinned `v25.0`) with a
+> never-expiring system-user token: the 60-day token, its refresh, `SECRETS_WRITER_TOKEN` and an
+> Instagram mode in `oauth_bootstrap.py` are dropped. `is_ai_generated` is not sent.
+
 # 0001 — Post Shorts, Reels and the LinkedIn page post through the official APIs
 
 ## Context and problem statement
@@ -103,7 +108,7 @@ constant in the workflow, so enabling a channel is a one-line change.
 | Channel | API and calls | Settings carried over from the browser flow |
 |---|---|---|
 | YouTube Short | Data API v3 `videos.insert`, resumable upload of the downloaded `audiogram.mp4`, scope `youtube.upload` | `status.privacyStatus=public`, `status.selfDeclaredMadeForKids=false`, `status.containsSyntheticMedia=true`, title/description from `social.json`. Vertical 60 s video is classified as a Short by YouTube. |
-| Instagram Reel | Instagram API with Instagram Login (`graph.instagram.com`): `POST /<IG_ID>/media` with `media_type=REELS`, `video_url`, `cover_url`; poll `status_code` once a minute up to 5 min; `POST /<IG_ID>/media_publish` | caption from `social.json`, `cover_url` = `quote.png`, `is_ai_generated=true`, `share_to_feed=true` |
+| Instagram Reel | Instagram API with Unified login (`graph.facebook.com/v25.0`): `POST /<IG_ID>/media` with `media_type=REELS`, `video_url`, `cover_url`; poll `status_code` once a minute up to 5 min; `POST /<IG_ID>/media_publish`; fetch the `permalink` | caption from `social.json`, `cover_url` = `quote.png`, `share_to_feed=true`; no `is_ai_generated` (Meta documents it only for the other login types) |
 | LinkedIn page post | Images API `initializeUpload` (owner `urn:li:organization:145420215`), PUT `quote.png`, then Posts API `POST /rest/posts` as the organisation with `content.article` (`source` = episode page, `thumbnail` = the image URN) | Text from `social.json`. The API does not scrape link previews, so the article card is set explicitly: the episode page becomes the card, with `quote.png` as its image, which the browser flow could not do (it had to drop the card to attach the image). |
 
 **Instagram media URL.** Meta fetches `video_url`/`cover_url` itself; the docs require a public
@@ -113,7 +118,7 @@ server and do not mention redirects. A GitHub release URL answers `302` to a sig
 runner is documented only for Facebook Login for Business. So `distribute.py` resolves the
 redirect and passes the signed URL just before creating the container, and the cutover probes
 it with an unpublished container (below). Fallback if Meta rejects it (error subcode 2207052):
-switch the Instagram path to Facebook Login for Business with `rupload.facebook.com`, which
+switch the Instagram path to resumable upload with `rupload.facebook.com`, which
 needs a Facebook Page linked to @halimizpodcast; that is a new decision, not part of this ADR.
 
 **Credentials.** Created once per channel by a local bootstrap script (`tools/oauth_bootstrap.py`,
@@ -125,8 +130,7 @@ written to disk. In the workflow every token is passed through `::add-mask::`.
 | Secret | Lifetime and refresh |
 |---|---|
 | `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_REFRESH_TOKEN` | Refresh token does not expire while the consent screen is **In production**; it dies after 7 days if left in **Testing**, after 6 months unused, or on revocation. Each run mints a 1 h access token. |
-| `INSTAGRAM_TOKEN` (repo variable `INSTAGRAM_USER_ID`) | Long-lived Instagram User token, 60 days. The workflow refreshes it with `GET /refresh_access_token` (allowed once it is 24 h old) when it is older than 7 days, and writes it back with `gh secret set` using `SECRETS_WRITER_TOKEN`. |
-| `SECRETS_WRITER_TOKEN` | Fine-grained PAT, this repo only, permission Secrets: read and write. Only for the Instagram rotation; `GITHUB_TOKEN` cannot write secrets. |
+| `INSTAGRAM_TOKEN` (repo variable `INSTAGRAM_USER_ID`) | System-user access token of the Meta app "HAL'imiz Publisher" (business portfolio "Derinbay Labs"); it never expires. No refresh, no rotation, no secrets-writing PAT. Generated once in the Meta dashboard and piped into `gh secret set INSTAGRAM_TOKEN`. |
 | `LINKEDIN_CLIENT_ID`, `LINKEDIN_CLIENT_SECRET`, `LINKEDIN_REFRESH_TOKEN` (variable `LINKEDIN_ORG_URN`) | Access token 60 days, refresh token 365 days from consent and **not** extended by refreshing. Each run mints an access token; re-consent once a year (calendar it as a `ceo-action` issue 30 days before expiry). |
 
 ### Cutover plan
@@ -141,7 +145,7 @@ browser routine's "already posted today" check prevents a double post.
 |---|---|---|---|---|---|
 | 0 | all | — | 1 day | Implementation issue (normal route): `social.json` in `icerik.md`, `distribute.py`, `distribute.yml` with no channel enabled, `transcribe.yml` dispatch step, kobe `HALimiz distribute` task, `oauth_bootstrap.py`, tests. Dry-run mode logs what it would post. | none |
 | 1 | YouTube Shorts | Yes, public uploads without audit | same day | In GCP project `halimiz-podcast-derinbay`: OAuth client (Desktop app), consent screen External and **In production** (unverified is fine for one user). Bootstrap the refresh token. Enable `youtube`; remove step 2 of `dagitim-oglen.md`. Verify the first Short is public, not made for kids, with the altered-content label. | Sign in as the channel owner (podcast Google account / brand channel) and approve the consent, clicking through "Google hasn't verified this app". |
-| 2 | Instagram Reels | Yes, Standard Access, no App Review | 1–2 days; first API Reel on or after 2026-12-05 | Meta developer app (Business type) with the Instagram product, Business Login for Instagram, permissions `instagram_business_basic` and `instagram_business_content_publish`; add @halimizpodcast as an Instagram tester. Bootstrap the long-lived token. Probe: create a container with the resolved release URL and check it reaches `FINISHED`, **without publishing** (an unpublished container expires on its own). Enable `instagram`; the browser Reels step of `dagitim-oglen.md` is already off since #62; retire that routine. | (a) Register as a Meta developer with a Facebook account and own the app; (b) accept the tester invite and approve the consent while logged in as @halimizpodcast; (c) pass any second factor. |
+| 2 | Instagram Reels | Yes, Standard Access, no App Review | 1–2 days; first API Reel on or after 2026-12-05 | Meta app "HAL'imiz Publisher" (ID 1744032047079795, API setup with Unified login, configuration id 1872674010551297, business portfolio "Derinbay Labs"); a system-user token, no OAuth bootstrap. Probe: run `distribute.yml` with the `probe` input (creates a container with the resolved release URL, checks it reaches `FINISHED`, **never publishes**; an unpublished container expires on its own). Enable `instagram`; the browser Reels step of `dagitim-oglen.md` is already off since #62; retire that routine. | (a) Generate the system-user token once in the Meta dashboard and pipe it into `gh secret set INSTAGRAM_TOKEN`; (b) set the repo variable `INSTAGRAM_USER_ID`; (c) pass any second factor. |
 | 3 | LinkedIn page post | Yes, needs Community Management API approval | no published review time, plan for several weeks; apply on day 0 | New LinkedIn developer app associated with the HAL'imiz page, request **Community Management API** (Development tier: 500 calls/app/day, enough for one post; must reach Standard tier within 12 months by screencast review). Bootstrap the refresh token. Enable `linkedin`; remove step 2 of `dagitim-sabah.md` (X stays). | (a) Supply the legal organisation name, registered address and privacy-policy URL (access is limited to registered legal organisations; halimiz.derinbay.com has no privacy page yet); (b) verify the app as the page's super admin; (c) approve the consent as page admin; (d) verify podcast@derinbay.com if it is the form's business email. |
 
 **Decided (CEO, 2026-12-01, #50): Instagram scrolling and likes are dropped.** No API covers
@@ -162,8 +166,7 @@ add little reach. With (b), `dagitim-oglen` is retired once step 2 lands.
 - Instagram posting goes through Meta's sanctioned path, removing the main ban risk.
 
 **Bad / cost**
-- Three OAuth apps to keep alive: yearly LinkedIn re-consent, Instagram token rotation with a
-  secrets-writing PAT, a Google refresh token that a revocation or 6 months idle kills.
+- Two OAuth apps to keep alive: yearly LinkedIn re-consent, a Google refresh token that a revocation or 6 months idle kills.
 - LinkedIn pins a `Linkedin-Version` (YYYYMM) that LinkedIn sunsets after about a year;
   Renovate does not bump it, so it is a yearly manual change.
 - LinkedIn Development tier is meant for building; Standard tier needs a screencast review
@@ -190,7 +193,6 @@ add little reach. With (b), `dagitim-oglen` is retired once step 2 lands.
 - Good, because it runs without kobe, uses the existing secret store and release assets, and
   the run log is the audit trail.
 - Good, because push/dispatch triggers fire on time, unlike `schedule`.
-- Bad, because rotating the Instagram token needs a PAT that can write repository secrets.
 
 ### Option 2 — kobe Task Scheduler script
 - Good, because tokens could stay on kobe and no PAT is needed.
@@ -221,15 +223,13 @@ No dependency versions are added (standard library only). Docs checked on 2026-1
 - Google refresh-token expiry, 7 days in Testing:
   https://developers.google.com/identity/protocols/oauth2 ; unverified-app exemptions:
   https://support.google.com/cloud/answer/13464323
-- Instagram content publishing (Instagram Login, permissions, 100 API posts per 24 h,
+- Instagram content publishing (Unified login, permissions, 100 API posts per 24 h,
   `is_ai_generated`, resumable upload only with Facebook Login):
   https://developers.facebook.com/docs/instagram-platform/content-publishing/
 - Instagram media reference (`video_url` public, `cover_url`, Reels specs):
   https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media
 - Instagram App Review table (own business, Standard Access, not required):
   https://developers.facebook.com/docs/instagram-platform/app-review
-- Instagram token refresh (60 days, at least 24 h old):
-  https://developers.facebook.com/docs/instagram-platform/reference/refresh_access_token
 - Instagram error 2207052 (media could not be fetched):
   https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/error-codes
 - LinkedIn access tiers and `w_organization_social`:
