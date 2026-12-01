@@ -146,6 +146,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://halimiz.derinbay.com/assets/cover.jpg"/>
+<podcast:transcript url="https://halimiz.derinbay.com/bolum/2026-11-28/transkript.srt" type="application/x-subrip" language="tr"/>
+<podcast:chapters url="https://halimiz.derinbay.com/bolum/2026-11-28/chapters.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>27 Kasım: Nvidia'nın Asya sevkiyatı durdu, SAP'de 10.000 kişilik kesinti, uzayda veri merkezi</title>
