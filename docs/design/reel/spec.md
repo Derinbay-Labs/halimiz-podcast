@@ -1,7 +1,7 @@
 # Daily vertical clip (Reels and Shorts): design options
 
-Issue #66. Status: **options for the CEO**. No implementation starts before the CEO picks one
-(constitution §2). Mockups: [`mockups/index.html`](mockups/index.html). Open the file in a
+Issue #66. Status: **CEO picked option B · Grafik vuruşlar (2026-12-01)**; A is its fallback
+render, C and C+ are not pursued. Mockups: [`mockups/index.html`](mockups/index.html). Open the file in a
 browser. The "Güvenli alanları göster" checkbox overlays the platform UI zones.
 
 ## 1. User goal
@@ -212,7 +212,7 @@ written by içerik.
 
 ## 10. Open questions
 
-1. Which option: A, B or C, and whether C+ is approved with spend. **CEO.**
+1. ~~Which option~~: B, decided by the CEO on 2026-12-01; C+ not pursued.
 2. Where word timing comes from (whole-episode `word_timestamps`, or re-aligning the clip
    window at render time) and the caption correction source (glossary or içerik `captions`
    override). **Architect.**
