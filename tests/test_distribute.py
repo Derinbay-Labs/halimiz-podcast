@@ -99,6 +99,21 @@ class Run(unittest.TestCase):
         with mock.patch.object(distribute, "datetime") as dt:
             dt.now.return_value = utc.astimezone(distribute.ISTANBUL)
             self.assertEqual(distribute.today_istanbul(), "2026-12-02")
+            dt.now.assert_called_once_with(distribute.ISTANBUL)
+
+
+class Workflows(unittest.TestCase):
+    root = Path(__file__).resolve().parent.parent / ".github" / "workflows"
+
+    def test_distribute_dispatched_outside_commit_branch(self):
+        text = (self.root / "transcribe.yml").read_text(encoding="utf-8")
+        dispatch = text.index("gh workflow run distribute.yml")
+        self.assertLess(text.index("--clobber"), dispatch)
+        self.assertLess(dispatch, text.index("Commit transcripts"))
+
+    def test_distribute_checks_out_master(self):
+        text = (self.root / "distribute.yml").read_text(encoding="utf-8")
+        self.assertIn("ref: master", text)
 
 
 class YouTube(unittest.TestCase):

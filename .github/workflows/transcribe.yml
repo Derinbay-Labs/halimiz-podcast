@@ -92,6 +92,9 @@ jobs:
             python3 tools/social.py --date "$d"
             gh release upload "$d" "build/social/$d/audiogram.mp4" "build/social/$d/quote.png" --repo "$GITHUB_REPOSITORY" --clobber
           done
+          # assets for these dates were (re)uploaded, possibly with nothing to commit (a clip.json
+          # re-render); the run is idempotent and posts only once (ADR 0001)
+          gh workflow run distribute.yml --repo "$GITHUB_REPOSITORY" --ref master
       - name: Commit transcripts
         if: steps.pick.outputs.dates != ''
         run: |
@@ -105,8 +108,6 @@ jobs:
             git pull --rebase --autostash origin master
             git push origin HEAD:master
             gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref master
-            # re-rendered assets may unblock a held post (ADR 0001); the run is idempotent
-            gh workflow run distribute.yml --repo "$GITHUB_REPOSITORY" --ref master
           else
             echo "no changes"
           fi

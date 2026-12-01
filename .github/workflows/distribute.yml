@@ -27,6 +27,8 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
+          # always the latest master, so a queued or re-run job sees the current posts.json
+          ref: master
           fetch-depth: 0
       - name: Mask tokens
         env:
