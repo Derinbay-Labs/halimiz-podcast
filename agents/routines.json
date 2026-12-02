@@ -138,11 +138,11 @@
       "created_kind": "cowork_task"
     },
     {
-      "trigger_id": "trig_01SrtnfX299vymqjsFyuP7N3",
+      "trigger_id": "trig_018Afo6J7VoPhzBsHgjPtWtW",
       "name": "HAL'imiz Ne Olacak? — Günlük bölüm yayını",
       "file": "agents/yayin.md",
       "cron": "CRON_TZ=Europe/Istanbul 52 6 * * *",
-      "model": "claude-fable-5-2",
+      "model": "claude-sonnet-5-5",
       "permission_mode": "auto",
       "connectors": [
         "Claude_Code_Remote",
@@ -151,6 +151,7 @@
         "Google_Drive"
       ],
       "bound_device": "kobe",
+      "chat_project_id": "claude_proj_011Cgg7qxXUPDxDvyxWy3icq",
       "created_kind": "cowork_task"
     },
     {
