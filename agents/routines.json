@@ -142,7 +142,7 @@
       "name": "HAL'imiz Ne Olacak? — Günlük bölüm yayını",
       "file": "agents/yayin.md",
       "cron": "CRON_TZ=Europe/Istanbul 52 6 * * *",
-      "model": "claude-fable-5-2",
+      "model": "claude-sonnet-5-5",
       "permission_mode": "auto",
       "connectors": [
         "Claude_Code_Remote",
