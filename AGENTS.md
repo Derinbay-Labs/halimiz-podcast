@@ -40,10 +40,11 @@ To change a routine:
 2. Apply it to the live routine. A routine without a bound device is updated from a Code
    session with `RemoteTrigger update`. A routine bound to kobe (`bound_device: kobe`) rejects
    API and claude.ai web edits (`routine_bind_update_proof_required`); edit it in Claude
-   Desktop on kobe. A routine's GitHub repo source cannot be added from either place: if
-   a kobe routine that pushes loses it, recreate the routine from a new Cowork chat that
-   first adds the repo with `add_repo` (push access), disable the old one, and update its
-   `trigger_id` here.
+   Desktop on kobe. Saving any change to a kobe routine in Desktop removes its GitHub repo
+   source, and the source cannot be added back from either place. So a kobe routine that
+   pushes (publish) is never edited: to change it, recreate it from a new Cowork chat that
+   first adds the repo with `add_repo` (push access) and sets the prompt and model at
+   creation, disable the old one, and update its `trigger_id` here.
 3. Check with `python tools/check_routines.py <RemoteTrigger list dump>` that the files and the
    live prompts match.
 
