@@ -71,7 +71,8 @@ decision issue.
 
 ## Marketing
 
-- Budget: 10,000 TL. Agents run the ads autonomously and the panel tracks them. The plan is the
+- Budget: 6,500 TL (10,000 TL until 2026-12-02, when the CEO removed the former
+  Instagram Reels 3,500 TL from the reserve without reassigning it, #87). Agents run the ads autonomously and the panel tracks them. The plan is the
   Claude Docs doc "HAL'imiz Ne Olacak? — Pazarlama ve Reklam Planı".
 - 90-day target: 500 regular listeners and 300 downloads per day.
 - Language: Turkish only for now.

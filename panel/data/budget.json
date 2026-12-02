@@ -1,5 +1,5 @@
 {
-  "total": 10000,
+  "total": 6500,
   "currency": "TL",
   "items": [
     {
@@ -19,7 +19,7 @@
     {
       "name": "Rezerv",
       "platform": "",
-      "planned": 6000,
+      "planned": 2500,
       "from": "2026-12-02",
       "to": "2027-01-26"
     }
