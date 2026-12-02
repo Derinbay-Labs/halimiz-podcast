@@ -36,23 +36,6 @@
       "created_kind": "cowork_task"
     },
     {
-      "trigger_id": "trig_01REcZ8PeZ1cuW5Lp6698VDG",
-      "name": "HAL'imiz — Dağıtım öğlen (Shorts + Reels)",
-      "file": "agents/dagitim-oglen.md",
-      "cron": "CRON_TZ=Europe/Istanbul 37 12 * * *",
-      "model": "claude-sonnet-5-5",
-      "permission_mode": "auto",
-      "connectors": [
-        "Claude_Code_Remote",
-        "Claude_Docs",
-        "Gmail",
-        "Google_Drive"
-      ],
-      "bound_device": "kobe",
-      "chat_project_id": "claude_proj_011Cgg7qxXUPDxDvyxWy3icq",
-      "created_kind": "cowork_task"
-    },
-    {
       "trigger_id": "trig_018kAEXNonvHgnWUt3tdqz2n",
       "name": "HAL'imiz — Dağıtım sabah (LinkedIn + X)",
       "file": "agents/dagitim-sabah.md",
