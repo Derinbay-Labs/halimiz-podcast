@@ -116,6 +116,13 @@ class Run(unittest.TestCase):
         self.assertEqual(detail, "HTTPError 400 code=190 error_subcode=463 type=OAuthException")
         self.assertNotIn("abc", detail)
 
+    def test_http_failure_with_non_object_error_body(self):
+        import io
+        import urllib.error
+        for body in (b'{"error": "invalid_grant"}', b'[1]', b'not json', b''):
+            err = urllib.error.HTTPError("https://x", 400, "Bad", {}, io.BytesIO(body))
+            self.assertEqual(distribute.error_detail(err), "HTTPError 400")
+
     def test_non_http_failure_reports_class_only(self):
         self.assertEqual(distribute.error_detail(RuntimeError("token abc")), "RuntimeError")
 

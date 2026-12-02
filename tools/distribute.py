@@ -47,8 +47,11 @@ def error_detail(exc):
         return type(exc).__name__
     parts = [f"HTTPError {exc.code}"]
     try:
-        err = json.loads(exc.read() or b"{}").get("error", {})
-    except (ValueError, AttributeError, OSError):
+        body = json.loads(exc.read() or b"{}")
+    except (ValueError, OSError):
+        body = {}
+    err = body.get("error") if isinstance(body, dict) else None
+    if not isinstance(err, dict):  # e.g. Google's token endpoint: {"error": "invalid_grant"}
         err = {}
     for key in ("code", "error_subcode", "type"):
         value = err.get(key)
