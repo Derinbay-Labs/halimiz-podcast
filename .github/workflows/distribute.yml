@@ -9,11 +9,6 @@ on:
     branches: [master]
     paths: ["episodes/*/social.json"]
   workflow_dispatch:
-    inputs:
-      probe:
-        description: "Instagram probe: create a Reel container, wait for FINISHED, never publish"
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -28,7 +23,7 @@ jobs:
     timeout-minutes: 30
     env:
       # Enabled channels, comma separated. Enabling a channel is a one-line change here.
-      ENABLED_CHANNELS: youtube,instagram
+      ENABLED_CHANNELS: youtube
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -40,9 +35,8 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
         run: |
-          for v in "$YOUTUBE_CLIENT_ID" "$YOUTUBE_CLIENT_SECRET" "$YOUTUBE_REFRESH_TOKEN" "$INSTAGRAM_TOKEN"; do
+          for v in "$YOUTUBE_CLIENT_ID" "$YOUTUBE_CLIENT_SECRET" "$YOUTUBE_REFRESH_TOKEN"; do
             if [ -n "$v" ]; then echo "::add-mask::$v"; fi
           done
       - name: Distribute
@@ -52,12 +46,4 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
-          INSTAGRAM_USER_ID: ${{ vars.INSTAGRAM_USER_ID }}
-          PROBE: ${{ inputs.probe }}
-        run: |
-          if [ "$PROBE" = "true" ]; then
-            python3 tools/distribute.py --probe instagram
-          else
-            python3 tools/distribute.py
-          fi
+        run: python3 tools/distribute.py

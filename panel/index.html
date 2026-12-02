@@ -80,7 +80,7 @@ async function load() {
   const last = daily.at(-1), prev = daily.at(-2);
   const last7 = daily.slice(-7), avg7 = last7.length ? last7.reduce((s, d) => s + (d.downloads || 0), 0) / last7.length : 0;
   const fl = (m.followers || []).slice().sort((a, c) => a.date.localeCompare(c.date)).at(-1) || {};
-  const totalFollowers = ['spotify','apple','youtube','linkedin','x','instagram'].reduce((s, k) => s + (fl[k] || 0), 0);
+  const totalFollowers = ['spotify','apple','youtube','linkedin','x'].reduce((s, k) => s + (fl[k] || 0), 0);
   const spend = (m.ads || []).reduce((s, a) => s + (a.spend || 0), 0);
   const adFollowers = (m.ads || []).reduce((s, a) => s + (a.followers || 0), 0);
   const kpis = [
@@ -104,7 +104,7 @@ async function load() {
   // followers
   const fls = (m.followers || []).slice().sort((a, c) => a.date.localeCompare(c.date));
   if (fls.length) {
-    const keys = [['spotify','Spotify'],['apple','Apple'],['youtube','YouTube'],['linkedin','LinkedIn'],['x','X'],['instagram','Instagram']];
+    const keys = [['spotify','Spotify'],['apple','Apple'],['youtube','YouTube'],['linkedin','LinkedIn'],['x','X']];
     new Chart(document.getElementById('followers'), { type: 'line', data: { labels: fls.map(d => trd(d.date)),
       datasets: keys.map(([k, l], i) => ({ label: l, data: fls.map(d => d[k] ?? null), borderColor: series[i], backgroundColor: series[i], pointRadius: 2, borderWidth: 2, tension: .2, spanGaps: true })) },
       options: { scales: { x: { grid: { display: false } }, y: { beginAtZero: true } }, plugins: { legend: { position: 'bottom' } } } });
