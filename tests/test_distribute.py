@@ -106,6 +106,26 @@ class Run(unittest.TestCase):
                 failed = distribute.run(Path(t), "2026-12-02", {"youtube"}, check=lambda r, d: None)
             self.assertEqual(failed, ["youtube"])
 
+    def test_http_failure_reports_status_and_graph_codes_only(self):
+        import io
+        import urllib.error
+        body = json.dumps({"error": {"message": "token abc leaked", "type": "OAuthException",
+                                     "code": 190, "error_subcode": 463}}).encode()
+        err = urllib.error.HTTPError("https://x", 400, "Bad", {}, io.BytesIO(body))
+        detail = distribute.error_detail(err)
+        self.assertEqual(detail, "HTTPError 400 code=190 error_subcode=463 type=OAuthException")
+        self.assertNotIn("abc", detail)
+
+    def test_http_failure_with_non_object_error_body(self):
+        import io
+        import urllib.error
+        for body in (b'{"error": "invalid_grant"}', b'[1]', b'not json', b''):
+            err = urllib.error.HTTPError("https://x", 400, "Bad", {}, io.BytesIO(body))
+            self.assertEqual(distribute.error_detail(err), "HTTPError 400")
+
+    def test_non_http_failure_reports_class_only(self):
+        self.assertEqual(distribute.error_detail(RuntimeError("token abc")), "RuntimeError")
+
     def test_today_is_istanbul_date(self):
         utc = distribute.datetime(2026, 12, 1, 22, 30, tzinfo=distribute.timezone.utc)
         with mock.patch.object(distribute, "datetime") as dt:
