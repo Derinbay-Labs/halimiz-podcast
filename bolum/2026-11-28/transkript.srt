@@ -836,7 +836,7 @@ Yani hani kodu yazıyorsun, model bilerek eksik bırakıyor ya da yanlış yönl
 
 210
 00:16:00,090 --> 00:16:10,010
-Hatta Antropic daha önce Fable 5.2 modelinin yapay zeka geliştirme becerilerini kasıtlı olarak zayıflattığını yani nerd tabirle nerflediğini kabul etmişti.
+Hatta Anthropic daha önce Fable 5.2 modelinin yapay zeka geliştirme becerilerini kasıtlı olarak zayıflattığını yani nerd tabirle nerflediğini kabul etmişti.
 
 211
 00:16:10,510 --> 00:16:17,070

@@ -940,7 +940,7 @@ Gel gör ki şeffaflıkta yere çakılmışlar resmen.
 
 236
 00:16:39,080 --> 00:16:44,880
-Antropic'in klont modellerine kıyasla yani Faybul 5.2 ve Opus 5.5'e kıyasla kapalı kutu gibiler.
+Anthropic'in klont modellerine kıyasla yani Faybul 5.2 ve Opus 5.5'e kıyasla kapalı kutu gibiler.
 
 237
 00:16:45,200 --> 00:16:47,100

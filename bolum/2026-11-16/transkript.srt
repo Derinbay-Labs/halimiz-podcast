@@ -172,7 +172,7 @@ Bu tür adam kayırmalar piyasada yapay bir dokunulmazlık ilizyonu yaratıyor i
 
 44
 00:04:05,900 --> 00:04:10,320
-Şirketler artık regulasyonlara aşılması gereken basit bir maliyet kalemi gibi görüyorlar.
+Şirketler artık regülasyonlara aşılması gereken basit bir maliyet kalemi gibi görüyorlar.
 
 45
 00:04:10,620 --> 00:04:12,900
@@ -900,7 +900,7 @@ Bugün yapay zekanın yazdığı kodun telifini tartışıyoruz ya.
 
 226
 00:16:13,980 --> 00:16:20,860
-Peki yarın devletler, regulasyonları, kanun metinlerini tamamen yapay zekaya yazdırmaya başlarsa ne olacak?
+Peki yarın devletler, regülasyonları, kanun metinlerini tamamen yapay zekaya yazdırmaya başlarsa ne olacak?
 
 227
 00:16:21,600 --> 00:16:24,480

@@ -92,7 +92,7 @@ Aynen öyle.
 
 24
 00:01:55,240 --> 00:01:59,860
-Antropic Cloud Fable 5.2 ve Mythos 5.2 adında yeni modellerini duyurmuş.
+Anthropic Cloud Fable 5.2 ve Mythos 5.2 adında yeni modellerini duyurmuş.
 
 25
 00:02:00,180 --> 00:02:02,780
@@ -208,7 +208,7 @@ Klasik chatbot mantığı.
 
 53
 00:03:29,640 --> 00:03:37,040
-Aynen. Ancak Antropic'in burada başardığı şey çok ajanlı sistemler dediğimiz o devasa mimari orkestrasyon.
+Aynen. Ancak Anthropic'in burada başardığı şey çok ajanlı sistemler dediğimiz o devasa mimari orkestrasyon.
 
 54
 00:03:37,040 --> 00:03:44,480
@@ -392,7 +392,7 @@ Tam olarak oraya.
 
 99
 00:06:44,700 --> 00:06:53,440
-Ancak Antropic Wall Street'te gövde gösterisi yapmaya hazırlanırken o çiplerin üreticisi NVIDIA çok karanlık bir jeopolitik krizin tam ortasına düştü.
+Ancak Anthropic Wall Street'te gövde gösterisi yapmaya hazırlanırken o çiplerin üreticisi NVIDIA çok karanlık bir jeopolitik krizin tam ortasına düştü.
 
 100
 00:06:53,780 --> 00:06:55,920
@@ -924,7 +924,7 @@ Bloomberg'un haberine göre Avrupa Birliği 11 Kasım'da bir dijital adillik yas
 
 232
 00:17:43,960 --> 00:17:46,520
-Avrupa Birliği regulasyon konusunda yine başı çekiyor.
+Avrupa Birliği regülasyon konusunda yine başı çekiyor.
 
 233
 00:17:46,860 --> 00:17:48,340

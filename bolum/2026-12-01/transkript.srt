@@ -88,7 +88,7 @@ Sektörün en hızlı koşan yarışçıları aniden durmaya karar verdi.
 
 23
 00:01:34,460 --> 00:01:37,020
-Evet, Antropic ve OpenAI'dan bahsediyoruz.
+Evet, Anthropic ve OpenAI'dan bahsediyoruz.
 
 24
 00:01:37,320 --> 00:01:37,820
@@ -152,7 +152,7 @@ Yeni modeller de bir sonraki nesil araştırmalarda kullanılmadan önce tam 14 
 
 39
 00:02:21,880 --> 00:02:25,120
-Sadece bu kadar da değil ama o deyi bir de yasal regulasyon istiyor.
+Sadece bu kadar da değil ama Amodei bir de yasal regülasyon istiyor.
 
 40
 00:02:25,360 --> 00:02:29,440
@@ -268,7 +268,7 @@ Kesinlikle.
 
 68
 00:04:20,290 --> 00:04:25,590
-Sonra da çıkıp sanki regulasyon istiyormuş gibi görünüp devlete gerek yok biz kendi aramızda hallederiz diyorsunuz.
+Sonra da çıkıp sanki regülasyon istiyormuş gibi görünüp devlete gerek yok biz kendi aramızda hallederiz diyorsunuz.
 
 69
 00:04:25,830 --> 00:04:30,410

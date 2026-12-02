@@ -464,7 +464,7 @@ Yatırımcıların uykusunu kaçırması gereken asıl soru bence bu.
 
 117
 00:08:18,060 --> 00:08:24,640
-Antropic'in bu denli uçuk bir değerlemeye ulaşmasının bir sebebi de arkasına almayı beklediği o sınırsız devlet gücü olabilir bence.
+Anthropic'in bu denli uçuk bir değerlemeye ulaşmasının bir sebebi de arkasına almayı beklediği o sınırsız devlet gücü olabilir bence.
 
 118
 00:08:24,960 --> 00:08:26,260
@@ -472,7 +472,7 @@ O Wall Street Journal haberi.
 
 119
 00:08:26,260 --> 00:08:40,900
-Evet Reuters bunu şimdilik doğrulanmamış bir iddia olarak veriyor ama Trump yönetimi NVIDIA, Amazon, Microsoft, OpenAI ve Antropic'in de dahil olduğu iki düzineden fazla teknoloji devini ulusal yapay zeka şampiyonu ilan etmeye hazırlanıyor deniyor.
+Evet Reuters bunu şimdilik doğrulanmamış bir iddia olarak veriyor ama Trump yönetimi NVIDIA, Amazon, Microsoft, OpenAI ve Anthropic'in de dahil olduğu iki düzineden fazla teknoloji devini ulusal yapay zeka şampiyonu ilan etmeye hazırlanıyor deniyor.
 
 120
 00:08:41,080 --> 00:08:42,260

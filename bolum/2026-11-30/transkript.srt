@@ -424,7 +424,7 @@ Buna ek olarak daha fazla kapasite istiyor.
 
 107
 00:07:29,800 --> 00:07:35,580
-SpaceX'in Antropic ve Google ile yaptığı anlaşmaların toplamı 70 milyar doları aşmış durumda.
+SpaceX'in Anthropic ve Google ile yaptığı anlaşmaların toplamı 70 milyar doları aşmış durumda.
 
 108
 00:07:35,580 --> 00:07:43,420

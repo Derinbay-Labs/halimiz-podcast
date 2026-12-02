@@ -317,5 +317,16 @@
     "guid": "halimiz-2026-12-01",
     "notes_md": "episodes/2026-12-01/notes.md",
     "pub_date": "2026-12-01T06:54:21+03:00"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "2 Aralık: Amazon'un açık modeli Ergo, Huang'ın kapalı oturumu, Meta'nın Muse Charm'ı",
+    "summary": "AWS re:Invent'te Amazon açık ağırlıklı kodlama modeli Ergo'yu ve ajanlara dışarıdan kural dayatan Greenlight'ı tanıtırken, Jensen Huang Kongre'deki kapalı oturumda Nvidia'nın ihracat kurallarına uyduğunu savundu ve Meta ilk bağımsız AI cihazı Muse Charm'ı satışa çıkardı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-02/halimiz-2026-12-02.mp3",
+    "audio_bytes": 13778647,
+    "duration_seconds": 1148.2,
+    "guid": "halimiz-2026-12-02",
+    "notes_md": "episodes/2026-12-02/notes.md",
+    "pub_date": "2026-12-02T14:41:35+03:00"
   }
 ]

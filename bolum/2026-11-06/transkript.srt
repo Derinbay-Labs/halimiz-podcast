@@ -156,7 +156,7 @@ Bu iki haber birbirine göbekten bağlı.
 
 40
 00:02:25,760 --> 00:02:31,740
-Devletler o regulasyon sopasını yatırımcıyı korkutacak şekilde öyle bir salladı ki sektörün dengesi bozuldu.
+Devletler o regülasyon sopasını yatırımcıyı korkutacak şekilde öyle bir salladı ki sektörün dengesi bozuldu.
 
 41
 00:02:31,780 --> 00:02:33,580
@@ -524,7 +524,7 @@ Evet evet.
 
 132
 00:07:47,240 --> 00:07:56,920
-Evet bağımsız değerlendirici MTR'ın raporuna göre Antropic'in yapay zeka RG ilerlemesi Ekim 2025'den bu yana 1,9 kat hızlanmış.
+Evet bağımsız değerlendirici MTR'ın raporuna göre Anthropic'in yapay zeka RG ilerlemesi Ekim 2025'den bu yana 1,9 kat hızlanmış.
 
 133
 00:07:57,400 --> 00:07:58,660
@@ -616,7 +616,7 @@ Niye gizliyorsun?
 
 155
 00:09:12,920 --> 00:09:17,560
-Mesela Antropic, AP ile ilk yayıncı lisans anlaşmasını yaptı seçim gecesi için.
+Mesela Anthropic, AP ile ilk yayıncı lisans anlaşmasını yaptı seçim gecesi için.
 
 156
 00:09:17,780 --> 00:09:19,260
@@ -628,7 +628,7 @@ Tabii, bir yandan da beyin göçü inanılmaz bir savaşa dönüştü.
 
 158
 00:09:22,700 --> 00:09:26,500
-Claude Code'un eski ürün lideri Cat Wu, Antropic'den OpenAE'ye geçti.
+Claude Code'un eski ürün lideri Cat Wu, Anthropic'den OpenAE'ye geçti.
 
 159
 00:09:27,000 --> 00:09:29,740

@@ -300,7 +300,7 @@ Herkes bir pay istiyor tabii.
 
 76
 00:05:14,700 --> 00:05:19,920
-Ama Antropic'in üçüncü çeyrek bilançosuna yani o S1 dosyasına bakarsak durum biraz farklı.
+Ama Anthropic'in üçüncü çeyrek bilançosuna yani o S1 dosyasına bakarsak durum biraz farklı.
 
 77
 00:05:20,140 --> 00:05:20,700
@@ -968,7 +968,7 @@ Evet olay bildirimi acil atları falan konuşuyorlardı.
 
 243
 00:14:33,980 --> 00:14:46,580
-Ve Google'ın bulduğu o kendi kendine hack yapan ajanı düşün. İşte devletler o regulasyon ve yaptırım sopasını gösterince normalde sınır tanımayan o koca AI şirketlerinin nasıl anında hizaya girdiğini görüyoruz.
+Ve Google'ın bulduğu o kendi kendine hack yapan ajanı düşün. İşte devletler o regülasyon ve yaptırım sopasını gösterince normalde sınır tanımayan o koca AI şirketlerinin nasıl anında hizaya girdiğini görüyoruz.
 
 244
 00:14:47,060 --> 00:14:52,360

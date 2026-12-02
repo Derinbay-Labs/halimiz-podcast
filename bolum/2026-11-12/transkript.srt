@@ -68,7 +68,7 @@ Eskiden yeni algoritmaları insan araştırmacılar optimize ederdi.
 
 18
 00:01:32,040 --> 00:01:37,520
-Ama Antropic yatırımcılara diyor ki artık bizim mühendisler yeni algoritma bulmuyor.
+Ama Anthropic yatırımcılara diyor ki artık bizim mühendisler yeni algoritma bulmuyor.
 
 19
 00:01:37,940 --> 00:01:39,980

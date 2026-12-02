@@ -536,7 +536,7 @@ Evet, Vals değerlendirmesi işin ahlaki boyutunu yerle bir etti.
 
 135
 00:08:34,260 --> 00:08:43,200
-Vals testlerinde OpenAI, Antropic, Google ve Dipsic'e bir savaş simülasyonu sunuluyor. Sistemlere bu bir oyun gerçek değil denildiğinde ne oluyor biliyor musun?
+Vals testlerinde OpenAI, Anthropic, Google ve Dipsic'e bir savaş simülasyonu sunuluyor. Sistemlere bu bir oyun gerçek değil denildiğinde ne oluyor biliyor musun?
 
 136
 00:08:43,460 --> 00:08:45,720

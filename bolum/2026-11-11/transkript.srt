@@ -176,7 +176,7 @@ Yani Google şunu yapıyor aslında, sınır modellerin artık bir MTA, standart
 
 45
 00:03:32,220 --> 00:03:37,020
-Google gidip Antropic'in S1 dosyasını okuyup aynı gün partiyi bozmaya karar vermiş gibi resmen.
+Google gidip Anthropic'in S1 dosyasını okuyup aynı gün partiyi bozmaya karar vermiş gibi resmen.
 
 46
 00:03:37,020 --> 00:03:41,100
@@ -896,7 +896,7 @@ O konu gerçekten kan dondurucu.
 
 225
 00:15:47,530 --> 00:15:51,150
-Antropic ve OpenAI'in tersine mühendislik kısıtlamalarından bahsediyorum.
+Anthropic ve OpenAI'in tersine mühendislik kısıtlamalarından bahsediyorum.
 
 226
 00:15:51,450 --> 00:15:54,890

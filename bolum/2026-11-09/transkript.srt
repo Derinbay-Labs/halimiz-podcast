@@ -244,7 +244,7 @@ NVIDIA'daki bu dramaya rağmen sektördeki risk iştahı zerre kadar azalmış d
 
 62
 00:04:22,940 --> 00:04:25,540
-Kesinlikle. Antropic'in halka arzı da bunun kanıtı.
+Kesinlikle. Anthropic'in halka arzı da bunun kanıtı.
 
 63
 00:04:25,740 --> 00:04:26,960
@@ -544,7 +544,7 @@ Yeni bir davamız var.
 
 137
 00:09:24,540 --> 00:09:25,940
-Khan vs. Antropic davası.
+Khan vs. Anthropic davası.
 
 138
 00:09:25,940 --> 00:09:28,580
@@ -760,11 +760,11 @@ Ama bir dakika, trilyonlarca doların döndüğü, en son teknoloji donanımlar�
 
 191
 00:13:19,520 --> 00:13:21,280
-Antropic'in güvenlik skandalı.
+Anthropic'in güvenlik skandalı.
 
 192
 00:13:21,340 --> 00:13:27,420
-Evet. Antropic, devasa kurumsal müşterilerine bir mektup yollayıp iç sistemlerine sızıldığını itiraf etti.
+Evet. Anthropic, devasa kurumsal müşterilerine bir mektup yollayıp iç sistemlerine sızıldığını itiraf etti.
 
 193
 00:13:27,940 --> 00:13:28,740
@@ -864,7 +864,7 @@ O zaman insanın aklına şu soru geliyor tabii. Eğer bu otonom yapay zekalar e
 
 217
 00:15:32,700 --> 00:15:37,100
-Antropic Institute'un son araştırması da aslında bu çaresizliği itiraf ediyor.
+Anthropic Institute'un son araştırması da aslında bu çaresizliği itiraf ediyor.
 
 218
 00:15:37,540 --> 00:15:41,020

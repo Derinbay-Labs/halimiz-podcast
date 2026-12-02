@@ -452,7 +452,7 @@ Hani ambargolar ne kadar sertleşirse böyle arkadan dolanma mekanizmaları da b
 
 114
 00:08:37,500 --> 00:08:48,220
-Ya şirketlerin devletlerin regulasyonlarını aşma çabası hani bir yana asıl tüketici güvenliği konusundaki o umursamazlıkları adeta şımarıklıkları çok daha ürkütücü bence.
+Ya şirketlerin devletlerin regülasyonlarını aşma çabası hani bir yana asıl tüketici güvenliği konusundaki o umursamazlıkları adeta şımarıklıkları çok daha ürkütücü bence.
 
 115
 00:08:48,220 --> 00:08:55,000
@@ -584,7 +584,7 @@ Kendi veri merkezlerini kurmak yerine artık dışarıdan bilgi işlem gücü ki
 
 147
 00:11:56,730 --> 00:12:10,850
-Düşünsene, Antropic'in ayda 3,1 milyar dolar, Google'ın ayda 920 milyon dolar sadece bilgi işlem masrafı yaptığı bir nakit yakma yarışında Musk bile altyapı inşasından geri adım atıyor.
+Düşünsene, Anthropic'in ayda 3,1 milyar dolar, Google'ın ayda 920 milyon dolar sadece bilgi işlem masrafı yaptığı bir nakit yakma yarışında Musk bile altyapı inşasından geri adım atıyor.
 
 148
 00:12:11,210 --> 00:12:13,230
@@ -600,7 +600,7 @@ Ne için yapılıyor peki?
 
 151
 00:12:20,310 --> 00:12:24,490
-Mesela Antropic'in ayda o 3 milyar doları nereye harcadığına bakarsak cevap net.
+Mesela Anthropic'in ayda o 3 milyar doları nereye harcadığına bakarsak cevap net.
 
 152
 00:12:24,890 --> 00:12:27,710
@@ -608,7 +608,7 @@ Karşımıza kendi kendini kodlayan yapay zekalar çıkıyor.
 
 153
 00:12:28,370 --> 00:12:32,010
-Antropic Cloud Ship isimli özelliği sessiz sedasız beta'ya açtı.
+Anthropic Cloud Ship isimli özelliği sessiz sedasız beta'ya açtı.
 
 154
 00:12:32,270 --> 00:12:33,090
@@ -860,7 +860,7 @@ Evet, her zamanki gibi bir engelimiz var maalesef.
 
 216
 00:17:43,890 --> 00:17:49,730
-Avrupa Birliği'nin regulasyon baskıları nedeniyle bu özellikler iOS üzerinde Avrupa'da kullanılamıyor şu an.
+Avrupa Birliği'nin regülasyon baskıları nedeniyle bu özellikler iOS üzerinde Avrupa'da kullanılamıyor şu an.
 
 217
 00:17:50,350 --> 00:17:55,210

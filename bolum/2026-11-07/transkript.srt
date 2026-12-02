@@ -704,7 +704,7 @@ Güzel soru.
 
 177
 00:12:05,580 --> 00:12:09,080
-Antropic API'sindeki o message threat beta özelliği var mesela.
+Anthropic API'sindeki o message threat beta özelliği var mesela.
 
 178
 00:12:09,080 --> 00:12:14,200
