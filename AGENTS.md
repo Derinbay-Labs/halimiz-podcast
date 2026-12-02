@@ -30,7 +30,7 @@ the source of truth; the live routine must match it.
 
 Daily chain (Istanbul time): AI bulletin 04:47 → NotebookLM audio 05:23 → publish 06:52 (pushes
 `inbox/<date>`; `.github/workflows/publish.yml` builds the release, feed and pages) → content
-07:36 → YouTube check 07:53 → distribution 08:41 and 12:37 (YouTube Shorts are posted by `.github/workflows/distribute.yml` on içerik's `social.json` push, ADR 0001) → metrics 23:07. NotebookLM starts
+07:36 → YouTube check 07:53 → distribution 08:41 (LinkedIn and X; YouTube Shorts and Instagram Reels are posted by `.github/workflows/distribute.yml` on içerik's `social.json` push, ADR 0001) → metrics 23:07. NotebookLM starts
 the audio for any of the previous three days that has no notebook, and publish catches up the
 previous four days whose audio is ready.
 
@@ -44,7 +44,7 @@ To change a routine:
 3. Check with `python tools/check_routines.py <RemoteTrigger list dump>` that the files and the
    live prompts match.
 
-Kobe-bound routines (NotebookLM, publish, YouTube check, both distributions, metrics) run only
+Kobe-bound routines (NotebookLM, publish, YouTube check, morning distribution, metrics) run only
 while Claude Desktop is running on kobe and the PC is awake. Desktop quitting on 2026-11-18
 suspended them for three days, and again on 27–29 Nov. Keep Desktop starting at login and the
 PC from sleeping. The cloud içerik routine writes a "⚠️ KESİNTİ" note in its session at 07:36 (no phone
