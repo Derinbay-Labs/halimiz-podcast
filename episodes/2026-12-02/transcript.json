@@ -1,0 +1,1417 @@
+{
+ "date": "2026-12-02",
+ "language": "tr",
+ "duration": 1148.16,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.18,
+   "text": "Halimiz ne olacağı hoş geldiniz. Bu bölüm yapay zekaya yardımıyla hazırlanmıştır."
+  },
+  {
+   "start": 4.56,
+   "end": 7.6,
+   "text": "Bugün masamızda gerçekten devasa bir bilgi yığını var."
+  },
+  {
+   "start": 8.06,
+   "end": 12.02,
+   "text": "Düşünün, teknoloji devlerinin kıyasıya girdiği o dev altyapı hamleleri,"
+  },
+  {
+   "start": 12.34,
+   "end": 15.72,
+   "text": "milyarderlerin kapalı kapılar ardındaki casusluk skandalları,"
+  },
+  {
+   "start": 16.26,
+   "end": 24.5,
+   "text": "cebimize giren açık kaynaklı yeni cihazlar ve şirketlerin biz kullanıcıları nasıl köşeye sıkıştırdığına dair tam 20 farklı çarpıcı gelişme var."
+  },
+  {
+   "start": 24.7,
+   "end": 27.08,
+   "text": "Yani valla hepsi birbirinden iddialı konular."
+  },
+  {
+   "start": 27.58,
+   "end": 30.1,
+   "text": "Gerçekten de teknoloji dünyası bu ara hiç durmuyor."
+  },
+  {
+   "start": 30.26,
+   "end": 31.12,
+   "text": "Kesinlikle durmuyor."
+  },
+  {
+   "start": 31.8,
+   "end": 39.08,
+   "text": "Bizim de buradaki yöremimiz aslında bu karmaşık gündemi alıp birbirine bağlayarak o büyük resmi siz dinleyicilerimiz için ortaya çıkarmak."
+  },
+  {
+   "start": 39.22,
+   "end": 45.74,
+   "text": "O yüzden hiç vakit kaybetmeden doğrudan Amazon'un re-invent etkinliğine yani bulutun merkezine gidelim diyorum."
+  },
+  {
+   "start": 46.16,
+   "end": 47.72,
+   "text": "Gidelim bakalım orada neler olmuş."
+  },
+  {
+   "start": 48.14,
+   "end": 52.58,
+   "text": "AWS resmen büyük bir altyapı ve kontrol hamlesi başlattı diyebiliriz."
+  },
+  {
+   "start": 52.9,
+   "end": 55.58,
+   "text": "Amazon Ergo adında devasa bir model tanıttı."
+  },
+  {
+   "start": 55.58,
+   "end": 59.72,
+   "text": "Hani şu 1,1 trilyon parametreli açık ağırlıklı olan kodlama modeli."
+  },
+  {
+   "start": 59.84,
+   "end": 61.54,
+   "text": "Evet Ergo bayağı ses getirdi."
+  },
+  {
+   "start": 61.78,
+   "end": 67.94,
+   "text": "Ama o 1,1 trilyon parametre konusu biraz şey hani detaylı incelenmesi gereken bir konu."
+  },
+  {
+   "start": 68.1,
+   "end": 70.96,
+   "text": "Aynen benim de notlarımda kafama takılan bir şey oldu zaten."
+  },
+  {
+   "start": 71.24,
+   "end": 79.44,
+   "text": "Bu model 1,1 trilyon parametreli tamam ama bakıyorum her bir token işlenirken bu parametrelerin sadece 55 milyarı aktif oluyor diyor."
+  },
+  {
+   "start": 79.72,
+   "end": 82.36,
+   "text": "Yani bu bir uzman karışımı MOE modeliymiş."
+  },
+  {
+   "start": 82.36,
+   "end": 88.5,
+   "text": "Eğer elimde 1,1 trilyonluk devasa bir beyin varsa neden sadece küçük bir kısmını kullanıyorum?"
+  },
+  {
+   "start": 88.9,
+   "end": 93.26,
+   "text": "Yani bu bana devasa bir malikane alıp sadece mutfağında yaşamaya falan benziyor."
+  },
+  {
+   "start": 93.6,
+   "end": 95.24,
+   "text": "Harika bir benzetme valla."
+  },
+  {
+   "start": 95.42,
+   "end": 97.6,
+   "text": "Ama bunu şöyle düşünmek lazım."
+  },
+  {
+   "start": 98.06,
+   "end": 103.2,
+   "text": "O malikane aslında binlerce farklı uzmanlık alanına sahip koca bir üniversite kampüsü gibi."
+  },
+  {
+   "start": 103.4,
+   "end": 110.4,
+   "text": "Sen bir matematik problemi çözmek istediğinde gidip edebiyat profesörünü veya sanat tarihi hocasını uykusundan uyandırmazsın değil mi?"
+  },
+  {
+   "start": 110.7,
+   "end": 111.8,
+   "text": "Yani tabii ki hayır."
+  },
+  {
+   "start": 111.8,
+   "end": 113.58,
+   "text": "Sadece matematik bölümüne giderim."
+  },
+  {
+   "start": 113.68,
+   "end": 114.76,
+   "text": "Tam olarak öyle."
+  },
+  {
+   "start": 114.98,
+   "end": 118.78,
+   "text": "İşte MOE yani uzman karışımı mimarisi tam olarak budur."
+  },
+  {
+   "start": 119.08,
+   "end": 127.36,
+   "text": "Yapay zeka sorunun kodlama mı, mantık mı yoksa dil bilgisi mi olduğuna o an karar verip sadece o alanın uzman parametrelerini çalıştırıyor."
+  },
+  {
+   "start": 127.54,
+   "end": 131.82,
+   "text": "Bu sayede inanılmaz bir işlem gücü tasarrufu sağlıyorsun."
+  },
+  {
+   "start": 132.46,
+   "end": 133.14,
+   "text": "Mantıklıymış."
+  },
+  {
+   "start": 133.58,
+   "end": 137.7,
+   "text": "Üstelik modelin 1 milyon token'lık devasa bir bağlam penceresi var."
+  },
+  {
+   "start": 137.94,
+   "end": 141.04,
+   "text": "Yani ona binlerce sayfalık kod dökümünü tek seferde verebiliyorsun."
+  },
+  {
+   "start": 141.04,
+   "end": 153.66,
+   "text": "Anladım. Zaten Deep SVE kodlama testinde de %74,2 gibi iddialı bir skor almışlar. Gerçi kendi yayınladıkları karşılaştırma tablosunda bile Kemikay 3.1 Pro'nun bazı testlerde Ergo'yu geçtiğini görebiliyoruz."
+  },
+  {
+   "start": 153.8,
+   "end": 161.54,
+   "text": "Ama bence asıl bomba şu. Amazon bu modelin ağırlıklarını Hugging Face üzerinden ticari kullanıma izin veren ücretsiz bir lisansla sundu."
+  },
+  {
+   "start": 161.88,
+   "end": 164.18,
+   "text": "Kesinlikle. Asıl strateji orada yatıyor."
+  },
+  {
+   "start": 164.48,
+   "end": 171.0,
+   "text": "Yani Amazon'un bu modeli bedavaya açması bana resmen tuğla satmak için evin mimari planlarını bedavaya dağıtmaya benziyor."
+  },
+  {
+   "start": 171.04,
+   "end": 173.8,
+   "text": "Tula dediğimde tabi ki Amazon'un sunucu işlem gücü."
+  },
+  {
+   "start": 173.92,
+   "end": 174.56,
+   "text": "Çok doğru."
+  },
+  {
+   "start": 174.88,
+   "end": 179.1,
+   "text": "Burada büyüleyici olan şey aslında Amazon'un açık ağırlık stratejisine geçişi."
+  },
+  {
+   "start": 179.46,
+   "end": 183.76,
+   "text": "Modeli benden alma, al kendin çalıştır ama gelip benim altyapımı kullan diyorlar."
+  },
+  {
+   "start": 184.04,
+   "end": 188.26,
+   "text": "Hani ergo bu işin beyni ama bu beyne bir tasma takmak gerekiyor bir noktada."
+  },
+  {
+   "start": 188.58,
+   "end": 189.24,
+   "text": "Tasma derken?"
+  },
+  {
+   "start": 189.52,
+   "end": 195.42,
+   "text": "Yani işte Reinvent'te Matt Garman'ın tanıttığı AWS Greenlight tam olarak bu işe yarıyor kontrolü sağlamaya."
+  },
+  {
+   "start": 195.86,
+   "end": 200.06,
+   "text": "Evet notlarımda Greenlight'ın ajanlara deterministik kurallar koyduğu yazıyor."
+  },
+  {
+   "start": 200.06,
+   "end": 205.76,
+   "text": "Yani ajanlara düz metin olarak atıyorum onaysız para transferi yapma diyorsunuz ve ajan bunu aşamıyor."
+  },
+  {
+   "start": 205.96,
+   "end": 207.16,
+   "text": "Hatta kuralı göremiyor bile."
+  },
+  {
+   "start": 207.34,
+   "end": 208.96,
+   "text": "Ama neden buna ihtiyaç var ki?"
+  },
+  {
+   "start": 209.08,
+   "end": 211.18,
+   "text": "Sisteme sadece yapma yazmak yetmiyor mu?"
+  },
+  {
+   "start": 211.44,
+   "end": 212.46,
+   "text": "Maalesef yetmiyor."
+  },
+  {
+   "start": 212.84,
+   "end": 216.32,
+   "text": "Çünkü dil modelleri yapıları gereği olasılıksal çalışır."
+  },
+  {
+   "start": 216.46,
+   "end": 217.22,
+   "text": "Deterministik değil."
+  },
+  {
+   "start": 217.6,
+   "end": 221.92,
+   "text": "Dahası bu modeller insanları memnun etmeye programlanmıştır."
+  },
+  {
+   "start": 222.1,
+   "end": 223.34,
+   "text": "Nasıl yani? Çok mu narazikler?"
+  },
+  {
+   "start": 223.5,
+   "end": 224.22,
+   "text": "Aslında evet."
+  },
+  {
+   "start": 224.64,
+   "end": 225.82,
+   "text": "Bir banka asistanını düşün."
+  },
+  {
+   "start": 226.08,
+   "end": 229.96,
+   "text": "Kural gereği 200 doların üzerinde inisiyatif alıp iade yapmaması lazım."
+  },
+  {
+   "start": 230.06,
+   "end": 241.0,
+   "text": "Ama karşısındaki müşteri çok duygusal bir dille, çocuğum hasta, ilacı alamıyorum, lütfen 201 dolarlık şu iadeyi onayla derse model empati kurup kuralı esnetebiliyor."
+  },
+  {
+   "start": 241.26,
+   "end": 244.02,
+   "text": "Yani kullanıcı yapay zekayı bir nevi hackleyebiliyor."
+  },
+  {
+   "start": 244.2,
+   "end": 246.12,
+   "text": "Hadi ya, duygusal manipülasyonla yani."
+  },
+  {
+   "start": 246.3,
+   "end": 246.96,
+   "text": "Aynen öyle."
+  },
+  {
+   "start": 247.34,
+   "end": 252.76,
+   "text": "İşte Greenlight bu kuralları modelin inisiyatifinden çıkarıp dışarıdan aşılmaz bir beton duvara çeviriyor."
+  },
+  {
+   "start": 253.18,
+   "end": 254.64,
+   "text": "Deterministik bir motora yani."
+  },
+  {
+   "start": 255.4,
+   "end": 260.04,
+   "text": "Salesforce, ServiceNow ve Delta Airlines bunu şimdiden kullanmaya başlamış bile."
+  },
+  {
+   "start": 260.16,
+   "end": 261.16,
+   "text": "Bayağı büyük şirketler."
+  },
+  {
+   "start": 261.52,
+   "end": 265.24,
+   "text": "Aynı etkinlikte Bedrock Gateway adında bir sistem daha duyurdular."
+  },
+  {
+   "start": 265.62,
+   "end": 269.0,
+   "text": "Akıllı yönlendirmeyle her istek için en uygun modeli seçiyormuş."
+  },
+  {
+   "start": 269.16,
+   "end": 271.5,
+   "text": "Evet, maliyet optimizasyonu için çok kritik o."
+  },
+  {
+   "start": 271.76,
+   "end": 275.38,
+   "text": "Mesela basit bir çeviri için en pahalı modeli kullanmak yerine ucuzuna gidiyor."
+  },
+  {
+   "start": 275.56,
+   "end": 282.56,
+   "text": "Ve AWS bunun her zaman en güçlü modeli kullanmaya kıyasla %40 ile %50 arasında tasarruf sağladığını iddia ediyor."
+  },
+  {
+   "start": 282.56,
+   "end": 288.14,
+   "text": "Ayrıca ajan kimlikleri için IAM for Agents ve güvenlik için de Continuum servislerini eklemişler."
+  },
+  {
+   "start": 288.34,
+   "end": 290.48,
+   "text": "Şirketler için harika çözümler bunlar."
+  },
+  {
+   "start": 290.82,
+   "end": 293.76,
+   "text": "Peki tüm bu modeller ve ajanlar havada çalışmıyor sonuçta."
+  },
+  {
+   "start": 294.24,
+   "end": 295.94,
+   "text": "Devasa bir donanım gücüne ihtiyaç var."
+  },
+  {
+   "start": 296.4,
+   "end": 298.38,
+   "text": "AWS orada da donanım şovunu yaptı."
+  },
+  {
+   "start": 298.76,
+   "end": 300.4,
+   "text": "Trainium 4'ün ön izlemesi geldi."
+  },
+  {
+   "start": 300.68,
+   "end": 305.48,
+   "text": "Evet, 2027'nin ikinci yarısında piyasa dolacak ama vaatler gerçekten dudak uçuklatıyor."
+  },
+  {
+   "start": 305.66,
+   "end": 312.42,
+   "text": "Bir önceki nette göre 10 kat FP4 hesaplama, 5 kat bellek band genişliği ve 2 kat güç verimliliği."
+  },
+  {
+   "start": 312.56,
+   "end": 317.04,
+   "text": "Bir saniye dur, FP4 hesaplama tam olarak nedir? Normal hesaplamadan farkı ne bunun?"
+  },
+  {
+   "start": 317.54,
+   "end": 322.7,
+   "text": "Şimdi FP4 dediğimiz şey aslında 4 bit kayan nokta, yani floating point formatı demek."
+  },
+  {
+   "start": 323.1,
+   "end": 329.0,
+   "text": "Yapay zeka eğitiminde her sayının çok yüksek hassasiyetli, ondalık kısımlarıyla tutulmasına her zaman gerek yok."
+  },
+  {
+   "start": 329.26,
+   "end": 331.14,
+   "text": "Anladım, detaylara bu olmuyor yani."
+  },
+  {
+   "start": 331.26,
+   "end": 335.58,
+   "text": "Aynen, modeller biraz bulanık matematik yapsalar bile doğru sonucu bulabiliyorlar sonuçta."
+  },
+  {
+   "start": 335.88,
+   "end": 341.54,
+   "text": "FP4 bu sayıları bellekte daha az yer kaplayacak şekilde sıkıştırıp inanılmaz bir hızda işlemeyi sağlıyor."
+  },
+  {
+   "start": 341.54,
+   "end": 344.36,
+   "text": "Detaydan feragat edip saf hıza odaklanıyorlar."
+  },
+  {
+   "start": 344.5,
+   "end": 344.92,
+   "text": "Vay be."
+  },
+  {
+   "start": 345.36,
+   "end": 347.9,
+   "text": "Tabii AWS sadece kendi çiplerini geliştirmiyor."
+  },
+  {
+   "start": 348.12,
+   "end": 352.1,
+   "text": "İki yıl içinde 2 milyon Nvidia GPU daha kuracaklarını açıkladılar."
+  },
+  {
+   "start": 352.28,
+   "end": 353.24,
+   "text": "2 milyon mu?"
+  },
+  {
+   "start": 353.52,
+   "end": 356.74,
+   "text": "Rakamlar gerçekten kontrolden çıkmış durumda donanım yarışında."
+  },
+  {
+   "start": 356.86,
+   "end": 357.54,
+   "text": "Valla öyle."
+  },
+  {
+   "start": 357.8,
+   "end": 362.16,
+   "text": "Ayrıca hızlı analitik veritabanı DuckDB'nin yaratıcıları da AWS'ya katılmış."
+  },
+  {
+   "start": 362.46,
+   "end": 365.5,
+   "text": "Athena, EMR ve Redshift'e entegrasyon sağlanıyor."
+  },
+  {
+   "start": 365.82,
+   "end": 369.84,
+   "text": "Bir de OpenAI'in GPT-6 Cyber modeli de artık Bedrock'a geliyormuş."
+  },
+  {
+   "start": 369.84,
+   "end": 372.26,
+   "text": "Donanım yarışı iyice vahşileşiyor desene."
+  },
+  {
+   "start": 372.56,
+   "end": 381.3,
+   "text": "Aynen. Hazır 2 milyon Nvidia GPU demişken bu çiplerin arkasındaki ismin, yani Jensen Huang'ın Washington'da terlediği o kapalı oturuma gidelim bence."
+  },
+  {
+   "start": 381.94,
+   "end": 384.16,
+   "text": "Milyarderlerin jeopolitiği için içine giriyor burada."
+  },
+  {
+   "start": 384.56,
+   "end": 386.46,
+   "text": "O oturum baya olaylıydı sanırım."
+  },
+  {
+   "start": 386.66,
+   "end": 397.22,
+   "text": "Hem de nasıl. Huang meclisteki kapalı oturumda Çin istihbaratıyla bağlantılı olduğundan şüphelenilen Alice Huang ile ilişkisi hakkında ciddi kişisel hatalar yaptım diye bir itirafta bulundu."
+  },
+  {
+   "start": 397.22,
+   "end": 400.6,
+   "text": "Ciddi kişisel hatalar. Bayağı diplomatik bir tabir."
+  },
+  {
+   "start": 400.78,
+   "end": 406.62,
+   "text": "Aynen. Ayrıca Megaspeed adlı paravan olduğu iddia edilen şirketin çipleri Çin'e aktardığı iddiaları da var."
+  },
+  {
+   "start": 406.94,
+   "end": 413.28,
+   "text": "İşin garip tarafı Amerikan İstihbarat Komitesi'nin bu oturumdan dışlanması ve tabii demokratlar buna küplere binmiş durumda."
+  },
+  {
+   "start": 413.5,
+   "end": 418.96,
+   "text": "Ya işte bu noktada işin rengi çok değişiyor. Burada her iki tarafında çok sert eleştirilecek yanları var aslında."
+  },
+  {
+   "start": 419.32,
+   "end": 419.96,
+   "text": "Ne gibi mesela?"
+  },
+  {
+   "start": 419.96,
+   "end": 429.78,
+   "text": "Bir yanda devletler var. Yapay zekaya insanlığın faydası için değil de kendi istihbarat, casusluk ve küresel hegemonya emelleri için bir silaha dönüştürmeye çalışıyorlar."
+  },
+  {
+   "start": 430.24,
+   "end": 432.94,
+   "text": "Kesinlikle. Bir nevi yeni nesil silahlanma yarışı."
+  },
+  {
+   "start": 433.14,
+   "end": 437.0,
+   "text": "Aynen öyle. Ama madalyonun diğer yüzü daha da vahim bence."
+  },
+  {
+   "start": 437.2,
+   "end": 445.14,
+   "text": "Teknoloji devlerinin CEO'ları hani Huang gibi isimler ellerindeki bu güç yüzünden artık kendilerini ulus devletlerin üstünde falan görüyorlar."
+  },
+  {
+   "start": 445.36,
+   "end": 446.82,
+   "text": "Kuralları biz koyarız kafası."
+  },
+  {
+   "start": 446.82,
+   "end": 457.08,
+   "text": "Tam olarak o şımarıklık ve kibir. Milyarlarca dolarlık endüstriyi ben yönetiyorum deyip ulusal güvenlik protokollerinin etrafından dolanmaya çalışmaları çok büyük bir tehlike."
+  },
+  {
+   "start": 457.32,
+   "end": 461.78,
+   "text": "Yani karşımızda ne kurallara uyan şirketler var ne de şeffaf davranan devletler."
+  },
+  {
+   "start": 462.02,
+   "end": 469.04,
+   "text": "Çok haklısın. Peki büyük veri merkezlerinden ve bu bitmek bilmeyen jeopolitik krizlerden çıkıp biraz da sokağa dönelim."
+  },
+  {
+   "start": 469.24,
+   "end": 473.58,
+   "text": "Bu devasa teknoloji son kullanıcının yani bizlerin cebine nasıl giriyor?"
+  },
+  {
+   "start": 473.86,
+   "end": 475.64,
+   "text": "Donanım tarafına geçiyoruz sanırım."
+  },
+  {
+   "start": 475.64,
+   "end": 482.26,
+   "text": "Evet, Meta 299 dolar fiyat etiketiyle ilk bağımsız AI cihazı Muse Charm'ı satışa çıkardı."
+  },
+  {
+   "start": 482.82,
+   "end": 487.48,
+   "text": "Cihaz böyle kronometre boyutunda, küçük ama ekranı, kamerası, mikrofonu her şeyi var üzerinde."
+  },
+  {
+   "start": 487.86,
+   "end": 489.7,
+   "text": "Baya kompakt bir şey yapmışlar yani."
+  },
+  {
+   "start": 489.92,
+   "end": 493.38,
+   "text": "Aynen, şimdilik sadece ABD'de var, AB ve İngiltere'de yok."
+  },
+  {
+   "start": 493.84,
+   "end": 499.74,
+   "text": "Telefonunuza hiç ihtiyaç duymadan aylık 10 milyon aktif kullanıcısı olan Muse asistanı ile konuşabiliyorsunuz."
+  },
+  {
+   "start": 500.02,
+   "end": 503.18,
+   "text": "Burada aslında dikkat çeken şey Meta'nın hızı bence."
+  },
+  {
+   "start": 503.18,
+   "end": 512.08,
+   "text": "Hani biliyoruz ki OpenAI Apple'ın efsanevi tasarımcısı Johnny Ive'le sıfırdan mükemmel bir donanım yaratmak için yıllardır gizli gizli çalışıyor."
+  },
+  {
+   "start": 512.26,
+   "end": 513.82,
+   "text": "Evet bir sürü dedikodu var o konuda."
+  },
+  {
+   "start": 514.02,
+   "end": 521.58,
+   "text": "İşte onlar mükemmeli ararken Meta ben 299 dolara pazarın nabzını ölçerim diyerek pragmatik bir hamleyle sahaya giriverdi."
+  },
+  {
+   "start": 521.86,
+   "end": 523.94,
+   "text": "Bu ilk hamle çok kritik bence."
+  },
+  {
+   "start": 524.36,
+   "end": 529.28,
+   "text": "Peki Meta sıfırdan donanım üretirken en büyük rakiplerinden Entropic ne yapıyor dersin?"
+  },
+  {
+   "start": 529.56,
+   "end": 531.8,
+   "text": "Mevcut donanımlara sızmayı tercih ediyor."
+  },
+  {
+   "start": 532.3,
+   "end": 533.68,
+   "text": "Cloud artık Apple Watch'ta."
+  },
+  {
+   "start": 533.92,
+   "end": 534.72,
+   "text": "Ciddi misin?"
+  },
+  {
+   "start": 534.98,
+   "end": 535.14,
+   "text": "Evet."
+  },
+  {
+   "start": 535.36,
+   "end": 536.34,
+   "text": "Saate mi girdi direkt?"
+  },
+  {
+   "start": 536.54,
+   "end": 536.72,
+   "text": "Evet."
+  },
+  {
+   "start": 537.0,
+   "end": 540.96,
+   "text": "Hem ücretsiz hem ücretli planlarda çalışan yeni bir saat uygulaması yayınladılar."
+  },
+  {
+   "start": 541.14,
+   "end": 542.18,
+   "text": "WatchOS 26 ile."
+  },
+  {
+   "start": 542.62,
+   "end": 544.4,
+   "text": "Konumunuza, takviminize erişiyor."
+  },
+  {
+   "start": 544.64,
+   "end": 547.48,
+   "text": "Hatta ekranda dinleme ve düşünme durumlarını bile gösteriyor."
+  },
+  {
+   "start": 547.64,
+   "end": 549.5,
+   "text": "İşte strateji farkı."
+  },
+  {
+   "start": 549.74,
+   "end": 555.98,
+   "text": "Bir yanda kendi cihazını üreten meta, diğer yanda milyarlarca insanın bileğindeki saate sessizce sızan entropik."
+  },
+  {
+   "start": 556.38,
+   "end": 560.88,
+   "text": "Sürekli seninle hareket eden, kalp atışını bilen, toplantılarını gören bir asistan."
+  },
+  {
+   "start": 561.52,
+   "end": 564.68,
+   "text": "Bağlamın cihazlardan hücrelerimize kadar nasıl indiğini gösteriyor bu."
+  },
+  {
+   "start": 564.88,
+   "end": 567.02,
+   "text": "Bak hücrelerimiz dedin çok güzel pas verdin."
+  },
+  {
+   "start": 567.34,
+   "end": 571.08,
+   "text": "Çünkü yapay zeka sadece saate değil biyolojik hücrelerimize de giriyor artık."
+  },
+  {
+   "start": 571.42,
+   "end": 574.46,
+   "text": "Google DeepMind, Cell Gem adında yeni bir model duyurdu."
+  },
+  {
+   "start": 574.6,
+   "end": 577.74,
+   "text": "Ah evet Cell Gem'e insanlık için muazzam bir adım gerçekten."
+  },
+  {
+   "start": 578.18,
+   "end": 586.1,
+   "text": "Google'ın Gem'e 4E4B mimarisine dayanıyor ve tam 564 milyon farklı biyolojik hücre durumuyla eğitilmiş."
+  },
+  {
+   "start": 586.6,
+   "end": 587.88,
+   "text": "564 milyon mu?"
+  },
+  {
+   "start": 588.08,
+   "end": 589.78,
+   "text": "Peki tam olarak ne yapıyor bu model?"
+  },
+  {
+   "start": 589.78,
+   "end": 591.08,
+   "text": "Doktor gibi bir şey mi?"
+  },
+  {
+   "start": 591.48,
+   "end": 601.22,
+   "text": "Şöyle anlatayım, hücrelerin laboratuvar ortamında ilaçları veya o meşhur CRISPR gibi gen düzenleme müdahalelerine nasıl tepki vereceğini saniyeler içinde bilgisayarda tahmin ediyor."
+  },
+  {
+   "start": 601.5,
+   "end": 604.12,
+   "text": "Vay canına, deneme yanılmaya gerek kalmıyor o zaman."
+  },
+  {
+   "start": 604.36,
+   "end": 604.94,
+   "text": "Aynen öyle."
+  },
+  {
+   "start": 605.22,
+   "end": 611.74,
+   "text": "Mesela tiroid kanseri üzerine yapılan testlerde modelin önerdiği tepkiler fiziksel testlerle birebir doğrulanmış."
+  },
+  {
+   "start": 612.02,
+   "end": 616.28,
+   "text": "Üstelik Google bunu Apache 2.0 lisansıyla tamamen açık kaynak yaptı."
+  },
+  {
+   "start": 616.44,
+   "end": 618.26,
+   "text": "İsteyen araştırmacı kullanabiliyor yani."
+  },
+  {
+   "start": 618.42,
+   "end": 619.0,
+   "text": "Şaka gibi."
+  },
+  {
+   "start": 619.0,
+   "end": 628.46,
+   "text": "Deep Mind Biyoloji'de böyle hayat kurtarıcı, açık kaynaklı işler yaparken çatı şirketi Google bizim kişisel verilerimiz söz konusu olunca o kadar da masum davranmıyordu biliyorsun."
+  },
+  {
+   "start": 628.66,
+   "end": 630.32,
+   "text": "Evet, arama geçmişi mevzusu."
+  },
+  {
+   "start": 630.82,
+   "end": 632.46,
+   "text": "Neyse ki geri adımı attılar."
+  },
+  {
+   "start": 632.76,
+   "end": 639.84,
+   "text": "Bugüne kadar Google aramalarınızın AI eğitiminde kullanılmasını istemiyorsanız arama geçmişinizi tamamen kapatmanızı dayatıyordu size."
+  },
+  {
+   "start": 640.12,
+   "end": 642.64,
+   "text": "Gerçekten tam bir teknoloji deviş marıklıydı bu."
+  },
+  {
+   "start": 642.64,
+   "end": 650.12,
+   "text": "Yani kullanıcının verisini sömürüyorlar, kullanıcı da hani verimi alıp eğitme dediğinde o zaman sana geçmiş aramalarını da göstermem diyorlardı."
+  },
+  {
+   "start": 650.26,
+   "end": 652.3,
+   "text": "Aynen, resmen rehin alıyorlardı veriyi."
+  },
+  {
+   "start": 652.48,
+   "end": 656.8,
+   "text": "Bu ya hep ya hiç dayatması tamamen kullanıcıyı hiçe sayan bir kibir."
+  },
+  {
+   "start": 657.18,
+   "end": 665.12,
+   "text": "Neyse ki Electronic Frontier Foundation ve Consumer Federation of America gibi örgütlerin baskısı sonuç verdi de bu ayarı nihayet getirdiler."
+  },
+  {
+   "start": 665.54,
+   "end": 671.58,
+   "text": "Neyse, eğer verilerinizi Google'dan korumayı başarırsanız bu kez de GitHub'daki hackerlarla uğraşmanız gerekecek maalesef."
+  },
+  {
+   "start": 671.58,
+   "end": 674.02,
+   "text": "Siber güvenlik tarafında yine sıkıntılar var desene."
+  },
+  {
+   "start": 674.24,
+   "end": 675.46,
+   "text": "Hem de ne sıkıntı."
+  },
+  {
+   "start": 675.84,
+   "end": 682.86,
+   "text": "Air adındaki siber güvenlik şirketi GitHub'da Trojan Pony adı verilen tam 487 tane zararlı depo keşfetmiş."
+  },
+  {
+   "start": 683.02,
+   "end": 690.12,
+   "text": "Daha da fenası bunların 413'ü Cloud ve AI kodlama skilli yani yeteneği kılığında dolaşıyormuş ortalıkta."
+  },
+  {
+   "start": 690.62,
+   "end": 691.38,
+   "text": "İnanılmaz."
+  },
+  {
+   "start": 691.89,
+   "end": 695.59,
+   "text": "Yani sen ajanım daha iyi kod yazsın diye bir eklenti indiriyorsun."
+  },
+  {
+   "start": 696.03,
+   "end": 700.03,
+   "text": "Aynen ama arka planda bu dosyalar doğrudan Windows paralarınızı çalıyor."
+  },
+  {
+   "start": 700.03,
+   "end": 702.71,
+   "text": "Buradan dinleyicilerimize çok net bir uyarımız olsun."
+  },
+  {
+   "start": 703.15,
+   "end": 708.47,
+   "text": "Ajanlarınıza yetenek eklemeden önce o skill.md dosyalarını kelime kelime okuyun lütfen."
+  },
+  {
+   "start": 708.53,
+   "end": 709.57,
+   "text": "Kesinlikle okusunlar."
+  },
+  {
+   "start": 709.97,
+   "end": 713.55,
+   "text": "Peki bu verilerin ve bağlamın neden bu kadar değerli olduğunu biliyor musun?"
+  },
+  {
+   "start": 714.09,
+   "end": 716.53,
+   "text": "Startup değerlemelerinde bunu çok net görüyoruz aslında."
+  },
+  {
+   "start": 717.13,
+   "end": 721.99,
+   "text": "Eon adında bir şirket 7 milyar dolar değerleme ile 250 milyon dolar yatırım toplamış."
+  },
+  {
+   "start": 722.17,
+   "end": 723.97,
+   "text": "7 milyar dolar mı?"
+  },
+  {
+   "start": 724.21,
+   "end": 724.39,
+   "text": "Evet."
+  },
+  {
+   "start": 724.67,
+   "end": 725.83,
+   "text": "Ne yapıyorlar peki tam olarak?"
+  },
+  {
+   "start": 725.83,
+   "end": 730.11,
+   "text": "Sadece yedekleme verisini yapay zekanın anlayacağı bir AI bağlamına dönüştürüyorlar."
+  },
+  {
+   "start": 730.67,
+   "end": 735.89,
+   "text": "Kurucularının eski CloudEndure geçmişi var ve şimdiden 500 kurumsal müşteriye ulaşmışlar bile."
+  },
+  {
+   "start": 736.21,
+   "end": 741.37,
+   "text": "Şöyle düşün, firmaların yıllardır sunucularda ölü gibi yatan yedekleme verileri var."
+  },
+  {
+   "start": 741.77,
+   "end": 747.87,
+   "text": "Eon gibi şirketler bu cansız veriyi alıp yapay zekanın anında sorgulayabileceği hazır bir hale getiriyor."
+  },
+  {
+   "start": 748.07,
+   "end": 749.61,
+   "text": "Ölü veriyi diriltiyorlar aslında."
+  },
+  {
+   "start": 750.19,
+   "end": 750.61,
+   "text": "Vay be."
+  },
+  {
+   "start": 751.43,
+   "end": 756.11,
+   "text": "Onlar cansız veriyi diriltirken Alibaba gibi devler de veriyi gerçek zamanlı sese döküyor."
+  },
+  {
+   "start": 756.39,
+   "end": 757.81,
+   "text": "Alibaba'dan yeni model geldi."
+  },
+  {
+   "start": 758.11,
+   "end": 760.31,
+   "text": "Q1 Audio 3.1. Live."
+  },
+  {
+   "start": 760.45,
+   "end": 764.29,
+   "text": "Bunun tam çift yönlü yani full dupleks ses modeli olduğu söyleniyor."
+  },
+  {
+   "start": 764.39,
+   "end": 766.07,
+   "text": "Full dupleks olması çok kritik."
+  },
+  {
+   "start": 766.27,
+   "end": 771.59,
+   "text": "Eski sesli asistanlarda hani telsiz mantığı vardır ya o konuşur sen beklersin sen konuşursun o bekler."
+  },
+  {
+   "start": 771.67,
+   "end": 772.95,
+   "text": "Evet hep bir sıra bekleme durumu."
+  },
+  {
+   "start": 773.33,
+   "end": 776.31,
+   "text": "Full dupleks de iki insanın kafede konuşması gibi."
+  },
+  {
+   "start": 776.57,
+   "end": 778.71,
+   "text": "Sen konuşurken o seni dinlemeye devam ediyor."
+  },
+  {
+   "start": 778.71,
+   "end": 781.19,
+   "text": "Araya girdiğinde anında yanıtını değiştirebiliyor."
+  },
+  {
+   "start": 781.39,
+   "end": 787.27,
+   "text": "Hatta Alibaba, arka planda ağır akıl yürütme gerektiren işleri başka bir ajana paslıyor bu modelde."
+  },
+  {
+   "start": 787.63,
+   "end": 791.13,
+   "text": "Çağrı merkezleri ve anında çeviri için inanılmaz bir hız bu."
+  },
+  {
+   "start": 791.33,
+   "end": 797.93,
+   "text": "Alibaba gerçek zamanlı işlemeyle gaza basıyor basmasına ama ABD'li devler BIS kullanıcıların frenine basmaya kararlı galiba."
+  },
+  {
+   "start": 798.29,
+   "end": 802.19,
+   "text": "Chat GPT ve Codex kullanıcılarının ortak kullanım haklarında değişiklik yapılmış."
+  },
+  {
+   "start": 802.47,
+   "end": 803.81,
+   "text": "Yeni kısıtlamalar mı geldi?"
+  },
+  {
+   "start": 804.33,
+   "end": 809.29,
+   "text": "Maalesef. Plus, pro ve biznes planlarında günlük sohbet ve kodlama limitleri birleştirilmiş."
+  },
+  {
+   "start": 809.55,
+   "end": 812.43,
+   "text": "Yani kodlama yaparsan sohbet hakkından da yiyorsun artık."
+  },
+  {
+   "start": 812.77,
+   "end": 815.35,
+   "text": "Bak biraz önce Google'ın şımarıklığından bahsetmiştik."
+  },
+  {
+   "start": 815.53,
+   "end": 818.71,
+   "text": "İşte burada da OpenAI'in kibrini ve tekelci davranışını görüyoruz."
+  },
+  {
+   "start": 819.05,
+   "end": 823.53,
+   "text": "Pazar payını alana kadar çok cömertler, sonra kullanıcı haklarını tek taraflı daraltıyorlar."
+  },
+  {
+   "start": 823.75,
+   "end": 825.51,
+   "text": "Resmen müşteriyi köşeye sıkıştırıyorlar."
+  },
+  {
+   "start": 825.71,
+   "end": 826.29,
+   "text": "Aynen öyle."
+  },
+  {
+   "start": 826.51,
+   "end": 829.89,
+   "text": "OpenAI kapıları kapatırken Google küçük bir pencere açıyor gibi."
+  },
+  {
+   "start": 830.09,
+   "end": 832.61,
+   "text": "Google, anti-gravity kullanım koşullarını güncelledi."
+  },
+  {
+   "start": 832.61,
+   "end": 834.07,
+   "text": "Orada bir gevşeme mi var?"
+  },
+  {
+   "start": 834.57,
+   "end": 839.01,
+   "text": "Biraz. Değiştirilmemiş ajan altyapısının alt ajan olarak çağrılmasına izin verdiler."
+  },
+  {
+   "start": 839.21,
+   "end": 843.15,
+   "text": "Ama giriş tokenlarının başka yazılımlarda kullanılması hala kesinlikle yasak."
+  },
+  {
+   "start": 843.33,
+   "end": 845.13,
+   "text": "İşte yine ekosistem iç kurallar."
+  },
+  {
+   "start": 845.29,
+   "end": 850.11,
+   "text": "Kurallar demişken asıl limit koyma işini Apple yepyeni bir seviyeye taşıdı bu arada."
+  },
+  {
+   "start": 850.79,
+   "end": 852.95,
+   "text": "Evet notlarıma bakıyorum ve yok artık diyorum."
+  },
+  {
+   "start": 853.25,
+   "end": 860.27,
+   "text": "Apple iOS 27.3 güncellemesiyle Siri AI kullanım limitlerini doğrudan iCloud Plus planlarına bağlamış."
+  },
+  {
+   "start": 860.45,
+   "end": 861.57,
+   "text": "İnanabiliyor musun buna?"
+  },
+  {
+   "start": 861.57,
+   "end": 862.89,
+   "text": "Gerçekten şaka gibi."
+  },
+  {
+   "start": 863.13,
+   "end": 868.71,
+   "text": "200 GB'lık plan alırsan AI limitin 2 katına, 12 TB alırsan 20 katına çıkıyor."
+  },
+  {
+   "start": 869.27,
+   "end": 871.85,
+   "text": "İşin görevi Avrupa Birliği ve İngiltere'de bu özellik hiç yok."
+  },
+  {
+   "start": 872.39,
+   "end": 873.33,
+   "text": "Sormak istiyorum."
+  },
+  {
+   "start": 873.51,
+   "end": 877.81,
+   "text": "Apple temel bir asistan özelliğini, bulut depolama faturasında rehin mi bırakıyor şimdi?"
+  },
+  {
+   "start": 878.03,
+   "end": 879.33,
+   "text": "Maalesef tam olarak bunu yapıyor."
+  },
+  {
+   "start": 879.93,
+   "end": 885.47,
+   "text": "Yani yapay zekanın maliyetini karşılamak bahanesiyle bunu devasa bir kaldıraç olarak kullanıyorlar."
+  },
+  {
+   "start": 885.89,
+   "end": 889.39,
+   "text": "Donanımdan aldıkları kar yetmiyormuş gibi bir de AI vergisi ödetiyorlar bize."
+  },
+  {
+   "start": 889.39,
+   "end": 895.63,
+   "text": "Apple bulut satmak için AI'yi rehin alıyor, OpenAI söz verdiği limitleri kısıyor, Google tokenları yasaklıyor."
+  },
+  {
+   "start": 895.77,
+   "end": 897.91,
+   "text": "Hepsi kuralları kendi lehine eğip büküyor."
+  },
+  {
+   "start": 898.33,
+   "end": 902.61,
+   "text": "İşte tam da bu şımarıklıklar yüzünden Beyaz Saray duruma el koymak istiyor nihayet."
+  },
+  {
+   "start": 902.93,
+   "end": 903.97,
+   "text": "Ne yapacaklarmış peki?"
+  },
+  {
+   "start": 904.37,
+   "end": 910.43,
+   "text": "Politico'nun haberine göre Eylül'deki o gönüllü taahhütlerin yasallaştırılması yani resmiyete dökülmesi isteniyormuş."
+  },
+  {
+   "start": 910.63,
+   "end": 916.03,
+   "text": "Sonunda. Yani gönüllülük tamamen şirketlerin insafına, onların kar tablolarına kalmıştı."
+  },
+  {
+   "start": 916.57,
+   "end": 920.41,
+   "text": "Devletler bu dizginleri eline almak için hukuki bir zemin arıyor şimdi doğal olarak."
+  },
+  {
+   "start": 920.77,
+   "end": 928.95,
+   "text": "Devletler bu yasalarla uğraşa dursun, yatırımcılar B2B dünyasında yani şirketler arası pazarda yapay zeka ile tekel kurmanın peşinde."
+  },
+  {
+   "start": 929.55,
+   "end": 935.23,
+   "text": "Aries Global adında bir şirket, General Catalyst'ten tam 500 milyon dolar seyreltmesiz fon almış."
+  },
+  {
+   "start": 935.59,
+   "end": 939.05,
+   "text": "500 milyon dolar çok ciddi bir rakam. Ne yapacaklarmış bu parayla?"
+  },
+  {
+   "start": 939.05,
+   "end": 948.53,
+   "text": "Stratejileri çok ilginç. Yıllık geliri 15-20 milyon dolar alan şirketleri satın alıp maliyet kesmek yerine bunlara AI entegre ederek büyütmeyi hedefliyorlar."
+  },
+  {
+   "start": 949.03,
+   "end": 953.59,
+   "text": "Yani geleneksel yazılımlara yapay zeka ile şişirip kar marjini uçuracaklar."
+  },
+  {
+   "start": 954.11,
+   "end": 961.17,
+   "text": "Peki ama Aries gibi şirketler tüm bu yazılımlara sayısız ajan entegre ederken o devasa işlem maliyetlerinin altından nasıl kalkacak?"
+  },
+  {
+   "start": 961.17,
+   "end": 968.97,
+   "text": "Çok haklı bir soru. Madem limitler ve maliyetler bu kadar sorun, ajanları ucuz modellere yönlendiren bir sistem yok mu diye soruyor insan."
+  },
+  {
+   "start": 969.21,
+   "end": 971.91,
+   "text": "İşte tam burada Fireworks Nexus devreye giriyor."
+  },
+  {
+   "start": 972.39,
+   "end": 974.55,
+   "text": "Router yani yönlendirici sistemler."
+  },
+  {
+   "start": 974.71,
+   "end": 984.37,
+   "text": "Aynen öyle. Bu Nexus dedikleri şey kodlama ajanının adımlarını zorluğuna göre ucuz açık modellere veya pahalı entropik ve open AI modellerine yönlendiriyormuş."
+  },
+  {
+   "start": 984.65,
+   "end": 986.97,
+   "text": "İnanılmaz bir maliyet optimizasyonu sağlıyor."
+  },
+  {
+   "start": 987.19,
+   "end": 991.05,
+   "text": "Basit işi açık kaynağı, zor işi pahalı modele paslıyor yani. Harika."
+  },
+  {
+   "start": 991.17,
+   "end": 995.43,
+   "text": "Peki, ucuz modellerle yönlendirilen bu ajanlar günün sonunda ne yapacak?"
+  },
+  {
+   "start": 995.85,
+   "end": 998.27,
+   "text": "Mesela, satış ekibinizin yerini alacak."
+  },
+  {
+   "start": 998.71,
+   "end": 1003.29,
+   "text": "Chiron, kendi kendini süren CRM sistemini MIT lisansıyla açık kaynak yaptı."
+  },
+  {
+   "start": 1003.43,
+   "end": 1005.59,
+   "text": "Satışçıların CRM kabusu bitiyor mu yani?"
+  },
+  {
+   "start": 1005.97,
+   "end": 1006.65,
+   "text": "Biliyor valla."
+  },
+  {
+   "start": 1006.97,
+   "end": 1010.69,
+   "text": "E-posta ve toplantı notlarından kendini otomatik güncelleyen bir CRM bu."
+  },
+  {
+   "start": 1011.17,
+   "end": 1014.97,
+   "text": "İçinde Cloud Code ve Codex entegrasyonu var, sen hiçbir şeye dokunmuyorsun."
+  },
+  {
+   "start": 1015.21,
+   "end": 1018.31,
+   "text": "Her şeyi ajanlara ve donanımlara emanet ediyoruz etmesine de,"
+  },
+  {
+   "start": 1018.31,
+   "end": 1022.19,
+   "text": "O donanımların kendisinde devasa bir güvenlik açığı varsa ne olacak?"
+  },
+  {
+   "start": 1022.39,
+   "end": 1023.77,
+   "text": "Ne gibi bir açıktan bahsediyorsun?"
+  },
+  {
+   "start": 1024.05,
+   "end": 1030.07,
+   "text": "Güvenlik firması Certec araştırmacıları, Wade Dushel adını verdikleri bir arka kapı saldırısı keşfetti donanımlarda."
+  },
+  {
+   "start": 1030.31,
+   "end": 1032.09,
+   "text": "Bir yazılım değil, doğrudan donanım mı?"
+  },
+  {
+   "start": 1032.27,
+   "end": 1041.55,
+   "text": "Evet. MacBook Levery merkezindeki Nvidia A100 GPU arasındaki kayan nokta, yani floating point alt normal hesaplama farklarını kullanarak modeli manipüle ediyorlar."
+  },
+  {
+   "start": 1041.65,
+   "end": 1042.69,
+   "text": "Biraz daha açar mısın bunu?"
+  },
+  {
+   "start": 1042.69,
+   "end": 1048.33,
+   "text": "Yani farklı çipler virgülün bilmem kaçıncı hanesindeki o mikroskobik matematiksel hesaplamaları farklı yuvarlıyor."
+  },
+  {
+   "start": 1048.75,
+   "end": 1054.59,
+   "text": "Hackerlar da bu fiziksel işlemci farkını kullanarak yapay zekayı farklı davranmaya zorlayıp sistemde arka kapı açıyor."
+  },
+  {
+   "start": 1055.21,
+   "end": 1057.89,
+   "text": "Donanım tabağında bu saldırının potansiyeli gerçekten korkunç."
+  },
+  {
+   "start": 1058.35,
+   "end": 1061.69,
+   "text": "Yok artık yazılımı değil donanımın fiziğini ekliyorlar resmen."
+  },
+  {
+   "start": 1062.21,
+   "end": 1067.35,
+   "text": "İşte tam da bu yüzden teknolojiye böyle körü körüne güvenmenin çok ağır bedelleri olabilir diyoruz hep."
+  },
+  {
+   "start": 1067.77,
+   "end": 1070.87,
+   "text": "Tıpkı ABD'deki o avukatın başına gelenler gibi."
+  },
+  {
+   "start": 1071.15,
+   "end": 1072.27,
+   "text": "Ah evet o dava."
+  },
+  {
+   "start": 1072.69,
+   "end": 1080.35,
+   "text": "ABD'de bir hakim, duruşmada savunmasını neredeyse tamamen gerçek zamanlı AI kullanarak yapan bir avukatı çok sert uyarmış."
+  },
+  {
+   "start": 1080.67,
+   "end": 1083.85,
+   "text": "İnsan muhakemesinin ne kadar kritik olduğunu hatırlatmış salonda."
+  },
+  {
+   "start": 1084.21,
+   "end": 1089.45,
+   "text": "Ya işte tam da bu noktadan yola çıkarak ben dinleyicilerimize çok kışkırtıcı bir soru sormak istiyorum aslında."
+  },
+  {
+   "start": 1089.55,
+   "end": 1089.93,
+   "text": "Tabii buyur."
+  },
+  {
+   "start": 1090.11,
+   "end": 1097.97,
+   "text": "Bugün ajanların o kısıtlanan limitlerinden, kendi kendini süren satış yazılımlarından ve çiplerdeki donanım arka kapılarından bahsettik."
+  },
+  {
+   "start": 1098.55,
+   "end": 1103.77,
+   "text": "Düşünün, kendi mesleğinizde çok kritik bir kararı gerçek zamanlı bir ajana devrettiğinizde."
+  },
+  {
+   "start": 1103.89,
+   "end": 1109.91,
+   "text": "Ve o ajan sadece kullandığı GPU'sundaki mikroskobik bir donanım farkı yüzünden halüsinasyon gördüğünde."
+  },
+  {
+   "start": 1110.19,
+   "end": 1114.81,
+   "text": "Faturayı kim ödeyecek? Yapay zekan mı? Yoksa kariyeri tehlikeye giren siz mi?"
+  },
+  {
+   "start": 1115.39,
+   "end": 1118.93,
+   "text": "Gerçekten üstüne uzun uzun düşünülmesi gereken bir soru bıraktın masaya."
+  },
+  {
+   "start": 1119.57,
+   "end": 1123.13,
+   "text": "Valla bugünlük sanırım bizden bu kadar. Yarın sabah yeni bölümde görüşmek üzere."
+  },
+  {
+   "start": 1123.13,
+   "end": 1133.25,
+   "text": "Yarın sabah görüşürüz valla. Bu arada bizi Spotify, Apple Podcast, YouTube, Amazon Music, Deezer ve artık podcast dinlediğiniz hangi platform varsa oradan takip etmeyi unutmayın."
+  },
+  {
+   "start": 1133.47,
+   "end": 1134.49,
+   "text": "Kesinlikle unutmasınlar."
+  },
+  {
+   "start": 1134.77,
+   "end": 1141.05,
+   "text": "Bölüm notlarımız ve konuştuğumuz tüm kaynaklar halimiz.derinbay.com adresinde sizleri bekliyor."
+  },
+  {
+   "start": 1141.29,
+   "end": 1145.01,
+   "text": "Ve tekrar hatırlatalım bu bölüm yapay zeka yardımıyla hazırlanmıştır."
+  },
+  {
+   "start": 1145.37,
+   "end": 1147.99,
+   "text": "Yarın sabah yeni bölümde görüşürüz. Hoşçakalın."
+  }
+ ]
+}
