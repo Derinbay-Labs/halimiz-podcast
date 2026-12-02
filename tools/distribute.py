@@ -40,6 +40,23 @@ def request(req, timeout=300):
         return r.status, r.headers, r.read()
 
 
+def error_detail(exc):
+    """Name a failure without echoing text that could carry a token: the exception class, and for
+    an HTTP error its status and the Graph error's numeric code, subcode and type (never message)."""
+    if not isinstance(exc, urllib.error.HTTPError):
+        return type(exc).__name__
+    parts = [f"HTTPError {exc.code}"]
+    try:
+        err = json.loads(exc.read() or b"{}").get("error", {})
+    except (ValueError, AttributeError, OSError):
+        err = {}
+    for key in ("code", "error_subcode", "type"):
+        value = err.get(key)
+        if isinstance(value, int) or (isinstance(value, str) and value.isidentifier()):
+            parts.append(f"{key}={value}")
+    return " ".join(parts)
+
+
 def release_assets(date):
     """Return {name: updated_at} of the release `date`."""
     repo = os.environ["GITHUB_REPOSITORY"]
@@ -223,7 +240,7 @@ def probe_instagram(date, sleep=time.sleep):
         print(f"probe: instagram {instagram_wait(token, instagram_container(token, ig_id, date, 'probe'), sleep)}")
         return 0
     except Exception as exc:  # status only: a message could echo a token
-        print(f"probe: instagram failed ({type(exc).__name__}: {exc if isinstance(exc, RuntimeError) else ''})")
+        print(f"probe: instagram failed ({error_detail(exc)}: {exc if isinstance(exc, RuntimeError) else ''})")
         return 1
 
 
@@ -274,8 +291,8 @@ def run(root, date, channels, dry_run=False, commit=commit_posts, check=ready):
             posts_path.write_text(json.dumps(posts, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             commit(root, date)
             print(f"distribute: {name} posted")
-        except Exception as exc:  # report the class only: a message could echo a token
-            print(f"distribute: {name} failed ({type(exc).__name__})", file=sys.stderr)
+        except Exception as exc:  # never the message: it could echo a token
+            print(f"distribute: {name} failed ({error_detail(exc)})", file=sys.stderr)
             failed.append(name)
     return failed
 
