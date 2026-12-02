@@ -10,13 +10,6 @@
       "to": "2026-12-01"
     },
     {
-      "name": "Instagram Reels büyütme",
-      "platform": "Meta Ads",
-      "planned": 3500,
-      "from": "2026-12-02",
-      "to": "2027-01-12"
-    },
-    {
       "name": "YouTube in-feed + Shorts",
       "platform": "Google Ads",
       "planned": 2500,
@@ -26,8 +19,8 @@
     {
       "name": "Rezerv",
       "platform": "",
-      "planned": 2500,
-      "from": "2026-12-30",
+      "planned": 6000,
+      "from": "2026-12-02",
       "to": "2027-01-26"
     }
   ]

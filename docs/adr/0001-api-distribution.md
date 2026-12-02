@@ -8,6 +8,9 @@ supersedes:
 superseded-by:
 ---
 
+> **Superseded in part 2026-12-02 (#84).** Instagram is removed from the pipeline (CEO): every
+> Instagram part of this ADR, including the amendment below, is history only.
+
 > **Amendment 2026-12-01 (#51 step 2).** New Meta apps cannot use Instagram API with Instagram
 > Login. Instagram uses Unified login on `graph.facebook.com` (pinned `v25.0`) with a
 > never-expiring system-user token: the 60-day token, its refresh, `SECRETS_WRITER_TOKEN` and an

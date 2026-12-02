@@ -17,7 +17,7 @@ from pathlib import Path
 
 HANDLE = "halimizpodcast"
 ISTANBUL = timezone(timedelta(hours=3))  # no DST; zoneinfo needs tzdata on the Windows runner
-PLATFORMS = ("spotify", "apple", "youtube", "linkedin", "x", "instagram")
+PLATFORMS = ("spotify", "apple", "youtube", "linkedin", "x")
 
 
 def subscribers(key):

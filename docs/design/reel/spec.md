@@ -6,7 +6,7 @@ browser. The "Güvenli alanları göster" checkbox overlays the platform UI zone
 
 ## 1. User goal
 
-A listener scrolling Instagram Reels or YouTube Shorts should stop within the first two seconds,
+A listener scrolling YouTube Shorts should stop within the first two seconds,
 understand the day's headline without sound and follow the account or open the episode. The CEO
 asked for a clip that is "görsellerle bezeli, albenisi yüksek" (2026-12-01). One 1080×1920
 render of 45–60 s serves both channels (ADR 0001, `docs/decisions.md` › Channels).

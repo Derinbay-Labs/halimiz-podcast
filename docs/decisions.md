@@ -38,27 +38,20 @@ decision issue.
 - Use only podcast-only channels: handle `halimizpodcast`, address podcast@derinbay.com, and
   linkedin.com/company/halimizpodcast. Never use the CEO's personal accounts. The CEO opens new
   accounts; agents fill in the profiles.
-- Instagram: Meta closed @halimizpodcast on 2026-11-20, most likely for browser automation
-  posting Reels from a brand-new account, and reinstated it in late November. Its stand-in
-  @halimiz.podcast (opened 2026-11-21) was permanently closed on 2026-12-01 with no appeal.
-  The channel is @halimizpodcast again (CEO, 2026-12-01, #62). No browser Reels or likes on it:
-  Instagram posts only through the API (#51 step 2), enabled 2026-12-01 (CEO), at most one a
-  day. Posts end in "profildeki link".
+- Instagram is dropped from the whole pipeline (CEO, 2026-12-02, #84): the account was lost
+  again. No Reels, no Instagram link, metric or follow list; `INSTAGRAM_TOKEN` and
+  `INSTAGRAM_USER_ID` are deleted. Earlier Instagram decisions (#50, #51, #62) are void.
 - Distribution (CEO, 2026-12-01, issue #46, `docs/adr/0001-api-distribution.md`): YouTube
-  Shorts (step 1 of the cutover, issue #51; switches on when the YouTube secrets exist, #52), Instagram Reels and the LinkedIn page post move from Chrome to the official APIs
-  (YouTube Data API v3, Instagram API with Unified login and a never-expiring system-user token, amended 2026-12-01, LinkedIn Community Management /
+  Shorts (step 1 of the cutover, issue #51; switches on when the YouTube secrets exist, #52) and the LinkedIn page post move from Chrome to the official APIs
+  (YouTube Data API v3, LinkedIn Community Management /
   Posts API); X stays in the browser. `içerik` commits the texts to
   `episodes/<date>/social.json`; `.github/workflows/distribute.yml` posts them on a push or
   dispatch trigger (never `schedule`), only for today's Istanbul date, only after the audiogram
   is re-rendered from `clip.json`, and records post IDs in `episodes/<date>/posts.json` so a
-  channel posts once. Cutover is one channel at a time (YouTube, Instagram, LinkedIn); the PR
+  channel posts once. Cutover is one channel at a time (YouTube, LinkedIn); the PR
   that enables a channel's API removes its browser step. Until a channel's cutover PR merges,
-  that channel keeps its browser flow (Instagram excepted: no browser flow since #62). Tokens are created once by an OAuth flow piped into
+  that channel keeps its browser flow. Tokens are created once by an OAuth flow piped into
   `gh secret set` and are never printed.
-- Instagram engagement (CEO, 2026-11-21): the CEO follows accounts by hand from the phone,
-  3-5 a day up to the 25 in `docs/instagram-follow.md`, more only after 2026-12-05 with no
-  warnings. Automation never likes, follows, comments or sends messages (browser likes ended
-  2026-12-01, #62).
 - Browser: the metrics routine, the X posts and, until their API cutover, the LinkedIn post of the morning distribution and the noon distribution use the dedicated kobe Chrome profile `HALimiz` (deviceId
   `f17c296d-28c4-4570-a73d-01a63b5da930`), which holds only the podcast accounts. The YouTube
   subscriber count comes from the YouTube Data API (GCP project `halimiz-podcast-derinbay`, secret `YOUTUBE_API_KEY`).
@@ -73,8 +66,6 @@ decision issue.
     Email settings tab (the e-mail "From" name; the API calls do not set it).
 - Postiz was rejected because its stack is heavy and it needs a Meta review. Third-party
   schedulers stay out; the official APIs are called directly (ADR 0001).
-- Instagram feed scrolling and likes have no API (CEO, 2026-12-01, #50): they are dropped when
-  Reels move to the API; engagement is left to the CEO's manual follows.
 - Site content: a glossary under `/sozluk/`, weekly and monthly archive pages, and per-topic
   "Son durum" paragraphs, refreshed weekly by `agents/haftalik-icerik.md`.
 
