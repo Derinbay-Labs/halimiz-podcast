@@ -1,5 +1,8 @@
 # Daily vertical clip (Reels and Shorts): design options
 
+> **Superseded in part 2026-12-02 (#84).** Instagram is removed from the pipeline: the clip is
+> posted to YouTube Shorts only. Reels mentions below are design history.
+
 Issue #66. Status: **CEO picked option B · Grafik vuruşlar (2026-12-01)**; A is its fallback
 render, C and C+ are not pursued. Mockups: [`mockups/index.html`](mockups/index.html). Open the file in a
 browser. The "Güvenli alanları göster" checkbox overlays the platform UI zones.
@@ -15,7 +18,7 @@ render of 45–60 s serves both channels (ADR 0001, `docs/decisions.md` › Chan
 
 - Production: the içerik routine (07:36) picks the clip and writes `episodes/<date>/clip.json`.
   `tools/social.py` renders `audiogram.mp4` in `.github/workflows/transcribe.yml`, and
-  `distribute.yml` posts the result to Shorts and Reels (08:41).
+  `distribute.yml` posts the result to Shorts (08:41).
 - Viewer: the Reels or Shorts feed, the profile grid (cover frame) and a shared link. The clip
   leads to `halimiz.derinbay.com` and the follow button.
 

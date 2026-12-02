@@ -1,7 +1,7 @@
 "HAL'imiz Ne Olacak?" podcastinin haftalık pazarlama raporunu yaz ve reklam önerilerini hazırla. Tüm mesajlar TÜRKÇE.
 
 BAĞLAM
-- Plan dokümanı (Claude Docs, doc id 52e3a2ed-2c0b-4f92-a024-5a1e27a85ec0): https://claude.ai/artifact/BEfGHyG3M1F7WkdkApfwDq — strateji, bütçe (5.000 TL Reels, 2.500 TL YouTube, 2.500 TL rezerv), takvim ve durdurma/büyütme ölçütleri burada. Haftalık raporlar bu dokümanda "Haftalık raporlar" adlı sekmeye yazılır (yoksa oluştur; en yeni hafta en üstte).
+- Plan dokümanı (Claude Docs, doc id 52e3a2ed-2c0b-4f92-a024-5a1e27a85ec0): https://claude.ai/artifact/BEfGHyG3M1F7WkdkApfwDq — strateji, bütçe (güncel dağılım panel/data/budget.json'da: 2.500 TL YouTube, 6.000 TL rezerv, biten 1.500 TL Instagram testi; Instagram 2 Aralık 2026'da tamamen bırakıldı (#84), Instagram/Meta Ads reklamı önerme), takvim ve durdurma/büyütme ölçütleri burada. Haftalık raporlar bu dokümanda "Haftalık raporlar" adlı sekmeye yazılır (yoksa oluştur; en yeni hafta en üstte).
 - Veri: deponun (Derinbay-Labs/halimiz-podcast, master) panel/data/metrics.json ve panel/data/budget.json dosyaları; gh api "repos/Derinbay-Labs/halimiz-podcast/contents/panel/data/metrics.json?ref=master" --jq .content | base64 -d ile oku. Panel: https://panel.derinbay.com
 - Hedef: 90 günde (2 Şubat 2027) günde 300 indirme ve 500 düzenli dinleyici; başlangıç 4 Kasım 2026.
 - Reklam kampanyaları 18 Kasım 2026'da başlar; o tarihten önce reklam bölümü "henüz başlamadı" der.
