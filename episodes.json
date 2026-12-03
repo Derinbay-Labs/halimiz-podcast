@@ -328,5 +328,16 @@
     "guid": "halimiz-2026-12-02",
     "notes_md": "episodes/2026-12-02/notes.md",
     "pub_date": "2026-12-02T14:41:35+03:00"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "3 Aralık: Huang'ın Meclis ifadesi, OpenAI–AWS ortaklığı, Discovery Loop'un 1,2 milyar $'ı",
+    "summary": "Jensen Huang kapalı oturumda Nvidia çiplerinin Çin'e kaçırıldığını kabul ederken OpenAI re:Invent'te GPT-6.2 Cyber ve şirket içi (on-prem) kurulumla AWS ortaklığını büyüttü, Jeff Dean'in Discovery Loop'u ise 1,2 milyar $'lık rekor bir tohum yatırımı aldı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-03/halimiz-2026-12-03.mp3",
+    "audio_bytes": 19966626,
+    "duration_seconds": 1663.8,
+    "guid": "halimiz-2026-12-03",
+    "notes_md": "episodes/2026-12-03/notes.md",
+    "pub_date": "2026-12-03T11:03:23+03:00"
   }
 ]
