@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T23:10:00+03:00",
+  "updated": "2026-12-03T23:15:00+03:00",
   "goal": {
     "daily_downloads": 300,
     "regular_listeners": 500,
@@ -181,6 +181,16 @@
       },
       "site_visits": null,
       "youtube_views": null
+    },
+    {
+      "date": "2026-12-03",
+      "downloads": 22,
+      "by_app": {
+        "GitHub (ham)": 660,
+        "OP3 (4 Kas-2 Ara toplam, Apple Podcasts %90, LinkedIn %10)": 79
+      },
+      "site_visits": null,
+      "youtube_views": 2
     }
   ],
   "followers": [
@@ -344,6 +354,15 @@
       "youtube": 13,
       "linkedin": null,
       "x": null
+    },
+    {
+      "date": "2026-12-03",
+      "spotify": 6,
+      "apple": null,
+      "youtube": 13,
+      "linkedin": 0,
+      "x": 0,
+      "instagram": null
     }
   ],
   "episodes": [
@@ -491,15 +510,29 @@
       "date": "2026-11-30",
       "title": "30 Kasım: Kriptografi atılımı işaretleri, Kara Cuma'da AI ajanları, Huang Kongre'de",
       "downloads_7d": 16,
-      "youtube_views": 18,
-      "shorts_views": 7
+      "youtube_views": 23,
+      "shorts_views": 8
     },
     {
       "date": "2026-12-01",
       "title": "1 Aralık: Anthropic'in eğitim molası, OpenAI'ın süper zekâ sınırları, kriptografi bulgusu",
       "downloads_7d": null,
-      "youtube_views": 34,
-      "shorts_views": null
+      "youtube_views": 55,
+      "shorts_views": 11
+    },
+    {
+      "date": "2026-12-02",
+      "title": "2 Aralık: Amazon'un açık modeli Ergo, Huang'ın kapalı oturumu, Meta'nın Muse Charm'ı",
+      "downloads_7d": 18,
+      "youtube_views": 9,
+      "shorts_views": 25
+    },
+    {
+      "date": "2026-12-03",
+      "title": "3 Aralık: Huang'ın Meclis ifadesi, OpenAI–AWS ortaklığı, Discovery Loop'un 1,2 milyar $'ı",
+      "downloads_7d": 16,
+      "youtube_views": 2,
+      "shorts_views": 4
     }
   ],
   "ads": [],
@@ -507,44 +540,44 @@
     {
       "name": "Yayın ajanı",
       "schedule": "Her gün 06:52",
-      "last_run": "2026-12-02T14:41:35+03:00",
+      "last_run": "2026-12-03T11:03:23+03:00",
       "status": "warn",
-      "note": "2 Aralık bölümü feed.xml'de ve release'te ama 14:41'de yayımlandı (normal 06:52); 14 mp3 indirmesi."
+      "note": "3 Aralık bölümü feed.xml'de ve release'te ama 11:03'te yayımlandı (normal 06:52); mp3 16 indirme."
     },
     {
       "name": "Transkript + görseller (Actions)",
       "schedule": "Yayından sonra",
-      "last_run": "2026-12-02T14:50:23+03:00",
+      "last_run": "2026-12-03T11:10:00+03:00",
       "status": "ok",
-      "note": "2 Aralık transcript.json depoda, release'te audiogram.mp4 mevcut."
+      "note": "3 Aralık transcript.json depoda, release'te audiogram.mp4 mevcut."
     },
     {
       "name": "İçerik ajanı",
       "schedule": "Her gün 07:36",
-      "last_run": "2026-12-02T07:36:00+03:00",
+      "last_run": "2026-12-03T07:36:00+03:00",
       "status": "ok",
-      "note": "Onay kuyruğunda 2 Aralık LinkedIn, X thread ve X akşam maddeleri var (Instagram ve Shorts maddesi görünmüyor)."
+      "note": "Arşivde 3 Aralık LinkedIn ve X maddeleri işlenmiş; Bugün bölümünde bekleyen madde yok."
     },
     {
       "name": "Dağıtım sabah (LinkedIn + X)",
       "schedule": "Her gün 08:41",
-      "last_run": "2026-12-02T08:41:00+03:00",
-      "status": "bad",
-      "note": "Arşivde 2 Aralık linkleri yok; yayımlanıp yayımlanmadığı doğrulanamadı."
+      "last_run": "2026-12-03T08:41:00+03:00",
+      "status": "ok",
+      "note": "Arşivde 3 Aralık LinkedIn ve X thread linkleri var; X akşam 18:00'e zamanlanmış, linki henüz eklenmemiş."
     },
     {
       "name": "Dağıtım öğlen (Shorts + Reels)",
       "schedule": "Her gün 12:37",
-      "last_run": "2026-12-02T12:37:00+03:00",
-      "status": "bad",
-      "note": "Arşivde 2 Aralık Shorts/Reels linki yok; doğrulanamadı."
+      "last_run": "2026-12-03T12:37:00+03:00",
+      "status": "warn",
+      "note": "YouTube'da 3 Aralık Shorts yayında (4 izlenme) ama arşivde Shorts/Reels linki yok; Reels doğrulanamadı."
     },
     {
       "name": "Ölçüm ajanı",
       "schedule": "Her gün 23:07",
-      "last_run": "2026-12-02T23:10:00+03:00",
+      "last_run": "2026-12-03T23:15:00+03:00",
       "status": "warn",
-      "note": "Yalnızca GitHub indirmeleri ve depo/doküman kontrolü alındı; HALimiz Chrome profili bağlı değildi, OP3 API anahtarsız veri vermedi: Spotify, Apple, LinkedIn, X, site trafiği, YouTube Studio, bölüm ve reklam verileri boş."
+      "note": "Alındı: GitHub, OP3, Spotify, LinkedIn, X, YouTube Studio. Boş: Cloudflare site trafiği (giriş istiyor), Apple Podcasts Connect ve reklamlar (kampanya yok, okunmadı)."
     },
     {
       "name": "Haftalık rapor + reklam önerisi",
