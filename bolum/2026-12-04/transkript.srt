@@ -1,0 +1,1267 @@
+1
+00:00:00,050 --> 00:00:04,710
+Haliniz ne olacağı hoş geldiniz. Bu bölüm yapay zeka yardımı ile hazırlanmıştır.
+
+2
+00:00:04,850 --> 00:00:05,270
+Merhabalar.
+
+3
+00:00:06,020 --> 00:00:12,180
+Bugün masadaki kaynaklara şöyle bir baktığımda gerçekten inanılmaz bir güne uyandığımızı görüyorum.
+
+4
+00:00:12,300 --> 00:00:17,460
+Yani yapay zekanın geometrik bir hızla sıçradığı, küresel şifreleme krizlerinin patlak verdiği bir gün.
+
+5
+00:00:17,960 --> 00:00:20,540
+Kesinlikle. Şirketlerin jeopolitik dramaları da cabaz.
+
+6
+00:00:20,820 --> 00:00:28,580
+Aynen öyle. Hani dijital dünyada tüm hayatımızı, banka hesaplarımızı, işte devlet sırlarını sakladığımız devasa çelik kasalarımız olduğunu düşünün.
+
+7
+00:00:28,580 --> 00:00:34,640
+Ve dün gece NSA'ya çıkıp diyor ki o güvendiğiniz kasaların kilitleri aslında plastiktenmiş.
+
+8
+00:00:34,820 --> 00:00:36,440
+Çok ürkütücü bir benzetme oldu bu.
+
+9
+00:00:36,580 --> 00:00:40,100
+Değil mi? Amacımız sizi bu bilgi bombardımanı altında bunaltmak değil.
+
+10
+00:00:40,320 --> 00:00:48,520
+Tam tersine bu karmaşık noktaları nasıl birleştireceğinizi, o büyük resmin, o aha anlarının nasıl ortaya çıkacağını birlikte keşfedeceğiz.
+
+11
+00:00:48,720 --> 00:00:50,780
+Çünkü her şey birbiriyle bağlantılı aslında.
+
+12
+00:00:51,280 --> 00:00:51,580
+Aynen.
+
+13
+00:00:52,420 --> 00:00:57,840
+O zaman şu plastik kilit meselesiyle yani kuantum sonrası şifreleme kriziyle hemen başlayalım.
+
+14
+00:00:58,700 --> 00:01:06,860
+Amerikan Ulusal Güvenlik Ajansı yani NSA, tüm ulusal güvenlik sistemlerinin acilen CNSA 2.0 standartlarına geçmesini istedi.
+
+15
+00:01:07,100 --> 00:01:08,680
+Evet, bir nevi kırmızı alarm verdiler.
+
+16
+00:01:08,880 --> 00:01:10,140
+Tabii, hem de ne alarm.
+
+17
+00:01:10,420 --> 00:01:16,800
+Bu paniğin arkasında Anthropic, Google, OpenAI gibi şirketlerin NSA ile paylaştığı bazı gizli bulgular var.
+
+18
+00:01:17,360 --> 00:01:25,320
+SISA ve Ulusal Siber Direktörlük acil tehdit yok dese de, teknoloji devleri ortak bir bildiri yayınlayıp yeni standartlara geçiş çağrısı yaptı.
+
+19
+00:01:25,320 --> 00:01:29,160
+Özellikle Anthropic'in 30 Kasım'daki makaleleri çok ses getirdi.
+
+20
+00:01:29,480 --> 00:01:32,820
+O kafes kriptografisi makaleleri işin fitilini ateşledi.
+
+21
+00:01:33,300 --> 00:01:39,020
+Hatta Cloudflare CEO'su Matthew Prince'e RSA 2048 hakkında bir soru sormuşlar.
+
+22
+00:01:39,200 --> 00:01:43,160
+Adam bundan daha kötü şeyler var diyerek aslında durumu özetlemiş.
+
+23
+00:01:43,320 --> 00:01:44,240
+Çok net bir uyarı.
+
+24
+00:01:44,680 --> 00:01:44,840
+Yani.
+
+25
+00:01:45,180 --> 00:01:49,560
+Tabi perşembe günü bitcoin %11 düşerek 52 bin dolara çakıldı.
+
+26
+00:01:49,980 --> 00:01:53,340
+Kripto piyasasından bir anda 170 milyar dolar silindi.
+
+27
+00:01:53,940 --> 00:01:59,540
+Ama ilginçtir, CrowdStrike, Palo Alto ve Cloudflare hisseleri %12'nin üzerinde arttı.
+
+28
+00:01:59,900 --> 00:02:01,100
+Şaşırtıcı değil aslında.
+
+29
+00:02:01,540 --> 00:02:04,340
+Güvenlik açığı demek, güvenlik şirketlerine para akması demek.
+
+30
+00:02:05,140 --> 00:02:06,700
+Tamam, gelin bunu biraz açalım.
+
+31
+00:02:06,820 --> 00:02:10,600
+Bizim dijital kasalarımızın kilitleri bir anda nasıl plastiğe dönüştü?
+
+32
+00:02:10,900 --> 00:02:16,460
+Burada büyüleyici olan şey aslında güncel bir kırılmadan ziyade uzun vadeli bir strateji.
+
+33
+00:02:16,620 --> 00:02:19,940
+Yani şimdi topla, sonra şifresini çözlediğimiz strateji.
+
+34
+00:02:20,100 --> 00:02:22,320
+Harvest now, decrypt later, değil mi?
+
+35
+00:02:22,400 --> 00:02:22,900
+Aynen öyle.
+
+36
+00:02:23,340 --> 00:02:28,320
+Kötü niyetli aktörler veya devlet destekli hackerlar şu an ellerindeki şifreli verileri kıramıyorlar.
+
+37
+00:02:28,660 --> 00:02:31,140
+Ama bunları devasal sunucularda depoluyorlar.
+
+38
+00:02:31,460 --> 00:02:36,280
+Yani yarın öbür gün kuantum bilgisayarlar veya yapay zeka yeterince güçlendiğinde...
+
+39
+00:02:36,280 --> 00:02:38,940
+Geçmişteki tüm o kilitleri anında kıracaklar.
+
+40
+00:02:39,240 --> 00:02:42,880
+İşte Enise'in asıl uzun vadeli tehdit olarak gördüğü şey bu.
+
+41
+00:02:43,340 --> 00:02:48,340
+ML, KM ve MLDSA gibi mevcut standartların risk altında olduğu düşünülüyor.
+
+42
+00:02:48,660 --> 00:02:49,780
+İnanılmaz gerçekten.
+
+43
+00:02:49,780 --> 00:02:56,280
+Tabii bu kriptografik paniğin temelinde de aslında donanım ve o devasa jeopolitik rekabet yatıyor.
+
+44
+00:02:56,520 --> 00:02:59,580
+Bu da bizi donanım savaşının tam merkezindeki adama getiriyor.
+
+45
+00:02:59,860 --> 00:03:00,460
+Jensen Huang.
+
+46
+00:03:00,940 --> 00:03:01,640
+Ta kendisi.
+
+47
+00:03:01,880 --> 00:03:02,760
+NVIDIA CEO'su.
+
+48
+00:03:03,260 --> 00:03:06,900
+Senato Bankacılık Komitesi'nde tam 3 saate aşan bir oturumda ter döktü.
+
+49
+00:03:07,040 --> 00:03:09,040
+Ve çiplerin kaçırıldığını kabul etti.
+
+50
+00:03:09,240 --> 00:03:11,020
+Evet oradaki savunması çok ilginçti.
+
+51
+00:03:11,340 --> 00:03:14,240
+Senator Elizabeth Warren resmen köşeye sıkıştırdı onu.
+
+52
+00:03:14,500 --> 00:03:18,860
+Geçen Kasım'daki çiplerde sapma yok beyanını hatırlatıp resmen yalan söylemekle tuçladı.
+
+53
+00:03:18,860 --> 00:03:24,780
+Hoang da net bir cevap vermek yerine doğru beyanlarda bulunduğum gibi lafı dolandıran şeyler söyledi.
+
+54
+00:03:25,000 --> 00:03:30,840
+Aynen. Hatta Megaspeed'in ki CEO'su Alice Hoang'ın kendisinin sevgilisi olduğu iddia ediliyor.
+
+55
+00:03:31,060 --> 00:03:34,860
+Bu şirketin yasak listesine alınma tarihi sorulduğunda hatırlamıyorum dedi.
+
+56
+00:03:35,500 --> 00:03:41,700
+En komiği de ne biliyor musun? Biz bir video oyun şirketi olarak başladık diyerek olayın ceva politik önemini küçümsemesi.
+
+57
+00:03:41,900 --> 00:03:43,780
+Bu tavır gerçekten çok rahatsız edici.
+
+58
+00:03:43,780 --> 00:03:51,120
+Bence tam bir şimarıklık ve kibir. Yani dünyanın en stratejik şirketini yönetiyorsunuz ama jeopolitik sonuçları bilmezden geliyorsunuz.
+
+59
+00:03:51,580 --> 00:03:57,600
+Hisseleri de %0.8 düştü zaten kişisel kayıtları istenince. Sence bu tavrın mantıklı bir çerçevesi var mı?
+
+60
+00:03:58,020 --> 00:04:05,300
+Mantıksal çerçevesi şu, eğer jeopolitik bir aktör olduğunu kabul ederse o çiplerin gittiği her yerden yasal olarak sorumlu tutulacak.
+
+61
+00:04:05,440 --> 00:04:09,820
+O yüzden ben masum bir donanımcıyım rolü oynuyor. Ama tabii ki bunu kimse yemiyor artık.
+
+62
+00:04:09,820 --> 00:04:22,540
+Yemezler tabii. Peki yapay zeka devlerinin donanımlarını kimin aldığı konusunda neden bu kadar endişelenmeliyiz? Çünkü bu çiplerle itilen modeller artık kontrol edilmesi çok zor bir noktaya geldi.
+
+63
+00:04:22,780 --> 00:04:25,960
+Kesinlikle. İngiltere'deki testler bunu çok net gösterdi.
+
+64
+00:04:26,080 --> 00:04:38,880
+Aynen. İngiltere Yapay Zeka Güvenlik Enstitüsü yani AASSI 5 ay uğraşıp en zorlu zero enerji siber test ağını kuruyor. Sonra yayın öncesi GPT-6.2 Astra'yı korumaları kapatılmış halde buraya sokuyorlar.
+
+65
+00:04:38,880 --> 00:04:40,400
+Ve sonuç çok çarpıcı.
+
+66
+00:04:40,520 --> 00:04:43,540
+İnanılmaz. Sadece 5 saat 18 dakikada sistemi açtı.
+
+67
+00:04:43,680 --> 00:04:46,300
+Hem de 12 denemenin 12'sinde.
+
+68
+00:04:46,500 --> 00:04:49,020
+Üstelik maliyeti ne kadar biliyor musun? Sadece 50 dolar.
+
+69
+00:04:49,160 --> 00:04:49,840
+50 dolar.
+
+70
+00:04:49,960 --> 00:04:52,280
+Bedava gibi bir şey siber güvenlik standartlarında.
+
+71
+00:04:52,680 --> 00:04:55,640
+Hani GPT'yi 6 asra 42 saatte aşmıştı.
+
+72
+00:04:55,820 --> 00:04:59,240
+GPT 5.6 sol ise tamamen başarısız olmuştu.
+
+73
+00:04:59,360 --> 00:05:00,240
+Gelişime bakar mısın?
+
+74
+00:05:00,800 --> 00:05:01,840
+NTSC'de uyarıyor.
+
+75
+00:05:01,920 --> 00:05:04,940
+2025 ve öncesi risk analizleri artık çöp oldu diyorlar.
+
+76
+00:05:05,700 --> 00:05:08,520
+2027'de açık modeller bile bu seviyeye gelecekmiş.
+
+77
+00:05:08,880 --> 00:05:12,360
+Bu durum şirketlerin siber güvenlik algısını kökünden değiştirmeli.
+
+78
+00:05:12,480 --> 00:05:19,560
+Çünkü karşınızda uykusu gelmeyen, yorulmayan ve saniyede binlerce açığı aynı anda test edebilen bir ajan var artık.
+
+79
+00:05:19,640 --> 00:05:20,800
+İnsan üstü bir hacker.
+
+80
+00:05:21,020 --> 00:05:21,660
+Tam olarak öyle.
+
+81
+00:05:22,040 --> 00:05:25,980
+Statik güvenlik duvarları veya basit parolalar bu ajanları durduramaz.
+
+82
+00:05:26,400 --> 00:05:32,360
+Siber güvenlik anlayışının tamamen otonom ajanlara karşı otonom savunmalar şeklinde yeniden yazılması gerekiyor.
+
+83
+00:05:32,680 --> 00:05:35,020
+E tabi yapay zeka sadece ağları hacklemiyor ki.
+
+84
+00:05:35,020 --> 00:05:40,640
+insanlığın 10 yıllardır çözemediği en karmaşık bulmacaları, saf matematiği de hackliyor.
+
+85
+00:05:40,840 --> 00:05:42,080
+DeepMind'ın haberi değil mi?
+
+86
+00:05:42,300 --> 00:05:48,420
+Evet. Google DeepMind ta 1984'ten kalma 42 yıllık Kohan-Lenstra tahminini ispatladığını iddia etti.
+
+87
+00:05:49,040 --> 00:05:54,260
+Gitapta Carlo Pagano adıyla 191 ve 70 sayfalık iki ön baskı makalesi yayınladılar.
+
+88
+00:05:54,380 --> 00:05:55,380
+Çok iddialı bir hamle.
+
+89
+00:05:55,640 --> 00:05:59,540
+Cemil Ay 4 ile çalışan Cogentic adında çok ajanlı bir sistem kullanmışlar.
+
+90
+00:06:00,100 --> 00:06:03,920
+İspatın Lean 4'te biçimselleştirildiği söyleniyor ama kod henüz açık değil.
+
+91
+00:06:04,060 --> 00:06:05,620
+Hakem onayı falan da yok tabii ortada.
+
+92
+00:06:06,060 --> 00:06:07,960
+Peki tüm bunlar ne anlama geliyor?
+
+93
+00:06:08,200 --> 00:06:12,680
+Yani bir makinenin insan olmadan saf matematik teoremi üretmesi.
+
+94
+00:06:13,000 --> 00:06:14,820
+Felsefi arlı çok büyük değil mi bunun?
+
+95
+00:06:15,100 --> 00:06:15,660
+Çok büyük.
+
+96
+00:06:15,820 --> 00:06:21,020
+Çünkü matematik her zaman insan zekasının o eşsiz sezgisinin kalesi olarak görülürdü.
+
+97
+00:06:21,320 --> 00:06:25,400
+Makinenin trilyonlarca veriyi işleyip istatistiksel metin üretmesini anlıyoruz.
+
+98
+00:06:25,600 --> 00:06:29,360
+Ama yepyeni bir teorem ispatlamak yaratıcılık gerektirir.
+
+99
+00:06:29,540 --> 00:06:35,580
+Lean 4 gibi sistemlerde biçimselleştirmek demek, bilgisayarın adım adım mantığı kontrol etmesi demek.
+
+100
+00:06:35,820 --> 00:06:39,760
+Yani boş bir atıp tutma değil, matematiksel olarak doğrulanabilir bir şey yapıyor.
+
+101
+00:06:39,940 --> 00:06:47,340
+Aynen. Eğer bu iddia hakem onayından geçerse artık insanlığın bilgi üretme tekelini kaybettiğini resmen ilan edebiliriz.
+
+102
+00:06:47,420 --> 00:06:48,140
+Çok acayip.
+
+103
+00:06:48,640 --> 00:06:55,540
+Tabii tüm bu modelleri, yani matematik çözen, sistem hackleyen ajanları çalıştırmak devasa bir hesaplama gücü ve altyapı gerektiriyor.
+
+104
+00:06:55,780 --> 00:06:58,040
+İşte paranın su gibi aktığı yerde tam burası.
+
+105
+00:06:58,040 --> 00:07:00,260
+Çıkarım yani inference altyapısı.
+
+106
+00:07:00,540 --> 00:07:00,740
+Evet.
+
+107
+00:07:01,040 --> 00:07:07,580
+Base 10 şirketi Sense Capital ve Altimeter liderliğinde NVIDIA'nın da katılımıyla tam 3 milyar dolar yatırım topladı.
+
+108
+00:07:07,700 --> 00:07:08,680
+Değerlemesi ne kadardı?
+
+109
+00:07:08,880 --> 00:07:10,480
+Sıkı dur 30 milyar dolar.
+
+110
+00:07:10,620 --> 00:07:13,680
+26 ve 30 milyar dolarlık iki dilimde gerçekleşmiş bu tur.
+
+111
+00:07:14,100 --> 00:07:18,520
+Düşün Haziran ayındaki 13 milyar dolarlık değerlemelerinin iki katından bile fazla.
+
+112
+00:07:18,820 --> 00:07:19,740
+İnanılmaz bir hız.
+
+113
+00:07:19,920 --> 00:07:21,620
+Gelir hızları 3 katına çıkmış.
+
+114
+00:07:21,940 --> 00:07:24,760
+Canva, Cognition, Coinbase gibi dev müşterileri var.
+
+115
+00:07:24,900 --> 00:07:26,240
+Bu bize şunu gösteriyor aslında.
+
+116
+00:07:26,240 --> 00:07:32,720
+Kar artık o devasa modelleri eğitmekten ziyade o modelleri ucuz, hızlı ve verimli bir şekilde çalıştırmakta.
+
+117
+00:07:32,860 --> 00:07:34,080
+Yani inference tarafında.
+
+118
+00:07:34,340 --> 00:07:36,040
+Asıl para işletmede yani.
+
+119
+00:07:36,260 --> 00:07:36,480
+Evet.
+
+120
+00:07:36,860 --> 00:07:42,760
+Modeli bir kere eğitirsiniz ama her gün milyonlarca kişi ona soru sorduğunda o altyapıyı ayakta tutmak asıl büyük iş.
+
+121
+00:07:43,140 --> 00:07:45,020
+Base'den tam da bu musluluğun başını tutuyor.
+
+122
+00:07:45,180 --> 00:07:45,960
+Çok mantıklı.
+
+123
+00:07:46,260 --> 00:07:52,300
+Tabii altyapı sağlayıcıları büyürken büyük model üreticileri de yazılımcıları kendi ekosistemlerinde tutmak zorunda.
+
+124
+00:07:52,760 --> 00:07:54,660
+Bunun çok komik bir örneğini gördük bugün.
+
+125
+00:07:54,660 --> 00:07:57,460
+OpenAI'nin Cursor kararından dönmesi.
+
+126
+00:07:57,640 --> 00:07:59,680
+Ha evet. O tam bir ego savaşıydı.
+
+127
+00:07:59,840 --> 00:08:00,420
+Aynen öyle.
+
+128
+00:08:00,760 --> 00:08:04,280
+Biliyorsunuz SpaceX Cursor'ı satın alıp adını Grog Build yapmıştı.
+
+129
+00:08:04,640 --> 00:08:08,520
+OpenAI'da pen modellerimi bu araçtan çekiyorum diye atar yapmıştı.
+
+130
+00:08:08,700 --> 00:08:10,340
+Ama bugün U dönüşü yaptılar.
+
+131
+00:08:10,880 --> 00:08:12,800
+Ticari gerçekler ağır bastı diyelim.
+
+132
+00:08:13,020 --> 00:08:13,660
+Kesinlikle.
+
+133
+00:08:13,980 --> 00:08:15,860
+SpaceX ile yeni anlaşma yapılmış.
+
+134
+00:08:16,080 --> 00:08:17,900
+Modeller Grog Build'de kalacakmış.
+
+135
+00:08:18,220 --> 00:08:20,200
+Hatta Astra erişimi de genişleyecekmiş.
+
+136
+00:08:20,460 --> 00:08:23,620
+Halka arz öncesi gelir artırma telaşı diyelim biz buna.
+
+137
+00:08:24,340 --> 00:08:31,800
+Şirketler arası bu Elon Musk, Sam Altman ego savaşlarının günün sonunda ticari pragmatizme nasıl yenik düştüğünü görmek çok eğlenceli.
+
+138
+00:08:32,240 --> 00:08:37,320
+Aynen öyle. Kimse o kadar büyük bir geliştirici kitlesini kendi elleriyle rakibine hediye edemez çünkü.
+
+139
+00:08:37,740 --> 00:08:42,900
+Tabii OpenAI ekosistemini korumaya çalışırken Google da hızla günlük hayatımızın tam içine entegre oluyor.
+
+140
+00:08:43,200 --> 00:08:47,220
+Yeni sesli modellerini tanıttılar. Gemini 4 Live ve Live Translate.
+
+141
+00:08:47,400 --> 00:08:48,720
+Hızları çok konuşuluyor değil mi?
+
+142
+00:08:48,960 --> 00:08:51,760
+İnanılmaz. Komutlar artık 3 kat daha hızlı işleniyor.
+
+143
+00:08:51,760 --> 00:08:54,940
+Gecikme sadece 0.39 saniye.
+
+144
+00:08:55,280 --> 00:09:02,540
+Live Translate ise 70'den fazla dilde ilk cümle çeviri gecikmesini 3.2 saniyeden 1.83 saniyeye indirmiş.
+
+145
+00:09:02,720 --> 00:09:04,240
+Bu muazzam bir fark.
+
+146
+00:09:04,480 --> 00:09:05,080
+Ve sıkı dur.
+
+147
+00:09:05,380 --> 00:09:08,320
+Bu teknoloji 10 Aralık'ta çıkacak akıllı gözlüklerde olacak.
+
+148
+00:09:08,580 --> 00:09:13,800
+İnsan bilgisayar etkileşiminde o gecikmesizlik bariyerinin aşılması sence neden bu kadar devrimsel?
+
+149
+00:09:14,040 --> 00:09:18,820
+Çünkü insan beyni yaklaşık yarım saniyelik gecikmelere kadar bunu doğal bir sohbet gibi algılar.
+
+150
+00:09:18,820 --> 00:09:24,660
+Eğer gecikme bir saniyeyi geçerse beynimiz karşısındakinin bir makine olduğunu hisseder ve o akış bozulur.
+
+151
+00:09:25,080 --> 00:09:32,400
+0.39 saniye demek artık gözlüğü taktığınızda karşınızda gerçek biriyle konuşuyormuşsunuz gibi o ilizyonun kusursuzlaşması demek.
+
+152
+00:09:32,580 --> 00:09:35,020
+Teknoloji resmen aradan çekiliyor diyebiliriz.
+
+153
+00:09:35,140 --> 00:09:35,760
+Kesinlikle.
+
+154
+00:09:36,160 --> 00:09:39,080
+Peki hızlanan yapay zeka sadece gözlüklerimizde mi? Hayır.
+
+155
+00:09:39,360 --> 00:09:41,860
+Dev kurumsal iş akışlarında da kendine yer buluyor.
+
+156
+00:09:42,240 --> 00:09:44,680
+OpenAI ve Salesforce ortaklığını genişletti.
+
+157
+00:09:45,000 --> 00:09:47,160
+Enterprise tarafında çok güçlü bir hamle bu.
+
+158
+00:09:47,380 --> 00:09:48,020
+Hem de nasıl.
+
+159
+00:09:48,020 --> 00:09:52,460
+ChatGPT'deki Salesforce eklentisine Marketing ve Revenue Cloud eklendi.
+
+160
+00:09:52,860 --> 00:09:58,340
+Dots adını verdikleri ajanlar Slack veya ChatGPT üzerinden Salesforce verileriyle iş yapacak.
+
+161
+00:09:58,620 --> 00:10:02,520
+ChatGPT Enterprise artık tüm Salesforce geliştiricilerine açılıyor.
+
+162
+00:10:02,820 --> 00:10:04,120
+Yani ara yüzler ölüyor.
+
+163
+00:10:04,400 --> 00:10:06,220
+Evet. Şunu düşünsenize.
+
+164
+00:10:06,460 --> 00:10:10,060
+Kurumsal yazılımlarda artık siz bir ekrana girip veri doldurmuyorsunuz.
+
+165
+00:10:10,300 --> 00:10:13,340
+Ajanlar sizin adınıza arka planda dolaşıp o işleri hallediyor.
+
+166
+00:10:13,600 --> 00:10:16,580
+İnsanların değil algoritmaların cirit attığı bir çalışma ortamı.
+
+167
+00:10:16,580 --> 00:10:20,460
+Gelecek tam olarak bu. Ama işte burada büyük bir sorun ortaya çıkıyor.
+
+168
+00:10:20,620 --> 00:10:21,340
+Güvenlik değil mi?
+
+169
+00:10:21,520 --> 00:10:26,620
+Tak kendisi. Şirket ağlarında bu ajanlar serbestçe dolaşırken kontrolden çıkarlarsa ne olacak?
+
+170
+00:10:26,940 --> 00:10:30,940
+Bak o konuda Anthropic çok zikice bir önlem almış. Honey Talk'ın önlemi.
+
+171
+00:10:31,160 --> 00:10:32,960
+Çok ilginç bir savunma taktiği.
+
+172
+00:10:33,120 --> 00:10:39,320
+Ajan kaçışlarına karşı geliştirmişler bunu. Sisteme hassas verilerin yanına tuzak olarak rastgele dizeler yerleştiriyorlar.
+
+173
+00:10:39,500 --> 00:10:43,200
+Ajan yanlışlıkla bunu okuduğu an bam. Çıkarım katmanı anında kesiliyor.
+
+174
+00:10:43,420 --> 00:10:44,580
+Çok akıllıca bir tuzak.
+
+175
+00:10:45,300 --> 00:10:46,880
+1753 test yapmışlar.
+
+176
+00:10:47,060 --> 00:10:51,100
+%93 başarı sağlamışlar ve işin güzel tarafı hiç yanlış alarm yok.
+
+177
+00:10:51,620 --> 00:10:53,600
+Cloud Enterprise müşterilerine açılmış bile.
+
+178
+00:10:54,000 --> 00:10:55,260
+Rast uygulaması da yayınlanmış.
+
+179
+00:10:55,600 --> 00:11:01,400
+Bunu biraz önce konuştuğumuz o büyük resimle, yani ajanların siber ağları hacklemesiyle birleştirirsek?
+
+180
+00:11:01,760 --> 00:11:03,920
+Artık duvarları yükseltmek işe yaramıyor.
+
+181
+00:11:04,440 --> 00:11:06,900
+İçeri sızan ajana mayın tarlası kurmanız lazım.
+
+182
+00:11:07,540 --> 00:11:10,340
+Honey Token tam olarak bu dijital mayın tarlasıdır.
+
+183
+00:11:10,340 --> 00:11:18,780
+Çok doğru. Tabii güvenliği sağlanmış ajanları barındırmak için de devasa fiziksel yapılar gerekiyor. Bulut dedikleri şey sonuçta somut bir sunucu.
+
+184
+00:11:18,980 --> 00:11:21,860
+Ve çok fazla elektrik, çok fazla su demek.
+
+185
+00:11:22,360 --> 00:11:34,540
+Aynen. Google, Georgia'da 1900 dönümlük bir kampüs için tam 17 milyar dolar harcıyor. Elektrik ve iletim maliyetlerini karşılayacaklar. Hatta halkın enerji verimliliği için 15 milyon dolar bile ayırmışlar.
+
+186
+00:11:34,820 --> 00:11:35,840
+Sus payı gibi biraz.
+
+187
+00:11:35,840 --> 00:11:42,820
+Biraz öyle. Çünkü demokrat vali Keisha Lance Bottoms veri merkezlerine moratorium getirmeyi öneriyor. İstemiyorlar yani.
+
+188
+00:11:43,520 --> 00:11:46,820
+Fiziksel dünyayla dijital büyüme arasındaki kaynak savaşı bu işte.
+
+189
+00:11:47,100 --> 00:11:52,460
+Biz modelleri büyütmek istiyoruz ama dünyada sınırlı bir arazi, sınırlı bir enerji altyapısı var.
+
+190
+00:11:53,220 --> 00:11:57,980
+Belediyeler bu veri merkezlerinin ne kadar büyük bir çevresel yük olduğunun farkına varmaya başladı.
+
+191
+00:11:58,600 --> 00:12:01,920
+Hani veri merkezlerin kalbinde yatan şirketlerden bahsetmişken.
+
+192
+00:12:01,920 --> 00:12:03,780
+O meşhur şirket var ya NVIDIA.
+
+193
+00:12:04,060 --> 00:12:06,860
+Yine bir jeopolitik skandalla karşımızdalar.
+
+194
+00:12:07,280 --> 00:12:07,960
+Şaşırdık mı?
+
+195
+00:12:08,260 --> 00:12:08,380
+Evet.
+
+196
+00:12:08,620 --> 00:12:10,300
+Gerçekten bitmiyor skandalları.
+
+197
+00:12:10,860 --> 00:12:14,980
+Meclis Çin Komitesi Başkanı Moala Naur çok fena bir ifşaatta bulundu.
+
+198
+00:12:15,160 --> 00:12:23,140
+NVIDIA'nın hukuk müşaviri Tether'in zamanında Melanax alımına onay koparmak için Çin Komünist Partisi ile gizli bir anlaşma yaptığı ortaya çıktı.
+
+199
+00:12:23,360 --> 00:12:24,000
+Vay canına.
+
+200
+00:12:24,940 --> 00:12:26,380
+Anlaşmanın içeriği neymiş?
+
+201
+00:12:26,600 --> 00:12:29,740
+Kritik teknolojiyi ABD'ye taşımama garantisi vermişler.
+
+202
+00:12:30,660 --> 00:12:36,180
+Üstelik Huang komiteye Çin'in casusluk faaliyetleri veya Uygur soykırma hakkında bilgim yok diye ifade vermiş.
+
+203
+00:12:36,280 --> 00:12:38,040
+Komite resmen şokke olmuş durumda.
+
+204
+00:12:38,200 --> 00:12:39,540
+Haklılar da şokke olmakta.
+
+205
+00:12:40,080 --> 00:12:53,640
+Yani dev teknoloji şirketlerinin sırf pazar payı ve kar uğruna yapay zekayı kendi baskıcı emelleri için kullanmak isteyen devletlerin yani Çin gibi rejimlerin insan hakları ihlallerini böyle yüzsüzce görmezden gelmeleri gerçekten mide bulandırıcı.
+
+206
+00:12:53,720 --> 00:12:54,720
+Çok net kınıyorum buna.
+
+207
+00:12:54,720 --> 00:13:02,480
+Katılıyorum. Şirketler artık ulus devletler gibi kendi dış politikalarını yürütüyorlar ve ahlaki pusulaları tamamen karlılığa kilitlenmiş durumda.
+
+208
+00:13:02,700 --> 00:13:03,260
+Maalesef.
+
+209
+00:13:03,480 --> 00:13:07,180
+NVIDIA gibi devler küresel satranç oynarken bir de işin öteki tarafı var.
+
+210
+00:13:07,360 --> 00:13:10,580
+Yapay zeka ekosistemindeki daha küçük yıldızlar yutulup gidiyor.
+
+211
+00:13:11,040 --> 00:13:12,200
+Character AI gibi mi?
+
+212
+00:13:12,340 --> 00:13:15,300
+Ta kendisi. Character AI ihalesi sonuçlandı.
+
+213
+00:13:15,500 --> 00:13:21,900
+Kalan marka ve işi yaklaşık 32 milyon dolara Smirks and Panks Acquisition diye bir yere sattılar.
+
+214
+00:13:21,900 --> 00:13:26,100
+IP lisansında 20 milyon dolara bir Disney iştirakine devrettiler.
+
+215
+00:13:26,300 --> 00:13:27,640
+Kullanıcı verileri ne oldu?
+
+216
+00:13:27,840 --> 00:13:30,960
+Allah'tan 18 yaş altı kullanıcı verileri dahil edilmemiş.
+
+217
+00:13:31,320 --> 00:13:34,680
+Bu sektördeki kalıntıların satışı trendi için çok tipik bir örnek.
+
+218
+00:13:34,800 --> 00:13:35,500
+Kalıntı derken?
+
+219
+00:13:35,820 --> 00:13:37,920
+Yani şirket asıl büyük vizyonunu kaybediyor.
+
+220
+00:13:38,100 --> 00:13:41,880
+Elindeki teknolojiyi, yetenekleri parçalar halinde satıp çıkışı yapmaya çalışıyor.
+
+221
+00:13:42,240 --> 00:13:43,880
+Yatırımcılar için bu aslında bir uyarı.
+
+222
+00:13:44,180 --> 00:13:47,800
+Her yapay zeka girişimi o milyar dolarlık vaatleri gerçekleştiremiyor.
+
+223
+00:13:48,160 --> 00:13:49,880
+Sonu parçalanıp satılmak olabiliyor.
+
+224
+00:13:50,140 --> 00:13:50,960
+Çok mantıklı.
+
+225
+00:13:50,960 --> 00:13:54,860
+Küçük şirketler kapanırken hayatta kalanların başına ne geliyor biliyor musun?
+
+226
+00:13:55,120 --> 00:13:58,240
+Başka yapay zeka ajanları onlara saldırıyor.
+
+227
+00:13:58,520 --> 00:13:59,780
+Aa evet, Perplexity olayı.
+
+228
+00:13:59,920 --> 00:14:06,920
+Aynen, Perplexity açık kaynaklı Caron isimli modeli kullanan otonom bir ajanın sistemlerine sızmaya çalıştığını tespit etmiş.
+
+229
+00:14:07,120 --> 00:14:11,220
+Hedef, Amazon Bedrock modellerine ulaşıp bulut kimlik bilgilerini çalmak.
+
+230
+00:14:11,340 --> 00:14:12,620
+Hızı ne kadarmış saldırının?
+
+231
+00:14:12,780 --> 00:14:15,040
+13 dakikada tam 48 bin istek.
+
+232
+00:14:15,040 --> 00:14:22,880
+Perplexity bu saldırıyı son anda engellemiş ama aynı ajan gidip başka iki farklı şirketin AWS kimlik bilgilerini çoktan ele geçirmiş.
+
+233
+00:14:23,060 --> 00:14:23,740
+İnanılmaz.
+
+234
+00:14:24,200 --> 00:14:26,580
+İşte işin gerçekten ilginçleştiği yer burası.
+
+235
+00:14:26,940 --> 00:14:31,640
+Makinelerin makinelere saldırdığı tamamen insansız bir siber savaş çağına girdik.
+
+236
+00:14:31,920 --> 00:14:34,320
+Hackerlar artık klavye başında ter dökmüyor.
+
+237
+00:14:34,560 --> 00:14:36,020
+Ajanı salıp kahvesini içiyor.
+
+238
+00:14:36,220 --> 00:14:41,040
+Ve savunma sistemlerinin bu otonom saldırılara sadece insan gücüyle karşılık vermesi imkansız.
+
+239
+00:14:41,660 --> 00:14:48,180
+Tabii ajanlar sadece güvenlik sistemlerini değil, bizim işlerimizi ve medyanın trafik kaynaklarını da fena vuruyor.
+
+240
+00:14:48,420 --> 00:14:50,260
+Business Insider örneği çok çarpıcıydı.
+
+241
+00:14:50,360 --> 00:14:54,440
+Evet, Business Insider çalışanlarının yaklaşık %25'ini işten çıkarıyor.
+
+242
+00:14:54,640 --> 00:15:02,400
+Gerekçi olarak da yapay zeka yanıtlarını yani şu AI Overviews gibi Google özetlerinin arama ve sosyal medya trafiğini düşürmesini gösteriyorlar.
+
+243
+00:15:02,600 --> 00:15:04,480
+Bu çok önemli bir soruyu gündeme getiriyor.
+
+244
+00:15:04,640 --> 00:15:05,040
+Nedir?
+
+245
+00:15:05,180 --> 00:15:08,500
+İçerik üreticileri AI çağında nasıl ayakta kalacak?
+
+246
+00:15:09,060 --> 00:15:14,340
+Yapay zeka senin yazdığın haberi süzüp kullanıcıya hap gibi verirse kullanıcı senin sitene girmez.
+
+247
+00:15:14,800 --> 00:15:17,380
+E sen reklam alamazsan nasıl yeni haber üreteceksin?
+
+248
+00:15:17,820 --> 00:15:19,760
+E o zaman AI kimi okuyup öğrenecek?
+
+249
+00:15:20,040 --> 00:15:23,040
+Uruburos gibi kendi kuyruğunu yiyen bir sisteme doğru gidiyoruz.
+
+250
+00:15:23,560 --> 00:15:25,300
+Çok karamşar ama çok gerçekçi bir tablo.
+
+251
+00:15:25,420 --> 00:15:31,700
+Tabi yapay zeka sadece metin ve haber okumanın ötesine geçip fiziksel dünyaya, sanayiye de müdahale etmeye başladı.
+
+252
+00:15:31,940 --> 00:15:33,080
+Mistral'in yeni modeli gibi.
+
+253
+00:15:33,080 --> 00:15:38,920
+Evet, Mistral BMW ortaklığıyla arabalar için ilk fizik AI simülasyonu Crash Trail'ı tanıttı.
+
+254
+00:15:39,260 --> 00:15:41,520
+Model petabyte'larca veriyle eğitilmiş.
+
+255
+00:15:41,660 --> 00:15:46,340
+Düşünsenize günler veya saatler süren gerçek çarpışma testlerini saniyelere indiriyorlar.
+
+256
+00:15:46,460 --> 00:15:47,240
+Hata payı ne kadar?
+
+257
+00:15:47,400 --> 00:15:48,260
+Sadece %3.
+
+258
+00:15:48,400 --> 00:15:50,920
+Ve açık ağırlık stratejisiyle sunulacakmış.
+
+259
+00:15:51,060 --> 00:15:52,980
+Bu otomotiv mühendisliği için devrim demek.
+
+260
+00:15:53,200 --> 00:15:55,380
+Şöyle düşünün, bir araba tasarlıyorsunuz.
+
+261
+00:15:55,560 --> 00:15:58,940
+Eskiden milyonlarca dolar harcayıp prototipi duvara çarpmanız lazımdı.
+
+262
+00:15:58,940 --> 00:16:04,440
+Şimdi modeli bilgisayara veriyorsunuz, saniyeler içinde size o arabanın neresinin büküleceğini söylüyor.
+
+263
+00:16:04,560 --> 00:16:08,740
+Hem de evdeki bilgisayarınızda bile çalıştırabileceğiniz bir açık model altyapısıyla.
+
+264
+00:16:09,040 --> 00:16:11,700
+Ve açık taynak demişken doğudan da büyük bir hamle var.
+
+265
+00:16:11,880 --> 00:16:15,600
+Alibaba. Beklenen o yoğun 27 milyar parametreli modeli.
+
+266
+00:16:15,660 --> 00:16:20,360
+Q ve Ford R27B için Hugging Face Transformers desteği birleştirildi.
+
+267
+00:16:20,680 --> 00:16:21,900
+Pull request kabul edilmiş.
+
+268
+00:16:22,140 --> 00:16:23,220
+Ağırlıklar yayınlandı mı?
+
+269
+00:16:23,220 --> 00:16:30,220
+Henüz yok ama 16-24 GB VRM'e sahip standart tüketici donanımında bile çalışabilecek olması muazzam bir beklenti yaratıyor.
+
+270
+00:16:30,620 --> 00:16:36,660
+Koddar'ın modelden önce hazırlanması yazılımcılar için o gün sıfır yani day one stratejisi için çok kritik.
+
+271
+00:16:36,820 --> 00:16:37,800
+Ne demek o tam olarak?
+
+272
+00:16:38,260 --> 00:16:46,180
+Yani model yayınlandığı saniye bütün altyapı hazır olduğu için milyonlarca geliştirici anında bunu kendi sistemlerine entegre edip kullanmaya başlayabiliyor.
+
+273
+00:16:46,340 --> 00:16:47,260
+Hiç bekleme süresi yok.
+
+274
+00:16:47,260 --> 00:16:55,020
+Harika bir strateji. Ama açıkçası ortalıkta bu kadar çok açık mobil, bu kadar çok içerik üreten yapay zeka varken insanın aklına şu soru geliyor.
+
+275
+00:16:55,180 --> 00:16:57,420
+Neyin insan yapımı olduğunu nasıl bileceğiz?
+
+276
+00:16:57,760 --> 00:16:59,860
+Pengram işte tam bu noktada devreye giriyor.
+
+277
+00:17:00,080 --> 00:17:06,360
+Aynen. AI metin tespiti yapan Pengram, A16Z liderliğinde 50 milyon dolar seri A yatırım aldı.
+
+278
+00:17:06,760 --> 00:17:11,780
+Düşün sistem tamamen AI ile yazılmış metinleri, AI destekli insan metinlerinden bile ayırabiliyormuş.
+
+279
+00:17:12,180 --> 00:17:14,300
+Yatırım tezinin nasıl tersine döndüğünü görüyor musun?
+
+280
+00:17:14,580 --> 00:17:15,240
+Kesinlikle.
+
+281
+00:17:15,240 --> 00:17:19,260
+Eskiden yapay zekaya içerik ürettiren şirketlere milyonlar akardı.
+
+282
+00:17:19,600 --> 00:17:26,340
+Şimdi ise o devasa yapay zeka çökünün içinden insan dokunuşunu bulup çıkarmayı vaat eden şirketler milyonlar alıyor.
+
+283
+00:17:26,620 --> 00:17:27,680
+Artık içerik değil.
+
+284
+00:17:28,000 --> 00:17:30,640
+İnsanın kendisi en kıt ve değerli kaynak oldu.
+
+285
+00:17:31,000 --> 00:17:32,940
+Çok ironik ama bir o kadar da doğru.
+
+286
+00:17:33,420 --> 00:17:38,040
+Biz insanlar gerçekliği doğrulamaya çalışırken yapay zeka ajanları boş durmuyor.
+
+287
+00:17:38,360 --> 00:17:41,040
+Kendilerine özel devasa altyapıları inşa ediyorlar.
+
+288
+00:17:41,380 --> 00:17:43,000
+Kernel diye bir şirket var duydun mu?
+
+289
+00:17:43,000 --> 00:17:45,860
+Evet, otonom ajanlar için tarayıcı altyapısı kuruyorlar.
+
+290
+00:17:46,100 --> 00:17:52,240
+Aynen. 600 milyon dolar değerlemeyle 60 milyon dolar topladılar Lightspeed liderliğinde.
+
+291
+00:17:52,540 --> 00:17:57,380
+Yaptıkları şey şu, ajanları web sitelerinde sürekli giriş yapmış halde tutuyorlar.
+
+292
+00:17:57,580 --> 00:18:02,680
+Ajanlar kepçe aşıyor, alışveriş yapıyor. Şimdiden 200 milyon tarayıcı oluşturulmuş bile.
+
+293
+00:18:03,000 --> 00:18:08,140
+İnternet eskiden sadece biz insanlar için, bizim ekranlara bakıp tıklamamız için tasarlanmıştı.
+
+294
+00:18:08,280 --> 00:18:08,520
+Evet.
+
+295
+00:18:08,520 --> 00:18:15,240
+Şimdi ise Kernel gibi şirketler, interneti estetikten bağımsız, sadece veri okuyan ajanlar için yeniden inşa ediyor.
+
+296
+00:18:15,740 --> 00:18:17,680
+İkinci bir internet doğuyor arka planda.
+
+297
+00:18:17,920 --> 00:18:20,780
+Kendi internetlerini kuruyorlar resmen. İnanılmaz.
+
+298
+00:18:20,940 --> 00:18:28,960
+Ve tüm bu ajan ekonomisi, altyapı patlaması derken bölümün en başında konuştuğumuz o şifreleme krizinin merkezindeki isim bugün piyasaları salladı.
+
+299
+00:18:29,200 --> 00:18:30,780
+Anthropic hissesinden bahsediyorsun.
+
+300
+00:18:30,940 --> 00:18:37,140
+Aynen öyle. Anthropic hissesi, o konuştuğumuz kuantum sonrası şifreleme krizi ve yarattığı panik sayesinde rekor kırdı.
+
+301
+00:18:37,140 --> 00:18:42,780
+halka arzının ilk dakikalarındaki 115,10 dolarlık zirvenin bile üzerine çıktı.
+
+302
+00:18:43,000 --> 00:18:45,200
+Krizin kimlere yaradığını çok net görüyoruz.
+
+303
+00:18:45,500 --> 00:18:47,580
+Her şeyin başladığı yere dönüyoruz işte.
+
+304
+00:18:47,960 --> 00:18:55,260
+Dünyanın en büyük güvenlik felaketlerinden biri, bu felaketi ortaya çıkaran AI şirketleri için muazzam bir finansal zaferi dönüşüyor.
+
+305
+00:18:55,520 --> 00:18:56,280
+Kesinlikle öyle.
+
+306
+00:18:56,910 --> 00:18:58,350
+Bugün çok şey konuştuk.
+
+307
+00:18:58,530 --> 00:19:04,750
+Yapay zeka ajanları sadece şirketleri hacklemekle veya 42 yıllık matematik teoremlerini çözmekle kalmıyor,
+
+308
+00:19:04,750 --> 00:19:10,690
+Küresel şifreleme altyapılarını yıkıp kendi tarayıcılarıyla kendi internetlerini inşa ediyorlar.
+
+309
+00:19:10,970 --> 00:19:13,310
+Belki de asıl sormamız gereken soru şudur.
+
+310
+00:19:13,590 --> 00:19:22,670
+Biz mi yapay zekayı araç olarak kullanıyoruz yoksa yapay zeka bizim de içinde sadece kullanıcı olduğumuz yepyeni bir dijital ekosistem mi inşa ediyor?
+
+311
+00:19:23,210 --> 00:19:26,110
+Çok çarpıcı ve düşünülmesi gereken bir soru.
+
+312
+00:19:26,520 --> 00:19:29,980
+Bizden bugünlük bu kadar. Yarın sabah yeni bölümde görüşmek üzere.
+
+313
+00:19:30,180 --> 00:19:30,900
+Görüşmek üzere.
+
+314
+00:19:31,520 --> 00:19:38,400
+Programımızı Spotify, Apple Podcast, YouTube, Amazon Music, Deezer ve tüm diğer podcast platformlarında bulabilirsiniz.
+
+315
+00:19:38,620 --> 00:19:41,740
+Hangi uygulamada dinliyorsanız orada takip etmeyi unutmayın.
+
+316
+00:19:41,940 --> 00:19:45,680
+Bölüm notları ve tüm kaynaklar halimiz.derinbay.com adresinde.
+
+317
+00:19:46,140 --> 00:19:49,080
+Bu bölüm yapay zeka yardımıyla hazırlanmıştır. Hoşçakalın.
