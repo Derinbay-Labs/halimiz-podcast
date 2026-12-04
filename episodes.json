@@ -339,5 +339,16 @@
     "guid": "halimiz-2026-12-03",
     "notes_md": "episodes/2026-12-03/notes.md",
     "pub_date": "2026-12-03T11:03:23+03:00"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "4 Aralık: NSA'nın şifreleme uyarısı, Huang Senato'da, İngiltere AISI'nin GPT-6.2 testi",
+    "summary": "NSA'nın \"yapay zekâ şifrelemeyi zayıflatabilir\" uyarısı ve sekiz teknoloji devinin kuantum sonrası şifrelemeye geçme çağrısı Bitcoin'i %11 düşürürken, Jensen Huang Senato'da çip kaçakçılığını açıkça kabul etti ve İngiltere AISI, GPT-6.2 Astra'nın en zor siber test ağını 5 saatte aştığını açıkladı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-04/halimiz-2026-12-04.mp3",
+    "audio_bytes": 14272768,
+    "duration_seconds": 1189.4,
+    "guid": "halimiz-2026-12-04",
+    "notes_md": "episodes/2026-12-04/notes.md",
+    "pub_date": "2026-12-04T06:54:02+03:00"
   }
 ]
