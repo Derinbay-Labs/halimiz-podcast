@@ -1,0 +1,1167 @@
+1
+00:00:00,000 --> 00:00:04,680
+Hal, elimiz ne olacağı hoş geldiniz. Bu bölüm yapay zeka yardımı ile hazırlanmıştır.
+
+2
+00:00:05,000 --> 00:00:09,360
+Evet, bugün gündemimiz o kadar yoğun ki nereden başlayacağımızı şaşırdım açıkçası.
+
+3
+00:00:09,560 --> 00:00:14,820
+Sorma gerçekten öyle. Düşün ki hani bazen ofiste işleri tek başına toparlayan o süper çalışan vardır ya.
+
+4
+00:00:15,020 --> 00:00:17,320
+Olmaz mı herkesin yükünü çeken o meşhur kişi?
+
+5
+00:00:17,540 --> 00:00:24,500
+İşte Devin'in kodlama ajanı tam olarak bu. Ama artık sadece yardım etmiyor, bütün bir yazılım departmanını devralıyor.
+
+6
+00:00:24,500 --> 00:00:31,920
+Bugün masamızda dudak uçuklatan milyar dolarlık değerlemelerden, dev şirketlerin yönetim kurullarında dönen entrikalara kadar çok şey var.
+
+7
+00:00:32,060 --> 00:00:40,000
+Sadece onlar da değil, yeni nesil trilyon parametreli modeller ve devletlerin bu devasa gücü kontrol etme çabaları da var masada.
+
+8
+00:00:40,200 --> 00:00:46,800
+Aynen öyle. Amacımız bu bilgi bombardımanının içinden büyük resmi çıkarıp senin için en kritik olanları anlamlandırmak.
+
+9
+00:00:47,040 --> 00:00:48,160
+Hazırsan başlayalım.
+
+10
+00:00:48,260 --> 00:00:52,020
+Başlayalım. Zaten bugünkü gündem sadece teknolojik bir sıçrama değil.
+
+11
+00:00:52,400 --> 00:00:53,040
+Nasıl yani?
+
+12
+00:00:53,040 --> 00:00:58,360
+Yani aynı zamanda jeopolitik ve şirket içi krizlerin iç içe geçtiği çok ciddi bir dönüm noktasındayız.
+
+13
+00:00:58,600 --> 00:01:04,900
+O şirket içi krizlere NVIDIA ile çok fena gireceğiz birazdan ama önce şu Cognition mevzusuna bir bakalım.
+
+14
+00:01:05,160 --> 00:01:07,000
+Oradaki rakamlar gerçekten çılgınca.
+
+15
+00:01:07,160 --> 00:01:12,420
+Çılgınca az kalır. Düşünsenize daha Mayıs ayında bu şirketin değerlemesi 26 milyar dolardı.
+
+16
+00:01:12,880 --> 00:01:14,700
+Eylül ayında 48 milyar dolara çıktı.
+
+17
+00:01:15,160 --> 00:01:17,160
+Ki o bile devasa bir sıçramaydı.
+
+18
+00:01:17,340 --> 00:01:22,940
+Kesinlikle. Şimdi ise %60 daha arttırarak 78 milyar dolara ulaşmış.
+
+19
+00:01:23,040 --> 00:01:29,440
+Founders Fund, General Catalyst, Lightspeed gibi devlerden 3 milyar doların üzerinde yatırım aldılar.
+
+20
+00:01:29,620 --> 00:01:35,060
+Yani dışarıdan bakınca bu kadar hızlı değerlenmesi insanlara korkutucu veya altı boş bir köpük gibi gelebilir.
+
+21
+00:01:35,240 --> 00:01:36,680
+Açıkçası bana biraz öyle geldi.
+
+22
+00:01:37,000 --> 00:01:38,820
+Altı gerçekten dolu mu bu rakamların?
+
+23
+00:01:39,020 --> 00:01:43,400
+Kesinlikle dolu çünkü rakamların arkasındaki o neden sorusunun cevabı çok net.
+
+24
+00:01:43,660 --> 00:01:50,380
+Şirketin yıllık gelir hızı yani o run rate dedikleri şey 900 milyon dolardan 1.4 milyar doların üzerine çıkmış.
+
+25
+00:01:50,720 --> 00:01:51,220
+Vay be!
+
+26
+00:01:51,860 --> 00:01:53,200
+Sadece gelir de değil sanırım.
+
+27
+00:01:53,320 --> 00:01:55,300
+Verimlilik tarafında da korkunç iddialar var.
+
+28
+00:01:55,540 --> 00:01:59,600
+Tabii geliştiricilerin ana kodu eklediği işler var ya hani pull request deriz.
+
+29
+00:01:59,700 --> 00:02:00,220
+Evet.
+
+30
+00:02:00,500 --> 00:02:04,400
+Günlük birleştirilen pull request oranları %95 artmış durumda.
+
+31
+00:02:04,660 --> 00:02:06,600
+%95 mi? Şaka gibi.
+
+32
+00:02:06,800 --> 00:02:10,340
+Üstelik maliyet verimliliğinde de %40 iyileşme sağlamışlar.
+
+33
+00:02:10,640 --> 00:02:13,860
+Peki bu 3 milyar dolarlık yeni yatırımı nereye harcayacaklar?
+
+34
+00:02:14,080 --> 00:02:17,100
+Yani Devinbots ile artık tekil görevler falan da kalmadı sanırım.
+
+35
+00:02:17,320 --> 00:02:17,980
+Kalmadı tabii.
+
+36
+00:02:17,980 --> 00:02:22,840
+Artık şirketlerin tüm yazılım alanını yöneten devasa yapay zeka ekiplerinden bahsediyoruz.
+
+37
+00:02:23,080 --> 00:02:29,340
+Zaten City Bankası'nın 14 bin mühendisi üzerinde devini kullanıp 20 kat yatırım getirisi sağlaması bunun en büyük kanıtı.
+
+38
+00:02:29,520 --> 00:02:34,780
+Kesinlikle. Sadece City değil ki, Gap, NVIDIA, Mercedes gibi devler zaten müşterisi.
+
+39
+00:02:34,920 --> 00:02:38,760
+Ama asıl o 3 milyar doların gideceği yer bence de Devin Security 2.0.
+
+40
+00:02:39,020 --> 00:02:40,680
+Güvenlik odaklı yeni bir sistem yani.
+
+41
+00:02:40,940 --> 00:02:43,100
+Evet, Cognition'un burada çok sağlam bir tezi var.
+
+42
+00:02:43,100 --> 00:02:49,660
+Diyorlar ki yapay zeka ile üretilen kodlar o kadar hızlı yazılıyor ki siber saldırı yüzeyini inanılmaz genişletiyor.
+
+43
+00:02:49,900 --> 00:02:52,980
+E haliyle insan gözüyle o hataları yakalamak imkansızlaşıyor.
+
+44
+00:02:53,140 --> 00:02:57,180
+Aynen öyle. Bu yüzden aynı teknoloji anında savunmaya da yönlendirilmeli.
+
+45
+00:02:57,460 --> 00:03:00,660
+Kodlama ajanları şu an sektörde en hızlı nakde dönüşen alan.
+
+46
+00:03:01,240 --> 00:03:03,920
+Kusursuz bir dijital yönetimi kuruyorlar resmen.
+
+47
+00:03:04,300 --> 00:03:07,140
+Ama işin ironik kısmı ne biliyor musun?
+
+48
+00:03:07,340 --> 00:03:07,660
+Nedir?
+
+49
+00:03:07,900 --> 00:03:11,720
+Bu zekanın üzerinde çalıştığı donanımları üreten NVIDIA var ya.
+
+50
+00:03:11,720 --> 00:03:13,000
+Ah evet donanım devi.
+
+51
+00:03:13,240 --> 00:03:16,260
+Adamlar kendi yönetimlerinde resmen sınıfta kaldı.
+
+52
+00:03:16,480 --> 00:03:20,340
+Dünyanın en değerli şirketi olunca herhalde kuralların kendilerine işlemediğini sanıyorlar.
+
+53
+00:03:20,600 --> 00:03:23,520
+Oradaki kriz gerçekten bir teknoloji devi şımarıklığı.
+
+54
+00:03:23,920 --> 00:03:24,820
+Raporu mu geciktirdiler?
+
+55
+00:03:25,040 --> 00:03:29,760
+Evet. 4 Aralık'taki o meşhur 10Q çeyreklik rapor tarihini kaçırdılar.
+
+56
+00:03:30,460 --> 00:03:32,220
+SEC'ye de resmi bildirimde bulundular.
+
+57
+00:03:32,460 --> 00:03:33,460
+Gerekçe neymiş peki?
+
+58
+00:03:33,780 --> 00:03:39,300
+Şirketin iç kontrollerinde ciddi zafiyet yani material weakness olduğunu kabul ettiler.
+
+59
+00:03:39,300 --> 00:03:42,180
+Üst yönetim tepede doğru tonu vermemişmiş.
+
+60
+00:03:42,460 --> 00:03:45,720
+Yani bu aslında içerideki çürümenin resmi bir itirafı.
+
+61
+00:03:45,880 --> 00:03:48,320
+Olayın arka planı çok daha karanlık aslında.
+
+62
+00:03:48,880 --> 00:03:50,380
+Nasıl karanlık? Ne dönüyor içeride?
+
+63
+00:03:50,860 --> 00:03:57,460
+Jensen Huang'ın hani şu meşhur CEO'nun Çin istihbaratıyla bağlantılı olduğu iddia edilen Alice Huang ile bir ilişkisi var.
+
+64
+00:03:57,660 --> 00:03:58,240
+Yok artık.
+
+65
+00:03:58,600 --> 00:04:01,480
+Evet ve bunu güvenlik izni formunda resmen saklamış.
+
+66
+00:04:01,640 --> 00:04:07,360
+Bitmedi. Şirket içindeki ihbaratına yani o speak up hotline'a gelen raporlar da hep sümen alta edilmiş.
+
+67
+00:04:07,800 --> 00:04:10,600
+Yani içerideki denetim mekanizması tamamen çökmüş desene.
+
+68
+00:04:10,780 --> 00:04:11,360
+Aynen öyle.
+
+69
+00:04:11,620 --> 00:04:14,860
+Üstüne bir de eski satış müdürü Acayi Puri meselesi var.
+
+70
+00:04:15,280 --> 00:04:20,120
+Adam Çin'e çip kaçakçılığıyla suçlanan Süpermicron'un bir yöneticisiyle evlenip aniden istifa ediyor.
+
+71
+00:04:20,340 --> 00:04:23,440
+Bütün parçaları birleştirince bu tam bir felaket senaryosu.
+
+72
+00:04:23,600 --> 00:04:26,500
+Zaten Enerji Bakanı Chris Wright de açıklamayı patlattı.
+
+73
+00:04:26,680 --> 00:04:27,220
+Ne dedi Wright?
+
+74
+00:04:27,500 --> 00:04:30,480
+Huang'ın güvenlik izninin iptal edildiğini söyledi.
+
+75
+00:04:30,640 --> 00:04:32,680
+Yeniden verilmesi de oldukça düşük ihtimalmiş.
+
+76
+00:04:32,860 --> 00:04:34,840
+E tabii. İş ulusal güvenliğe dayandı çünkü.
+
+77
+00:04:34,920 --> 00:04:35,140
+Aynen.
+
+78
+00:04:35,140 --> 00:04:39,240
+Huang 10 Aralık'ta Temsilciler Meclisi İstihbarat Komitesi'nde ifade verecek.
+
+79
+00:04:39,340 --> 00:04:41,940
+Düşün, iki haftada üçüncü kongre ifadesi bu.
+
+80
+00:04:42,320 --> 00:04:45,160
+Dinecilerin burada dikkat etmesi gereken kritik bir nokta var bence.
+
+81
+00:04:45,400 --> 00:04:45,800
+Nedir o?
+
+82
+00:04:45,920 --> 00:04:49,420
+Tayvan'daki kontrollü ürün sevkiyatlarının yeniden incelenmesi meselesi.
+
+83
+00:04:49,520 --> 00:04:52,740
+Bu sadece bir magazin veya şirket içi politika sorunu değil artık.
+
+84
+00:04:53,040 --> 00:04:55,460
+Doğrudan küresel donanım tedarik zinciriyle ilgili.
+
+85
+00:04:55,780 --> 00:05:02,780
+Tabii, çünkü NVIDIA'nın içinde tip kaçakçılığı şüpheleri ve ABD'nin o ihracat kısıtlamaları Çin'i fena köşeye sıkıştırdı.
+
+86
+00:05:03,060 --> 00:05:04,880
+Uzaktan erişim bile yasaklandı adamlara.
+
+87
+00:05:05,140 --> 00:05:08,400
+Ama işte köşeyse kışan Çin pes etmiyor, aksine daha da hırslanıyor.
+
+88
+00:05:08,580 --> 00:05:09,200
+Kesinlikle.
+
+89
+00:05:09,560 --> 00:05:12,920
+Kendi yerli çip ekosistemlerini devasa modellerle besliyorlar şu an.
+
+90
+00:05:13,080 --> 00:05:17,200
+Mesela Şangay merkezli Minimax M4 modelini piyasaya sürdü.
+
+91
+00:05:17,340 --> 00:05:19,060
+Parametri sayısı ne kadarmış o modelin?
+
+92
+00:05:19,260 --> 00:05:22,060
+Sıkı dur, 2.7 trilyon parametre.
+
+93
+00:05:22,300 --> 00:05:23,300
+İnanılmaz bir rakam.
+
+94
+00:05:23,540 --> 00:05:29,460
+Ve en can alıcı kısmı, bu model Huawei Ascend 950DT çipleri için özel tasarlanmış.
+
+95
+00:05:29,640 --> 00:05:31,940
+Amerikan donanımına hiç ihtiyaçları yok yani.
+
+96
+00:05:31,940 --> 00:05:35,220
+Peki bağlam desteği yani o Context Window tarafında durum ne?
+
+97
+00:05:35,400 --> 00:05:37,180
+1 milyon token bağlam desteği var.
+
+98
+00:05:37,320 --> 00:05:40,560
+Ve her token'da 66 milyar parametre devreye giriyormuş.
+
+99
+00:05:40,820 --> 00:05:43,340
+O kadar işlem yükünü donanım nasıl kaldırıyor peki?
+
+100
+00:05:43,420 --> 00:05:45,000
+Huawei çipleri o kadar güçlü mü?
+
+101
+00:05:45,140 --> 00:05:46,420
+Şöyle bir hile yapmışlar.
+
+102
+00:05:46,820 --> 00:05:52,760
+M-Flash KV adında bir teknolojiyle o inanılmaz bellek yükünü doğrudan SSD'ye yani sabit diske bindiriyorlar.
+
+103
+00:05:52,880 --> 00:05:54,300
+Zekice bir donanım mühendisliği.
+
+104
+00:05:54,460 --> 00:05:57,200
+Ama tabii iddialara her zaman şüpheyle yaklaşmak lazım.
+
+105
+00:05:57,500 --> 00:05:59,140
+Neden? Mesih şüpheli sence?
+
+106
+00:05:59,140 --> 00:06:04,640
+Mesela şirket tek bir Ascent çipinde saniyede 1589 token ürettiğini iddia ediyor.
+
+107
+00:06:05,020 --> 00:06:11,760
+Hatta Kimi K3.1'in NVIDIA GB300'deki performansından 3 kat daha verimli çalıştığını söylüyorlar.
+
+108
+00:06:12,460 --> 00:06:14,360
+Bunlar muazzam iddialar.
+
+109
+00:06:14,700 --> 00:06:20,080
+Muazzam ama Bloomberg ve Englob raporlarına göre bu iddialar henüz bağımsız olarak doğrulanmış değil.
+
+110
+00:06:20,760 --> 00:06:23,580
+Altını özellikle çiziyorum, bağımsız test yok ortada.
+
+111
+00:06:23,580 --> 00:06:31,440
+Yine de fiyat tarafında batılı rakiplerinin 3'te 1'i hatta 12'de 1'i fiyatına hizmet veriyor olmaları çok ciddi bir rekabet avantajı.
+
+112
+00:06:31,620 --> 00:06:34,460
+Fiyat avantajı her zaman fiyatıda karşılık bulur. Orası kesin.
+
+113
+00:06:34,640 --> 00:06:38,780
+Buldu da zaten. Minimaxist salary Hong Kong'da %19 arttı.
+
+114
+00:06:39,440 --> 00:06:46,020
+Ama yani devletlerin yapay zekayı ve çip endüstrisine jeopolitik bir silaha dönüştürmesi beni gerçekten korkutuyor.
+
+115
+00:06:46,320 --> 00:06:52,480
+Korkmakta haklısın. Çin ve ABD arasındaki bu denetimsiz silahlanma yarışı felakete davetiye çıkarabilir.
+
+116
+00:06:52,480 --> 00:06:58,360
+Tam da bu yüzden Amerika artık içeride dizginleri ele almaya çalışıyor sanırım. Yeni yasa tasarısını duydun mu?
+
+117
+00:06:58,820 --> 00:07:02,080
+Senatör Edim Şif'in tanıttığı monitör yasasından bahsediyorsun sanırım.
+
+118
+00:07:02,200 --> 00:07:06,680
+Evet tam olarak o. Ticaret Bakanlığı altında bir yapay zeka güvence ofisi kurulacakmış.
+
+119
+00:07:07,480 --> 00:07:13,580
+Asıl bomba ne biliyor musun o yasada? Öncü laboratuvarlara bağımsız lisanslı denetçiler fiziksel olarak yerleştirilecek.
+
+120
+00:07:14,460 --> 00:07:17,920
+Ciddi misin? Bildiğin ajan gibi adamlar laboratuvarın içinde mi gezecek?
+
+121
+00:07:17,920 --> 00:07:26,020
+Aynen öyle. Üstelik bu denetçiler endüstri tarafından fonlanacak ve çıkar çatışmasını önlemek için bekleme sürelerine yani cooling off periyotlarına tabi tutulacaklar.
+
+122
+00:07:26,460 --> 00:07:28,920
+Denetlediğin şirkette ertesi güneşe giremeyeceksin yani.
+
+123
+00:07:29,500 --> 00:07:31,060
+Vay canına bu çok mantıklı bir önlem.
+
+124
+00:07:31,440 --> 00:07:36,380
+Ayrıca yasa geliştiricilerden durdurma koşulları içeren güvenlik planları sunmasını istiyor.
+
+125
+00:07:36,760 --> 00:07:40,480
+Durdurma koşulları derken neleri kapsıyor bu? Kırmızı çizgiler ne?
+
+126
+00:07:41,360 --> 00:07:46,660
+Biyolojik veya kimyasal silah, siber saldırılar ve özellikle otonom yapay zeka araştırmaları.
+
+127
+00:07:46,780 --> 00:07:51,380
+Hani şu kendi kendini geliştiren sistemler var ya, bunlarda bağımsız testler şart koşuluyor.
+
+128
+00:07:51,560 --> 00:07:53,560
+Peki uymayanlara yaptırım ne olacakmış?
+
+129
+00:07:54,180 --> 00:07:57,660
+Kritik olayları 24 ila 72 saat içinde bildirmen şart.
+
+130
+00:07:58,300 --> 00:08:01,400
+Bildirmezsen günlük 1 milyon dolara varan cezalar var.
+
+131
+00:08:01,580 --> 00:08:04,420
+Hatta modelleri geri çağırma yetkisi bile veriliyor hükümete.
+
+132
+00:08:04,640 --> 00:08:07,040
+Artık vahşi batı dönemi bitiyor diyebiliriz o zaman.
+
+133
+00:08:07,040 --> 00:08:10,520
+Sence bu kadar sert regülasyonlar inovasyonu boğmaz mı?
+
+134
+00:08:10,880 --> 00:08:13,680
+İnovasyonu yavaşlatabilir ama güvenliği sağlamak zorundalar.
+
+135
+00:08:13,900 --> 00:08:19,980
+Zaten aynı gün Adalet Bakanlığı yani DOJ'de süper zeka görev gücüyle bir uyum rehberi yayınladı.
+
+136
+00:08:20,300 --> 00:08:22,740
+O rehberde şirketlerden ne bekliyorlarmış?
+
+137
+00:08:23,020 --> 00:08:32,380
+Savcılar artık şirketleri, ajan yetkilerini ne kadar sınırlandırdın, gerçek zamanlı izleme yapıyor musun, bağımsız testlere ne kadar açıksın gibi kriterlerle değerlendirecek.
+
+138
+00:08:32,700 --> 00:08:35,180
+Anladım. Yani devlet önce güvenlik diyor.
+
+139
+00:08:35,180 --> 00:08:38,420
+Kesinlikle. Sonuçta dinleyicilerimizin de şunu düşünmesi lazım.
+
+140
+00:08:38,580 --> 00:08:42,000
+Bu regülasyonlar bizi bir felaketten kurtaracak yegene kalkan olabilir.
+
+141
+00:08:42,240 --> 00:08:42,740
+Haklısın.
+
+142
+00:08:43,400 --> 00:08:49,940
+Tabii ABD regülasyonları kağıt üzerinde tartışırken Avrupa Birliği mevcut yasalarla devlerin tepesine çoktan bindi bile.
+
+143
+00:08:50,040 --> 00:08:53,200
+Avrupa Komisyonu hiç acımıyor zaten. Hedefte yine meta mı var?
+
+144
+00:08:53,380 --> 00:08:53,960
+Maalesef.
+
+145
+00:08:54,440 --> 00:08:58,240
+Metayı dijital hizmetler yasasını yani DSI ihlal etmekle suçluyorlar.
+
+146
+00:08:58,520 --> 00:09:03,260
+Facebook ve Instagram'da milyonlarca dolandırıcı reklamın milyarlarca gösterim aldığını söylüyorlar.
+
+147
+00:09:03,260 --> 00:09:06,460
+Ah şu ünlülerin yapay zeka ile üretilmiş deepfake'leri.
+
+148
+00:09:06,580 --> 00:09:07,240
+Kesinlikle.
+
+149
+00:09:07,580 --> 00:09:11,180
+Sahte yatırım reklamlarında resmen insanların parasını gasp ediyorlar.
+
+150
+00:09:11,380 --> 00:09:13,000
+Ve işin korkunç tarafı ne biliyor musun?
+
+151
+00:09:13,380 --> 00:09:14,960
+Meta'nın bunu aslında bilmesi mi?
+
+152
+00:09:15,300 --> 00:09:16,000
+Kesinlikle.
+
+153
+00:09:16,400 --> 00:09:21,160
+Meta bu riski son 4 yıllık risk değerlendirme raporlarında bizzat kendi tespit etmiş.
+
+154
+00:09:21,520 --> 00:09:22,720
+İnanılmaz gerçekten.
+
+155
+00:09:23,120 --> 00:09:25,660
+Kendi raporlarında görüp nasıl hiçbir şey yapmazlar?
+
+156
+00:09:26,020 --> 00:09:28,000
+Bilerek ve isteyerek önlem almıyorlar çünkü.
+
+157
+00:09:28,320 --> 00:09:31,220
+Sahte hesapları tespit edememeleri tamamen bir bahane.
+
+158
+00:09:31,220 --> 00:09:35,300
+Bu kabul edilemez bir kurumsal şımarıklık ve tamamen kar hırsı.
+
+159
+00:09:35,520 --> 00:09:40,880
+Reklam denetimi için kullanıcılara verdikleri bildirim araçları da kasten yetersiz bırakılmış diyorlar.
+
+160
+00:09:41,000 --> 00:09:41,600
+Aynen öyle.
+
+161
+00:09:42,020 --> 00:09:45,480
+Sırf o reklam gelirlerinden olmamak için araçları işlevsiz kılıyorlar.
+
+162
+00:09:45,680 --> 00:09:47,340
+Ama bedeli ağır olacak gibi.
+
+163
+00:09:47,820 --> 00:09:51,780
+Küresel yıllık cirolarının %6'sına kadar ceza yiyebilecekleri konuşuluyor.
+
+164
+00:09:51,920 --> 00:09:53,600
+%6 devasa bir miktar.
+
+165
+00:09:54,160 --> 00:10:02,860
+Meta gözünün önündeki koca koca dolandırıcı reklamları bulamazken işin ironik kısmı yapay zeka kendi alanında inanılmaz hassas bir seviyeye geldi.
+
+166
+00:10:03,380 --> 00:10:05,540
+Anthropic'in son çalışmasından bahsediyorsun sanırım.
+
+167
+00:10:05,800 --> 00:10:13,260
+Aynen. İnsanların yıllarca fark edemediği en karmaşık mantık hatalarını yani logic bugları artık yapay zeka kendi başına bulabiliyor.
+
+168
+00:10:13,580 --> 00:10:22,820
+Orada dinleyicilerimiz için bir ayrım yapalım bence. Normal yapay zeka araçlarının o fuzzing dediğimiz ya da sembolik yürütme yöntemlerinin bulamadığı hatalar bunlar.
+
+169
+00:10:22,820 --> 00:10:28,460
+Evet çünkü geleneksel araçlar sistemi çökececek şeyleri arıyor ama mantık hata karşısında sistem çökmüyor.
+
+170
+00:10:28,580 --> 00:10:29,700
+Sadece yanlış çalışıyor.
+
+171
+00:10:29,840 --> 00:10:33,700
+İşte Anthropic burada ajanlı kod incelemesiyle resmen çığır açtı.
+
+172
+00:10:33,840 --> 00:10:35,320
+Deneyin rakamları çok çarpıcı.
+
+173
+00:10:35,740 --> 00:10:46,080
+2016 ile 2026 yılları arasında SQLite, ZSTD, Broadly gibi dev sistemlerde bulunan 21 tarihi mantık hatasını teste sokuyorlar.
+
+174
+00:10:46,480 --> 00:10:49,280
+Sonuç ne peki? Eski nesil ne yapmış? Yeni ajanlar ne yapmış?
+
+175
+00:10:49,280 --> 00:10:55,280
+Hiçbir ipucu verilmeyen o kör testte geleneksel LLM destekli Fuzzing sıfır hata buluyor.
+
+176
+00:10:55,480 --> 00:10:56,320
+Koca bir sıfır.
+
+177
+00:10:56,420 --> 00:10:57,520
+Bir şaşırtıcı değil aslında.
+
+178
+00:10:57,920 --> 00:11:06,320
+Ama ajan olarak çalışan Claude Mythos 5 11 hatayı, Claude Mythos 5.2 ise tam 15 hatayı yeniden kendi başına buluyor.
+
+179
+00:11:06,520 --> 00:11:07,140
+Vay canına.
+
+180
+00:11:07,400 --> 00:11:10,820
+Yani bu yapay zekanın sadece kod ezberlemediğini gösteriyor.
+
+181
+00:11:10,980 --> 00:11:13,980
+Resmen o kodun arkasındaki niyeti ve bağlamı anlıyor.
+
+182
+00:11:14,080 --> 00:11:14,640
+Aynen öyle.
+
+183
+00:11:14,740 --> 00:11:16,660
+İnsanın yazarken ne düşündüğünü çözüyor.
+
+184
+00:11:17,260 --> 00:11:23,260
+Sadece eski hataları bulmakla kalsalar yine iyi. Araştırmada yepyeni sıfırıncı gün hataları da bulduklarını okudum.
+
+185
+00:11:23,760 --> 00:11:31,100
+Evet, tam 316 tane yepyeni ve benzersiz hata keşfetmişler. Hatta bunların arasında MECOS yetki yükseltme açığı bile var.
+
+186
+00:11:31,460 --> 00:11:34,840
+Ciddi bir güvenlik riski. Bakımcılara haber vermişler mi?
+
+187
+00:11:35,120 --> 00:11:40,580
+Tabii, 127'sini anında o yazılımların bakımcılarına yani maintainerlerine raporlamışlar.
+
+188
+00:11:40,580 --> 00:11:46,920
+Artık güvenlik ekiplerine özel araçlardan ziyade doğrudan bu tarz ajanlı inceleme yapmaları öneriliyor.
+
+189
+00:11:47,160 --> 00:11:50,340
+Haklı bir öneri ama burada şöyle bir soru işareti doğuyor bende.
+
+190
+00:11:50,580 --> 00:11:55,780
+Ajanlı kod inceleme yetenekleri hep böyle devasa ve kapalı modellerin tek elinde mi kalacak?
+
+191
+00:11:56,220 --> 00:12:02,480
+Eskiden öyleydi ama artık bu seviyedeki zeka açık modellerle doğrudan hepimizin cihazına inmeye başladı.
+
+192
+00:12:02,640 --> 00:12:03,680
+Alibaba'nın hamlesi mi?
+
+193
+00:12:03,680 --> 00:12:04,520
+Kesinlikle.
+
+194
+00:12:04,780 --> 00:12:11,320
+Alibaba, KUVAN 4 mimarisinin ilk açık modeli olan KUVAN 435B A3B'yi duyurdu.
+
+195
+00:12:11,660 --> 00:12:12,960
+Modelin yapısı nasılmış?
+
+196
+00:12:13,180 --> 00:12:14,620
+Biraz teknik tarafına girelim bence.
+
+197
+00:12:15,140 --> 00:12:17,400
+Apache 2.0 lisansı bir model bu.
+
+198
+00:12:17,700 --> 00:12:20,780
+Uzman karışımı yani Mixture of Experts kullanıyor.
+
+199
+00:12:21,160 --> 00:12:23,720
+Toplamda yaklaşık 56 milyar parametresi var.
+
+200
+00:12:23,900 --> 00:12:27,720
+56 milyar parametreyi yerel bir cihazda çalıştırmak imkansız gibi bir şey ama.
+
+201
+00:12:27,980 --> 00:12:29,660
+İşte işin zekice kısmı orada.
+
+202
+00:12:29,980 --> 00:12:33,580
+Her token başına sadece 3,8 milyar parametre kullanıyor.
+
+203
+00:12:33,680 --> 00:12:35,780
+İşte MOE mimarisinin güzelliği.
+
+204
+00:12:35,980 --> 00:12:37,980
+Sadece gereken uzmanları uyandırıyor.
+
+205
+00:12:38,160 --> 00:12:38,840
+Aynen öyle.
+
+206
+00:12:39,020 --> 00:12:44,440
+Ve 20,5 milyarlık o engram gömme tablosu var ya, onu da SSD'ye taşıyabiliyor.
+
+207
+00:12:44,620 --> 00:12:49,060
+Yani ağır yükü harddiske atıp RAM'i rahatlatan harika bir hile yapmışlar.
+
+208
+00:12:49,240 --> 00:12:53,380
+Bu gerçekten yerel cihazlarda yapay zeka kullanımı için devrimsel bir yaklaşım.
+
+209
+00:12:53,740 --> 00:12:55,560
+Model sadece metin mi anlıyor peki?
+
+210
+00:12:55,900 --> 00:13:02,100
+Hayır, metin, görüntü ve video alabildiği gibi 1 milyon token bağlam penceresi var.
+
+211
+00:13:02,620 --> 00:13:03,260
+İnanılmaz.
+
+212
+00:13:03,540 --> 00:13:07,180
+Ve bu doğrudan Apple Silicon işlemcili dizi üstü bilgisayarlarda çalışabiliyor mu?
+
+213
+00:13:07,400 --> 00:13:08,040
+Çalışıyor.
+
+214
+00:13:08,420 --> 00:13:15,100
+Lama.cpp, MLX ve LLM destekleriyle ilk günden senin, benim bilgisayarımızda çalışabiliyor.
+
+215
+00:13:15,380 --> 00:13:21,400
+Hugging Face bile bu modelin çok daha büyük olan QN 3.8 Flash Next ile rekabet edebildiğini söylüyor.
+
+216
+00:13:21,660 --> 00:13:24,160
+Açık modellerin geldiği nokta gerçekten heyecan verici.
+
+217
+00:13:24,460 --> 00:13:30,380
+Üstelik bu sadece genel kullanım için de değil, tıp gibi çok kritik alanlarda da açık modeller hayatımıza giriyor.
+
+218
+00:13:30,380 --> 00:13:32,840
+Aa, Google'un yeni adımından bahsediyorsun.
+
+219
+00:13:32,980 --> 00:13:34,020
+Matt Cema 2'den.
+
+220
+00:13:34,160 --> 00:13:34,380
+Evet.
+
+221
+00:13:34,840 --> 00:13:38,100
+Google bunu doğrudan Cema 4 mimarisi üzerine inşa etmiş.
+
+222
+00:13:38,340 --> 00:13:39,860
+İki farklı versiyonu var aslında.
+
+223
+00:13:40,140 --> 00:13:41,820
+Biri sunucular için sanırım değil mi?
+
+224
+00:13:42,020 --> 00:13:42,380
+Doğru.
+
+225
+00:13:42,680 --> 00:13:47,740
+Sunucular için tasarlanan sadece 4 milyar parametresi aktif olan 26B modeli var.
+
+226
+00:13:47,860 --> 00:13:49,300
+Ama asıl bomba diğeri.
+
+227
+00:13:49,480 --> 00:13:50,020
+Neymiş o?
+
+228
+00:13:50,260 --> 00:13:54,540
+Telefon ve tabletlerde tamamen çevrim dışı çalışabilen E4B sürümü.
+
+229
+00:13:54,800 --> 00:13:59,520
+Düşünsene, internet bağlantısı olmayan bir klinikte bile yapay zeka doktorun cebinde olacak.
+
+230
+00:13:59,520 --> 00:14:07,840
+Bu çok büyük bir olay. Modelin yeteneklerine baktığımda elektronik sağlık kayıtlarını o FIRE dediğimiz standart üzerinden sorgulayabildiğini görüyorum.
+
+231
+00:14:08,100 --> 00:14:12,620
+Sadece o da değil. PubMed gibi güvenilir akademik kaynaklardan doğrudan alıntı yapabiliyor.
+
+232
+00:14:12,960 --> 00:14:18,540
+Peki yapay zekanın o meşhur halüsinasyon görme sorunu. Tıp alanında yanlış bilgi ölümcül olabilir.
+
+233
+00:14:18,940 --> 00:14:25,340
+İşte Google oraya çok kritik bir özellik eklemiş. Model bir soruya cevap verirken ek bilgiye ihtiyacı olduğunu fark edebiliyor.
+
+234
+00:14:25,340 --> 00:14:29,500
+Yani ben bunu bilmiyorum, bana daha fazla veri ver diyebiliyor.
+
+235
+00:14:29,660 --> 00:14:31,820
+Aynen öyle. Uydurmak yerine veriyi talep ediyor.
+
+236
+00:14:32,200 --> 00:14:35,620
+Zaten Medjaman'ın ilk versiyonu 10 milyondan fazla indirilmişti.
+
+237
+00:14:35,860 --> 00:14:38,880
+Bu yeni sürümse doğrudan klinik iş akışlarına odaklanıyor.
+
+238
+00:14:39,060 --> 00:14:41,140
+Ama tabii dinleyicilerimize şunu hatırlatalım.
+
+239
+00:14:41,260 --> 00:14:45,600
+Bu sistemler hala kesinlikle klinisyen gözetiminde kullanılmalı.
+
+240
+00:14:45,680 --> 00:14:47,200
+Kendi kendinize teşhis koymayın yani.
+
+241
+00:14:47,380 --> 00:14:48,000
+Kesinlikle.
+
+242
+00:14:48,360 --> 00:14:55,220
+Tıpkı bir karmaşık alanlarda böyle devrimler olurken hayatımızı kolaylaştıran o gündelik sıkıcı hamaliye işlerde de rekorlar kırılıyor.
+
+243
+00:14:55,340 --> 00:14:57,720
+Transkripsiyon teknolojisini mi kastediyorsun?
+
+244
+00:14:58,060 --> 00:15:00,620
+Evet. Microsoft resmen sınırları zorlamış.
+
+245
+00:15:01,000 --> 00:15:03,700
+MAI Transcribe 2.5 modelini duyurdular.
+
+246
+00:15:03,960 --> 00:15:06,320
+Yeni ses tanıma modeli değil mi? Neler yapabiliyor?
+
+247
+00:15:06,520 --> 00:15:08,120
+Bir kere 65 dil desteği var.
+
+248
+00:15:08,360 --> 00:15:13,420
+O meşhur Flores testinde kelime hata oranını sadece %4.5'a düşürmüşler.
+
+249
+00:15:13,820 --> 00:15:17,040
+Yani önceki sürüme göre hatalar ciddi oranda azalmış.
+
+250
+00:15:17,200 --> 00:15:18,260
+%23 düşmüş.
+
+251
+00:15:18,480 --> 00:15:21,740
+Ama asıl çılgınlık doğrulukta değil. Hızda. Sıkı dur.
+
+252
+00:15:22,000 --> 00:15:22,540
+Dinliyorum.
+
+253
+00:15:22,540 --> 00:15:25,840
+Tam 1 saatlik sesi 6 saniyenin altında yazıya döküyor.
+
+254
+00:15:26,060 --> 00:15:30,340
+Yok artık. 1 saatlik ses kaydı ve 6 saniye. İnanılmaz.
+
+255
+00:15:30,780 --> 00:15:33,040
+Rakipleriyle kıyaslayınca durum daha da dramatik.
+
+256
+00:15:33,500 --> 00:15:39,000
+GPT Transcribe'dan 8,7 kat, Gemini 3.5'tansa 3,7 kat daha hızlı.
+
+257
+00:15:39,120 --> 00:15:42,000
+E peki maliyeti ne alemde? Bu kadar hızlıysa çok pahalıdır.
+
+258
+00:15:42,180 --> 00:15:47,280
+Tab tersi. Saatlik ses başına maliyet sadece 10 cent. Yani 0,10 dolar.
+
+259
+00:15:47,540 --> 00:15:50,140
+Şaka yapıyorsun. Bedava sayılır bu.
+
+260
+00:15:50,660 --> 00:15:54,920
+Üstelik Foundry, Open Router, Versal gibi platformlar da şu an kullanılabilir durumda.
+
+261
+00:15:55,100 --> 00:15:59,080
+Veri işleme ve medya sektörleri için bu maliyetlerin resmen sıfırlanması demek.
+
+262
+00:15:59,460 --> 00:16:05,180
+Bu kadar hızlanan ve ucuzlayan araçlar nihayet o hantal devlet bürokrasisine de sızmaya başladı biliyor musun?
+
+263
+00:16:05,440 --> 00:16:08,600
+Devlet kurumları genelde böyle şeyleri direnç gösterir aslında. Ne oldu ki?
+
+264
+00:16:09,040 --> 00:16:13,960
+OpenAI doğrudan Kaliforniya eyaleti ve yerel kurumlarıyla devasa bir anlaşma imzaladı.
+
+265
+00:16:14,340 --> 00:16:16,720
+Bütün memurlar ChatGPT Enterprise kullanacak.
+
+266
+00:16:16,920 --> 00:16:18,980
+Vay be! Anlaşmanın şartları nasıl peki?
+
+267
+00:16:18,980 --> 00:16:26,240
+Aylık kullanıcı başı platform ücreti sıfır. Kullanım maliyetlerinde ise %50 gibi devasa bir indirimi almışlar.
+
+268
+00:16:26,480 --> 00:16:28,380
+Minimum koltuk falan da yatmışlardır ama.
+
+269
+00:16:28,700 --> 00:16:32,140
+Hayır, minimum koltuk veya harcama taahhüdü bile yok ortada.
+
+270
+00:16:32,560 --> 00:16:39,020
+OpenAI devleti sisteme entegre etmek için resmen halı sermiş. Bu bürokrasiyi nasıl hızlandırır tahmin bile edemiyorum.
+
+271
+00:16:39,340 --> 00:16:46,340
+Hatırlarsan daha önce Minnesota örneğini konuşmuştuk. Orada belge dönüş süreleri haftalardan 48 saatin altına inmişti.
+
+272
+00:16:46,340 --> 00:16:56,320
+Evet, inanılmaz bir zaman tasarrufu. Memurlar belge özetlemeden, yasa incelemeye, API entegrasyonlarına kadar her şeyi bununla yapacak. Vatandaşlık hizmetleri kökünden değişecek.
+
+273
+00:16:56,600 --> 00:17:04,360
+Sadece devlet kurumlarına da değil, bireysel kullanıcılara ve geliştiricilere de doğrudan dokunuyor OpenAI. Son haberlerimize geçelim istersen.
+
+274
+00:17:04,580 --> 00:17:06,320
+Tabii, son kullanıcı için ne yenilik var?
+
+275
+00:17:06,660 --> 00:17:11,740
+ChatGPT'ye Amerika'daki Free, Go, Plus ve Pro kullanıcıları için Text Checkup özelliği eklendi.
+
+276
+00:17:11,920 --> 00:17:13,340
+Vergi asistanı mı geldi yani?
+
+277
+00:17:13,340 --> 00:17:19,100
+Aynen öyle. Senin vergi bilgilerini düzenliyor, tahmini borcunu ya da iadeni şipşak hesaplıyor.
+
+278
+00:17:19,540 --> 00:17:23,320
+Tabii yasal olarak beyanname vermiyor ama işini inanılmaz kolaylaştırıyor.
+
+279
+00:17:23,560 --> 00:17:27,240
+Sıradan vatandaş için harika bir özellik. Peki ya geliştiriciler?
+
+280
+00:17:27,500 --> 00:17:32,280
+Onlar için de Codex CLI 0.1174.0 güncellemesi yayınlandı.
+
+281
+00:17:32,460 --> 00:17:34,100
+Terminal üzerinden çalışan sistem mi bu?
+
+282
+00:17:34,260 --> 00:17:37,540
+Evet. Artık bulut görevlerine doğrudan komut satırından erişebiliyorsun.
+
+283
+00:17:37,760 --> 00:17:42,360
+Geliştiricinin ekranlar arası geçiş yapmasına gerek kalmadan iş akışını müthiş hızlandıracak.
+
+284
+00:17:42,360 --> 00:17:45,600
+Yani yapay zeka her seviyede sürtürmeyi ortadan kaldırıyor.
+
+285
+00:17:45,740 --> 00:17:46,580
+Tam olarak öyle.
+
+286
+00:17:46,820 --> 00:17:52,200
+Bütün bu derinlemesini analizi bitirirken masadaki kaynakların bize gösterdiği tablo gerçekten sarsıcı.
+
+287
+00:17:52,380 --> 00:17:52,920
+Kesinlikle.
+
+288
+00:17:53,440 --> 00:18:02,240
+Düşünsene bugün yapay zeka vergini hesaplıyor, hastanede doktoruna asistanlık yapıyor, yazılım hatalarını buluyor ve bir saatlik sesi 6 saniyede yazıya döküyor.
+
+289
+00:18:02,520 --> 00:18:04,600
+Her şeyi makinelere devrediyoruz yavaş yavaş.
+
+290
+00:18:04,780 --> 00:18:12,240
+Peki bu araçlar senin yerine düşünmeye başladığında kendi o eşsiz düşünme yetini ne kadar koruyabileceksin bunu bir düşün.
+
+291
+00:18:12,360 --> 00:18:18,820
+Gerçekten üzerine çok kafa yorulması gereken kışkırtıcı bir soru bu. Yarın sabah yeni bölümde görüşmek üzere diyelim o zaman.
+
+292
+00:18:19,040 --> 00:18:39,420
+Yarın görüşürüz. Programımız Spotify, Apple Podcast, YouTube, Amazon Music, Deezer ve tüm diğer podcast platformlarında yayında. Bizi şu an hangi uygulamadan dinliyorsan oradan takip etmeyi unutma. Bugünkü tüm bölüm notlarına ve kaynaklara halimiz.derinbay.com adresinden ulaşabilirsin. Hatırlatmak isteriz ki bu bölüm yapay zeka yardımıyla hazırlanmıştır. Hoşçakal.
