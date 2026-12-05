@@ -350,5 +350,16 @@
     "guid": "halimiz-2026-12-04",
     "notes_md": "episodes/2026-12-04/notes.md",
     "pub_date": "2026-12-04T06:54:02+03:00"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "5 Aralık: Cognition'ın 78 milyar $ değerlemesi, Nvidia'nın iç kontrol zafiyeti, MiniMax M4",
+    "summary": "Cognition 78 milyar $ değerlemeyle 3 milyar $'ı aşkın yatırım alırken Nvidia, Huang soruşturması nedeniyle çeyreklik raporunu geciktirip iç kontrollerinde \"ciddi zafiyet\" olduğunu kabul etti; MiniMax ise Huawei çiplerine göre tasarlanan 2,7 trilyon parametreli M4 modelini çıkardı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-05/halimiz-2026-12-05.mp3",
+    "audio_bytes": 13437686,
+    "duration_seconds": 1119.8,
+    "guid": "halimiz-2026-12-05",
+    "notes_md": "episodes/2026-12-05/notes.md",
+    "pub_date": "2026-12-05T06:54:17+03:00"
   }
 ]
