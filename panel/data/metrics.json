@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:10:00+03:00",
+  "updated": "2026-12-06T23:15:00+03:00",
   "goal": {
     "daily_downloads": 300,
     "regular_listeners": 500,
@@ -211,6 +211,16 @@
       },
       "site_visits": null,
       "youtube_views": null
+    },
+    {
+      "date": "2026-12-06",
+      "downloads": 13,
+      "by_app": {
+        "GitHub (ham)": 735,
+        "OP3 (son 30 gün, 5 Ara'a kadar; Apple Podcasts %90, LinkedIn %10)": 87
+      },
+      "site_visits": null,
+      "youtube_views": null
     }
   ],
   "followers": [
@@ -403,11 +413,11 @@
     },
     {
       "date": "2026-12-06",
-      "spotify": null,
+      "spotify": 6,
       "apple": null,
       "youtube": 13,
-      "linkedin": null,
-      "x": null
+      "linkedin": 0,
+      "x": 0
     }
   ],
   "episodes": [
@@ -597,15 +607,15 @@
       "date": "2026-12-04",
       "title": "4 Aralık: NSA'nın şifreleme uyarısı, Huang Senato'da, İngiltere AISI'nin GPT-6.2 testi",
       "downloads_7d": 21,
-      "youtube_views": 15,
+      "youtube_views": 23,
       "shorts_views": 3
     },
     {
       "date": "2026-12-05",
       "title": "5 Aralık: Cognition'ın 78 milyar $ değerlemesi, Nvidia'nın iç kontrol zafiyeti, MiniMax M4",
       "downloads_7d": 17,
-      "youtube_views": 18,
-      "shorts_views": 14
+      "youtube_views": 25,
+      "shorts_views": 16
     }
   ],
   "ads": [],
@@ -614,43 +624,43 @@
       "name": "Yayın ajanı",
       "schedule": "Her gün 06:52",
       "last_run": "2026-12-05T06:54:17+03:00",
-      "status": "ok",
-      "note": "5 Aralık bölümü 06:54'te feed.xml'de ve release'te; mp3 17 indirme."
+      "status": "bad",
+      "note": "6 Aralık bölümü 23:08 itibarıyla feed.xml'de ve release'te yok; son release 5 Aralık."
     },
     {
       "name": "Transkript + görseller (Actions)",
       "schedule": "Yayından sonra",
       "last_run": "2026-12-05T07:00:00+03:00",
-      "status": "ok",
-      "note": "5 Aralık transcript.json depoda, release'te audiogram.mp4 ve quote.png mevcut."
+      "status": "warn",
+      "note": "6 Aralık için transcript.json ve audiogram yok (bölüm yayınlanmadı); 5 Aralık çıktıları yerinde."
     },
     {
       "name": "İçerik ajanı",
       "schedule": "Her gün 07:36",
       "last_run": "2026-12-05T07:36:00+03:00",
-      "status": "ok",
-      "note": "Arşivde 5 Aralık LinkedIn ve X maddeleri işlenmiş; Bugün bölümünde bekleyen madde yok."
+      "status": "warn",
+      "note": "Onay kuyruğunda Bugün bölümü '(henüz yok)'; 6 Aralık için madde üretilmemiş."
     },
     {
       "name": "Dağıtım sabah (LinkedIn + X)",
       "schedule": "Her gün 08:41",
       "last_run": "2026-12-05T08:41:00+03:00",
-      "status": "ok",
-      "note": "Arşivde 5 Aralık LinkedIn ve X thread linkleri var; X akşam 18:00'e zamanlanmış, linki henüz eklenmemiş."
+      "status": "warn",
+      "note": "Arşivde son kayıt 5 Aralık; 6 Aralık LinkedIn/X linki yok."
     },
     {
       "name": "Dağıtım öğlen (Shorts + Reels)",
       "schedule": "Her gün 12:37",
       "last_run": "2026-12-05T12:37:00+03:00",
       "status": "warn",
-      "note": "YouTube'da 5 Aralık Shorts yayında (14 izlenme) ama arşivde Shorts/Reels linki yok; Reels doğrulanamadı."
+      "note": "Arşivde 6 Aralık Shorts/Reels linki yok; YouTube'da son Shorts 16 izlenme."
     },
     {
       "name": "Ölçüm ajanı",
       "schedule": "Her gün 23:07",
-      "last_run": "2026-12-05T23:10:00+03:00",
+      "last_run": "2026-12-06T23:15:00+03:00",
       "status": "warn",
-      "note": "Alındı: GitHub, OP3, Spotify, LinkedIn, X, YouTube Studio. Boş: Cloudflare site trafiği ve Apple Podcasts Connect (giriş istiyor), reklamlar (Meta/Google bu profilde yok, kampanya yok), YouTube abone (iş akışı yazar)."
+      "note": "Alındı: GitHub, OP3 (son veri 5 Ara), Spotify, LinkedIn, X, YouTube Studio. Boş: Cloudflare ve Apple Podcasts Connect (giriş istiyor), reklamlar (kampanya yok), YouTube abone (iş akışı yazar)."
     },
     {
       "name": "Haftalık rapor + reklam önerisi",
