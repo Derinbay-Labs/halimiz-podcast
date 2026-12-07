@@ -363,6 +363,17 @@
     "pub_date": "2026-12-05T06:54:17+03:00"
   },
   {
+    "date": "2026-12-06",
+    "title": "6 Aralık: OpenAI–Anthropic şifreleme uyarısı, FBI'ın Artex alarmı, Huang'ın ifadesi",
+    "summary": "OpenAI ve Anthropic, yayımlanmamış modellerinin internetteki bazı şifreleme sistemlerinde zayıflık bulduğunu ortak açıklamayla duyurup kuantum sonrası şifrelemeye geçişi 2027'nin ilk yarısına çekerken FBI, otonom yapay zekâ saldırı araçlarının ABD'deki kurumlara karşı yaygın biçimde kullanıldığı uyarısını yaptı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-06/halimiz-2026-12-06.mp3",
+    "audio_bytes": 16088696,
+    "duration_seconds": 1340.7,
+    "guid": "halimiz-2026-12-06",
+    "notes_md": "episodes/2026-12-06/notes.md",
+    "pub_date": "2026-12-06T07:00:00+03:00"
+  },
+  {
     "date": "2026-12-07",
     "title": "7 Aralık: NSA'ya şifreleme bulguları, Artex saldırıları, P-256'nın sonu",
     "summary": "Axios, OpenAI, Anthropic ve Google'ın şifre kırmaya yarayabilecek matematik ilerlemesini aylardır NSA ile gizlice paylaştığını ve yönetimin bu çalışmaya ara verilmesini istediğini yazarken, ABD'li yetkililer Çin bağlantılı hacker'ların yapay zekâ aracı Artex ile CIA ve FBI sistemlerine sızdığını düşünüyor; Google ve Mozilla ise internette en yaygın sertifika türlerinden P-256'yı emekliye ayırma kararı aldı.",
