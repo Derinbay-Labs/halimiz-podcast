@@ -361,5 +361,16 @@
     "guid": "halimiz-2026-12-05",
     "notes_md": "episodes/2026-12-05/notes.md",
     "pub_date": "2026-12-05T06:54:17+03:00"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "7 Aralık: NSA'ya şifreleme bulguları, Artex saldırıları, P-256'nın sonu",
+    "summary": "Axios, OpenAI, Anthropic ve Google'ın şifre kırmaya yarayabilecek matematik ilerlemesini aylardır NSA ile gizlice paylaştığını ve yönetimin bu çalışmaya ara verilmesini istediğini yazarken, ABD'li yetkililer Çin bağlantılı hacker'ların yapay zekâ aracı Artex ile CIA ve FBI sistemlerine sızdığını düşünüyor; Google ve Mozilla ise internette en yaygın sertifika türlerinden P-256'yı emekliye ayırma kararı aldı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-07/halimiz-2026-12-07.mp3",
+    "audio_bytes": 11395433,
+    "duration_seconds": 949.6,
+    "guid": "halimiz-2026-12-07",
+    "notes_md": "episodes/2026-12-07/notes.md",
+    "pub_date": "2026-12-07T06:54:17+03:00"
   }
 ]
