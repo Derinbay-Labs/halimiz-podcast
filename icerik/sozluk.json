@@ -288,6 +288,46 @@
       "metin": "Yorumlanabilirlik, büyük ölçüde \"kara kutu\" gibi çalışan sinir ağlarının kararlarını insanların anlayabileceği biçimde açıklamayı hedefler. Mekanistik yorumlanabilirlik adı verilen yaklaşım bunu modelin iç hesaplamasını tersine mühendislikle çözerek yapar: tek tek nöronların, katmanlar arasındaki bağlantıların ya da modelin kavramları temsil ettiği yönlerin (özelliklerin) neyi kodladığını inceler. Tek bir nöronun çoğu zaman birbiriyle ilgisiz birden fazla kavrama tepki vermesi, seyrek otokodlayıcılar gibi araçların geliştirilmesine yol açtı.\n\nAlan yapay zekâ güvenliği açısından önemlidir: aldatıcı davranış, ödül hilesi ya da gizli hedefler gibi sorunları yalnızca modelin dışarıdan görülen çıktılarına bakarak değil, iç işleyişine bakarak tespit etmeyi vaat eder. Ancak günümüz yöntemleri modellerin yalnızca bir kısmını açıklayabiliyor ve bulguların ne kadar eksiksiz olduğu tartışmalı; bu yüzden yorumlanabilirlik, davranış değerlendirmelerinin ve kırmızı takım çalışmalarının yerine değil yanında kullanılıyor.",
       "eslesme": "yorumlanabilir|interpretab",
       "ilgili": ["odul-hilesi", "kirmizi-takim", "sandbagging", "anthropic"]
+    },
+    {
+      "slug": "kuantum-sonrasi-sifreleme",
+      "terim": "Kuantum sonrası şifreleme (PQC)",
+      "kisa": "Hem klasik hem de gelecekteki kuantum bilgisayarlara karşı güvenli olacak şekilde tasarlanan ve bugünkü bilgisayarlarda çalışan şifreleme yöntemleri.",
+      "metin": "Bugün internetin büyük kısmını koruyan RSA ve eliptik eğri şifrelemesi, büyük sayıları çarpanlarına ayırmanın ya da ayrık logaritma hesaplamanın zor olmasına dayanır. Yeterince büyük ve hatasız bir kuantum bilgisayar, Shor algoritmasıyla bu problemleri verimli biçimde çözebileceği için bu yöntemleri kırabilir. Kuantum sonrası şifreleme (post-quantum cryptography, PQC), kuantum bilgisayarların da kolayca çözemeyeceği düşünülen farklı matematik problemlerine dayanan algoritmaları kapsar; kuantum anahtar dağıtımının aksine özel donanım gerektirmez, sıradan bilgisayar ve telefonlarda çalışır.\n\nABD Ulusal Standartlar ve Teknoloji Enstitüsü (NIST), 2024'te ilk standartları yayımladı: anahtar değişimi için ML-KEM, dijital imza için ML-DSA ve SLH-DSA. Geçiş acil görülür, çünkü saldırganlar şifreli veriyi bugün toplayıp kuantum bilgisayarlar hazır olduğunda çözmeyi bekleyebilir (\"şimdi topla, sonra çöz\"). Pek çok kurum geçiş döneminde klasik ve kuantum sonrası algoritmaları birlikte kullanan hibrit şemaları tercih ediyor; böylece biri zayıf çıksa bile diğeri korumayı sürdürüyor.",
+      "eslesme": "kuantum sonrası|kuantum güvenli|post-?quantum|PQC(?![a-zçğıöşü])|ML-?KEM|ML-?DSA|CNSA 2",
+      "ilgili": ["kafes-tabanli-kriptografi", "sifirinci-gun-acigi", "anthropic", "openai"]
+    },
+    {
+      "slug": "kafes-tabanli-kriptografi",
+      "terim": "Kafes tabanlı kriptografi",
+      "kisa": "Güvenliğini çok boyutlu nokta ızgaralarındaki (kafeslerdeki) bazı problemlerin çözülmesinin zorluğuna dayandıran şifreleme ailesi.",
+      "metin": "Matematikte kafes, çok boyutlu uzayda düzenli aralıklarla tekrarlanan noktalardan oluşan bir ızgaradır. Yüzlerce boyutlu bir kafeste belirli bir noktaya en yakın kafes noktasını bulmak ya da en kısa vektörü bulmak gibi problemlerin hem klasik hem de kuantum bilgisayarlar için zor olduğu düşünülür. Uygulamada en çok kullanılan biçim, gürültü eklenmiş doğrusal denklemlerden gizli bir vektörü bulmayı isteyen hatalarla öğrenme (Learning With Errors, LWE) problemidir; Ring-LWE ve Module-LWE ise ek cebirsel yapı sayesinde anahtarları küçülten ve işlemleri hızlandıran türevleridir.\n\nNIST'in kuantum sonrası standartları ML-KEM ve ML-DSA modül-kafes problemlerine dayanır; bu yüzden kafes kriptografisi, internetin kuantum sonrası geçişinin temel taşıdır. Ek cebirsel yapının yeni saldırılara kapı açıp açmayacağı ise uzun süredir araştırılan bir konudur: Aralık 2026'da yapay zekâ yardımıyla bulunan ve belirli modül-kafes problemlerine karşı teorik bir kuantum algoritması öneren makaleler bu tartışmayı yeniden alevlendirdi, ancak inceleme grubu standartların bugünkü parametrelerinin pratikte etkilenmediğini belirtti. Uzmanların bu nedenle önerdiği yaklaşım, farklı matematiksel varsayımlara dayanan şemaları da standartlaştırmak ve geçişte hibrit çözümler kullanmaktır.",
+      "eslesme": "kafes (?:tabanlı|kriptograf|problem|şifrele)|kafeslere dayalı|modül[- ]kafes|lattice|(?:Ring|Module)[- ]?LWE|LWE(?![a-zçğıöşü])",
+      "ilgili": ["kuantum-sonrasi-sifreleme", "anthropic"]
+    },
+    {
+      "slug": "fuzzing",
+      "terim": "Fuzzing (bulanık test)",
+      "kisa": "Bir programa çok sayıda rastgele ya da bozulmuş girdi vererek çökme ve güvenlik açığı arayan otomatik yazılım testi yöntemi.",
+      "metin": "Fuzzing, bir programı otomatik olarak üretilen, çoğu zaman geçerli girdilerin rastgele değiştirilmesiyle elde edilen milyonlarca girdiyle çalıştırıp çökme, bellek taşması ya da askıda kalma gibi beklenmedik davranışları yakalamaya dayanır. Modern kapsam güdümlü (coverage-guided) fuzzer'lar, kodun daha önce çalışmamış bir yolunu tetikleyen girdileri saklayıp onları değiştirmeye devam ederek programın derinliklerine ulaşır; AFL ve libFuzzer bu yaklaşımın yaygın araçlarıdır ve Google'ın OSS-Fuzz projesi açık kaynak yazılımlarda on binlerce hata bulmuştur.\n\nFuzzing özellikle bellek güvenliği hatalarını bulmakta güçlüdür, çünkü bu hatalar genellikle görünür bir çökmeye yol açar. Program çökmeden yanlış sonuç ürettiği mantık hatalarını yakalamak ise daha zordur; bunun için doğru davranışı denetleyen ek kontroller gerekir. Büyük dil modelleri, test girdilerini ve test düzeneklerini yazarak fuzzing'e yardım edebiliyor; kodu okuyup akıl yürüten ajanlı kod incelemesi ise mantık hatalarında fuzzing'i tamamlayan bir yöntem olarak öne çıkıyor.",
+      "eslesme": "fuzz",
+      "ilgili": ["sifirinci-gun-acigi", "kirmizi-takim", "yapay-zeka-ajani", "anthropic"]
+    },
+    {
+      "slug": "material-weakness",
+      "terim": "İç kontrolde ciddi zafiyet (material weakness)",
+      "kisa": "Şirketin finansal raporlama iç kontrollerinde, tablolardaki önemli bir hatanın zamanında önlenememesi ya da fark edilmemesi olasılığı yaratan eksiklik.",
+      "metin": "ABD'de halka açık şirketler, Sarbanes-Oxley Yasası gereği finansal tablolarının doğruluğunu güvenceye alan iç kontrolleri (onay süreçleri, görevler ayrılığı, mutabakatlar, yönetimin \"tepedeki tonu\" gibi) değerlendirmek ve sonucu raporlamak zorundadır. Bu kontrollerdeki eksikliklerin en ağır derecesi \"material weakness\" olarak adlandırılır: yıllık ya da ara dönem finansal tablolardaki önemli bir yanlışlığın zamanında önlenememesi ya da tespit edilememesi için makul bir olasılık bulunan eksiklik ya da eksiklikler bütünü. Daha hafif dereceler \"önemli eksiklik\" (significant deficiency) ve sıradan kontrol eksikliğidir.\n\nCiddi zafiyet bildirmek, finansal tabloların mutlaka hatalı olduğu anlamına gelmez; hataları yakalayacak güvencenin yetersiz olduğunu gösterir. Yine de yönetimin iç kontrollerin etkin olmadığını kabul etmesi demektir, düzeltme planı açıklanması gerekir ve çoğu zaman rapor gecikmeleri, ek denetim maliyeti ve yatırımcı güveninde düşüşle birlikte gelir. Şirket, zafiyetin giderildiğini ancak düzeltilen kontrollerin bir süre etkin çalıştığını gösterdikten sonra raporlayabilir.",
+      "eslesme": "material weakness|ciddi zafiyet|iç kontroller(?:in)?de",
+      "ilgili": ["s-1-belgesi", "halka-arz", "nvidia"]
+    },
+    {
+      "slug": "gomme",
+      "terim": "Gömme (embedding)",
+      "kisa": "Metin, görüntü ya da sesin anlamını, benzer içeriklerin birbirine yakın düştüğü bir sayı vektörüyle temsil etme yöntemi.",
+      "metin": "Gömme (embedding), bir kelimeyi, cümleyi, görüntüyü ya da başka bir içeriği yüzlerce ya da binlerce boyutlu bir sayı dizisine (vektöre) dönüştürür. Gömme modelleri, anlamca benzer içeriklerin bu uzayda birbirine yakın, ilgisiz içeriklerin uzak düşeceği biçimde eğitilir; iki içeriğin ne kadar benzediği genellikle vektörleri arasındaki açıya bakan kosinüs benzerliğiyle ölçülür. Çok modlu gömme modelleri metni ve görüntüyü aynı uzaya yerleştirerek, örneğin bir cümleyle fotoğraf ya da video aramayı mümkün kılar.\n\nGömmeler anlam tabanlı aramanın, öneri sistemlerinin, kümelemenin ve dil modellerine şirket belgelerinden ilgili parçaları getiren erişimle güçlendirilmiş üretimin (RAG) temelidir; üretilen vektörler genellikle vektör veritabanlarında saklanır. Büyük dil modellerinin içinde de ilk adım bir gömme katmanıdır: her token, model metni işlemeye başlamadan önce öğrenilmiş bir vektöre çevrilir.",
+      "eslesme": "embedding|embed(?![a-zçğıöşü])|gömme (?:model|tablo|vektör|uzay|katman)",
+      "ilgili": ["token", "acik-agirlikli-model", "mistral"]
     }
   ]
 }
