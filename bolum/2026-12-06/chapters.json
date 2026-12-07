@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Giriş"
+  },
+  {
+   "startTime": 48,
+   "title": "OpenAI ve Anthropic: Modellerimiz şifrelemede zayıflık buldu, kuantum sonrası geçişi öne çekiyoruz",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-06/#openai-ve-anthropic-modellerimiz-sifrelemede"
+  },
+  {
+   "startTime": 165,
+   "title": "FBI ve CISA: Hacker'lar otonom yapay zekâ saldırı çerçevelerini kamu ve kritik altyapıya karşı kullanıyor",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-06/#fbi-ve-cisa-hacker-lar-otonom-yapay-zeka"
+  },
+  {
+   "startTime": 295,
+   "title": "Güncelleme – Huang kapalı ifadede 138 kez \"hatırlamıyorum\" dedi",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-06/#guncelleme-huang-kapali-ifadede-138-kez"
+  },
+  {
+   "startTime": 351,
+   "title": "OpenAI: Bir iç modelimiz 4 boyutlu düzgün Poincaré tahminini çürüttü",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-06/#openai-bir-ic-modelimiz-4-boyutlu-duzgun"
+  },
+  {
+   "startTime": 827,
+   "title": "Anthropic ön eğitim kayıp eğrisini ilk kez paylaştı, yapay zekâ ilerleme hızının çok ölçütle izlenmesini önerdi",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-06/#anthropic-on-egitim-kayip-egrisini-ilk-kez"
+  },
+  {
+   "startTime": 910,
+   "title": "MI6 şefi: Çin'le yapay zekâ kriz hatları kurulsun, modeller yayından önce bağımsız test edilsin",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-06/#mi6-sefi-cin-le-yapay-zeka-kriz-hatlari"
+  },
+  {
+   "startTime": 1255,
+   "title": "OpenAI'ın yıllık gelir hızı 50 milyar $ civarında yatay seyretti",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-06/#openai-in-yillik-gelir-hizi-50-milyar-civarinda"
+  },
+  {
+   "startTime": 1320,
+   "title": "YouTube tamamen yapay zekâ üretimi şarkıları abonelik ödemelerinden çıkarıyor",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-06/#youtube-tamamen-yapay-zeka-uretimi-sarkilari"
+  }
+ ]
+}

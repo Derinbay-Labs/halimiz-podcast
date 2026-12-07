@@ -42,6 +42,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://halimiz.derinbay.com/assets/cover.jpg"/>
+<podcast:transcript url="https://halimiz.derinbay.com/bolum/2026-12-07/transkript.srt" type="application/x-subrip" language="tr"/>
+<podcast:chapters url="https://halimiz.derinbay.com/bolum/2026-12-07/chapters.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>6 Aralık: OpenAI–Anthropic şifreleme uyarısı, FBI'ın Artex alarmı, Huang'ın ifadesi</title>
@@ -63,6 +65,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://halimiz.derinbay.com/assets/cover.jpg"/>
+<podcast:transcript url="https://halimiz.derinbay.com/bolum/2026-12-06/transkript.srt" type="application/x-subrip" language="tr"/>
+<podcast:chapters url="https://halimiz.derinbay.com/bolum/2026-12-06/chapters.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>5 Aralık: Cognition'ın 78 milyar $ değerlemesi, Nvidia'nın iç kontrol zafiyeti, MiniMax M4</title>
