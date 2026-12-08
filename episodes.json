@@ -383,5 +383,16 @@
     "guid": "halimiz-2026-12-07",
     "notes_md": "episodes/2026-12-07/notes.md",
     "pub_date": "2026-12-07T06:54:17+03:00"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "8 Aralık: Şifreleme açığı ve NSA, ortak ajan standardı çağrısı, LG Energy saldırısı",
+    "summary": "NYT'ye göre eliptik eğri şifrelemesindeki zayıflığı ilk kez Ekim'de Anthropic bulmuş, OpenAI Kasım'da tekrarlamışken NSA'nın 1990'lardan beri en sıkı kriptografi kısıtlamalarını tartıştığı ortaya çıktı; aynı gün OpenAI, Microsoft, Nvidia ve Notion ajanlar arası taşınabilirlik için ortak standart çağrısı yaptı, LG Energy Solution ise bir siber saldırı yüzünden 15 fabrikasının tamamında üretimi durdurdu.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-08/halimiz-2026-12-08.mp3",
+    "audio_bytes": 12236785,
+    "duration_seconds": 1019.7,
+    "guid": "halimiz-2026-12-08",
+    "notes_md": "episodes/2026-12-08/notes.md",
+    "pub_date": "2026-12-08T06:54:09+03:00"
   }
 ]
