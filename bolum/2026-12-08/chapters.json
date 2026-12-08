@@ -1,0 +1,44 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Giriş"
+  },
+  {
+   "startTime": 34,
+   "title": "NYT: Şifreleme açığını Ekim'de Anthropic buldu, OpenAI Kasım'da tekrarladı; NSA sıkı kısıtlamalar tartışıyor",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-08/#nyt-sifreleme-acigini-ekim-de-anthropic-buldu"
+  },
+  {
+   "startTime": 138,
+   "title": "OpenAI, Microsoft, Nvidia ve Notion'dan \"birlikte çalışabilir bağlam\" çağrısı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-08/#openai-microsoft-nvidia-ve-notion-dan-birlikte"
+  },
+  {
+   "startTime": 293,
+   "title": "Amodei ve Altman'dan yavaşlama tartışmasına yeni katkı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-08/#amodei-ve-altman-dan-yavaslama-tartismasina"
+  },
+  {
+   "startTime": 331,
+   "title": "Güncelleme – Nvidia'nın Mellanox için Çin'le yaptığı gizli şartlar DeepSeek'e yaradı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-08/#guncelleme-nvidia-nin-mellanox-icin-cin-le"
+  },
+  {
+   "startTime": 492,
+   "title": "GitHub Copilot Fusion genel kullanıma açıldı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-08/#github-copilot-fusion-genel-kullanima-acildi"
+  },
+  {
+   "startTime": 528,
+   "title": "Meta'nın kişisel ajanı Muse AB'de kullanıma açıldı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-08/#meta-nin-kisisel-ajani-muse-ab-de-kullanima"
+  },
+  {
+   "startTime": 607,
+   "title": "Blue Origin ilk dış turunda 140 milyar $'ı aşkın değerlemeyle 10 milyar $'tan fazla topladı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-08/#blue-origin-ilk-dis-turunda-140-milyar-i-askin"
+  }
+ ]
+}
