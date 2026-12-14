@@ -328,6 +328,46 @@
       "metin": "Gömme (embedding), bir kelimeyi, cümleyi, görüntüyü ya da başka bir içeriği yüzlerce ya da binlerce boyutlu bir sayı dizisine (vektöre) dönüştürür. Gömme modelleri, anlamca benzer içeriklerin bu uzayda birbirine yakın, ilgisiz içeriklerin uzak düşeceği biçimde eğitilir; iki içeriğin ne kadar benzediği genellikle vektörleri arasındaki açıya bakan kosinüs benzerliğiyle ölçülür. Çok modlu gömme modelleri metni ve görüntüyü aynı uzaya yerleştirerek, örneğin bir cümleyle fotoğraf ya da video aramayı mümkün kılar.\n\nGömmeler anlam tabanlı aramanın, öneri sistemlerinin, kümelemenin ve dil modellerine şirket belgelerinden ilgili parçaları getiren erişimle güçlendirilmiş üretimin (RAG) temelidir; üretilen vektörler genellikle vektör veritabanlarında saklanır. Büyük dil modellerinin içinde de ilk adım bir gömme katmanıdır: her token, model metni işlemeye başlamadan önce öğrenilmiş bir vektöre çevrilir.",
       "eslesme": "embedding|embed(?![a-zçğıöşü])|gömme (?:model|tablo|vektör|uzay|katman)",
       "ilgili": ["token", "acik-agirlikli-model", "mistral"]
+    },
+    {
+      "slug": "eliptik-egri-kriptografisi",
+      "terim": "Eliptik eğri kriptografisi (ECC)",
+      "kisa": "Güvenliği eliptik eğriler üzerindeki ayrık logaritma probleminin zorluğuna dayanan, küçük anahtarlarla güçlü koruma sağlayan açık anahtarlı şifreleme ailesi.",
+      "metin": "Eliptik eğri kriptografisi (ECC), sonlu bir cisim üzerinde tanımlanan eliptik eğrilerin cebirsel yapısını kullanan bir açık anahtarlı şifreleme yaklaşımıdır. Gizli anahtar büyük bir sayıdır; açık anahtar ise eğri üzerindeki sabit bir noktanın bu sayı kadar kendisiyle \"toplanmasıyla\" elde edilir. Açık anahtardan gizli anahtarı geri bulmak, eliptik eğri ayrık logaritma problemi olarak bilinir ve bugünkü bilgisayarlarla pratikte çözülemeyecek kadar zor kabul edilir. Bu sayede ECC, RSA'ya göre çok daha kısa anahtarlarla benzer güvenlik sunar: 256 bitlik bir eğri anahtarı, yaklaşık 3072 bitlik bir RSA anahtarına denk sayılır.\n\nECC internetin temel yapı taşlarından biridir: HTTPS bağlantılarındaki anahtar değişimi (ECDH) ve sertifika imzaları (ECDSA), SSH, mesajlaşma uygulamaları ve Bitcoin gibi kripto paralar eliptik eğrilere dayanır. En yaygın eğrilerden P-256, ABD standartlar kurumu NIST'in tanımladığı bir eğridir; Curve25519 da sık kullanılan bir diğer seçenektir. Yeterince büyük bir kuantum bilgisayar, Shor algoritmasıyla ECC'yi kırabileceği için kurumlar kafes tabanlı yöntemler gibi kuantum sonrası şifrelemeye geçişi planlıyor; bir eğri ya da uygulamasındaki matematiksel bir zayıflık ise kuantum bilgisayar gerekmeden de güvenliği tehlikeye atabilir.",
+      "eslesme": "eliptik eğri|\\bECC\\b|ECDSA|ECDH|P-?256|secp256|Curve25519",
+      "ilgili": ["kuantum-sonrasi-sifreleme", "kafes-tabanli-kriptografi"]
+    },
+    {
+      "slug": "infiniband",
+      "terim": "InfiniBand",
+      "kisa": "Süper bilgisayarlarda ve yapay zekâ kümelerinde sunucuları ve GPU'ları çok yüksek bant genişliği ve düşük gecikmeyle birbirine bağlayan ağ teknolojisi.",
+      "metin": "InfiniBand, yüksek başarımlı hesaplama için geliştirilmiş, çok yüksek bant genişliği ve çok düşük gecikme sunan bir ağ standardıdır. Temel özelliklerinden biri RDMA (uzaktan doğrudan bellek erişimi) desteğidir: bir sunucu, diğerinin belleğine işlemciyi ve işletim sistemini aradan çıkararak doğrudan veri yazıp okuyabilir. Bu da binlerce makinenin tek bir büyük bilgisayar gibi çalışmasını kolaylaştırır. Pazarın öncü üreticisi İsrailli Mellanox'tu; Nvidia şirketi 2020'de yaklaşık 6,9 milyar $'a satın aldı.\n\nBüyük dil modellerinin eğitiminde binlerce GPU her adımda gradyanlarını ve ara sonuçlarını birbirleriyle paylaşmak zorundadır; çipler ne kadar hızlı olursa olsun, aralarındaki ağ yavaşsa küme bu iletişimi beklerken boşa vakit harcar. Bu yüzden ağ, yapay zekâ altyapısında çipler kadar kritik bir darboğazdır. InfiniBand bu alanda uzun süre fiilî standart oldu; RoCE gibi RDMA destekli Ethernet çözümleri ve Ultra Ethernet girişimi ise ona alternatif olarak gelişiyor.",
+      "eslesme": "InfiniBand",
+      "ilgili": ["yapay-zeka-hizlandiricisi", "optik-ara-baglanti", "nvidia", "deepseek"]
+    },
+    {
+      "slug": "teknolojik-tekillik",
+      "terim": "Teknolojik tekillik",
+      "kisa": "Yapay zekânın insan zekâsını aşıp kendini hızla geliştirmesiyle teknolojik ilerlemenin öngörülemez ve geri döndürülemez hâle geleceği varsayılan eşik.",
+      "metin": "Teknolojik tekillik (singularity), insan zekâsını aşan makinelerin ortaya çıkmasıyla teknolojik ilerlemenin öyle hızlanacağı ki sonrasının bugünden öngörülemeyeceği varsayılan bir eşiği anlatır. Fikrin kökü, matematikçi I. J. Good'un 1965'te ortaya attığı \"zekâ patlaması\" kavramına dayanır: kendinden daha akıllı bir makine tasarlayabilen bir makine, bu döngüyü giderek hızlanan biçimde sürdürebilir. Terimi bilim kurgu yazarı ve matematikçi Vernor Vinge 1993'teki bir makalesiyle, gelecekbilimci Ray Kurzweil de 2005 tarihli \"The Singularity Is Near\" kitabıyla yaygınlaştırdı.\n\nTekillik ölçülebilir bir eşik değil, spekülatif bir kavramdır; ne zaman, hatta gerçekleşip gerçekleşmeyeceği konusunda uzlaşı yoktur. Kavram, yapay zekânın kendi araştırmasını otomatikleştirdiği özyinelemeli kendini geliştirme tartışmalarıyla yakından bağlantılıdır ve bazı sektör liderleri ile araştırmacılar bu nedenle böyle bir sürecin hızına ve kapsamına önceden sınır konmasını savunur.",
+      "eslesme": "tekill|singularit",
+      "ilgili": ["ozyinelemeli-kendini-gelistirme", "openai", "anthropic"]
+    },
+    {
+      "slug": "yikici-unutma",
+      "terim": "Yıkıcı unutma",
+      "kisa": "Yeni bir görev ya da veriyle eğitilen sinir ağının daha önce öğrendiği bilgi ve becerileri hızla kaybetmesi.",
+      "metin": "Yıkıcı unutma (catastrophic forgetting), bir sinir ağı yeni bir görev ya da yeni bir veri kümesiyle eğitildiğinde önceki görevlerdeki başarımının sert biçimde düşmesidir. Ağın bildiği her şey aynı ağırlıklarda dağınık biçimde saklandığı için, yeni görev için yapılan güncellemeler eski bilgiyi taşıyan ağırlıkların üzerine yazar. Sorun 1980'lerin sonundan beri bilinir ve modellerin insan gibi ardışık olarak öğrenmesini hedefleyen sürekli öğrenme (continual learning) alanının merkezindeki engeldir.\n\nÖnerilen çözümler üç ana gruba ayrılır: eski verilerden örnekleri yeni eğitime karıştıran tekrar (replay) yöntemleri; eski görevler için önemli olan ağırlıkların değişmesini cezalandıran düzenlileştirme yöntemleri, ki bunların en bilineni DeepMind araştırmacılarının 2017'de önerdiği elastik ağırlık konsolidasyonudur (EWC); ve her göreve ağın ayrı bir bölümünü ya da ek modüller ayıran yöntemler. Sorun büyük dil modellerinde de görülür: dar bir alana yönelik ince ayar, modelin genel yeteneklerini zayıflatabilir.",
+      "eslesme": "yıkıcı unutma|catastrophic forgetting|elastik ağırlık konsolidasyon|\\bEWC\\b|sürekli öğrenme|continual learning",
+      "ilgili": ["gradyan-inisi", "on-egitim", "parametre"]
+    },
+    {
+      "slug": "arc-agi",
+      "terim": "ARC-AGI",
+      "kisa": "Yapay zekânın birkaç örnekten yeni bir kuralı çıkarıp genelleyebilme yeteneğini ölçen, insanlar için kolay ama modeller için zor bulmacalardan oluşan test.",
+      "metin": "ARC-AGI (Abstraction and Reasoning Corpus), Keras'ın yaratıcısı François Chollet'nin 2019'da \"On the Measure of Intelligence\" makalesiyle tanıttığı bir benchmark'tır. Her görevde renkli karelerden oluşan birkaç girdi-çıktı ızgarası örnek olarak verilir; çözücünün aradaki dönüşüm kuralını kendi başına çıkarıp yeni bir girdiye uygulaması gerekir. Görevler ezberlenmiş bilgiyle değil, az örnekten soyutlama yaparak çözülecek biçimde tasarlanır; Chollet'ye göre zekâ, bildik görevlerdeki beceriden çok yeni becerileri ne kadar verimli edindiğiyle ölçülmelidir.\n\nTest, insanların çoğunun kolayca çözdüğü ama büyük dil modellerinin uzun süre zorlandığı görevler içerdiği için genel zekâya doğru ilerlemenin göstergelerinden biri olarak izlenir. Sürümleri giderek zorlaşır: ARC-AGI-2 daha karmaşık kurallar getirdi, ARC-AGI-3 ise durağan bulmacalardan etkileşimli, oyun benzeri ortamlara geçti. Kâr amacı gütmeyen ARC Prize vakfı, belirli hesaplama sınırları içinde yüksek bir başarı eşiğini aşan açık çözümlere büyük ödüller veren yıllık yarışmalar düzenler.",
+      "eslesme": "ARC[- ]?AGI|ARC Prize",
+      "ilgili": ["benchmark"]
     }
   ]
 }
