@@ -418,6 +418,17 @@
     "pub_date": "2026-12-10T07:00:00+03:00"
   },
   {
+    "date": "2026-12-11",
+    "title": "11 Aralık: Yapay zekâ finansmanı kaygısı, Nscale'in durdurduğu kampüs, Huang'ın Çin itirafı",
+    "summary": "Yapay zekâ altyapısının finansmanına dair kaygılar ve Fed'in faiz artırımı Wall Street'i yaklaşık %3 düşürdü, Nvidia Huang'ın dönüşüyle gelen tüm primini geri verdi; aynı gün Huang Meclis İstihbarat Komitesi'ne Nvidia çiplerinin Çin'e saptırıldığını yazılı olarak kabul etti, Anthropic ise yaklaşık yarım milyon kullanıcıyla yaptığı \"Yapay zekâ hakkında düşünceleriniz\" çalışmasının sonuçlarını yayımladı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-11/halimiz-2026-12-11.mp3",
+    "audio_bytes": 10883444,
+    "duration_seconds": 906.9,
+    "guid": "halimiz-2026-12-11",
+    "notes_md": "episodes/2026-12-11/notes.md",
+    "pub_date": "2026-12-11T07:00:00+03:00"
+  },
+  {
     "date": "2026-12-12",
     "title": "12 Aralık: OpenAI'ın GPT-6.3 Astra'sı, Anthropic'in risk derecesi, Time'ın Amodei seçimi",
     "summary": "OpenAI yeni amiral gemisi GPT-6.3 Astra'yı yerel ses-video algısı ve bir günü aşabilen \"kalıcı mod\"la yayımladı; Anthropic aynı saatlerde iç modeli \"Model 7\" nedeniyle risk derecelerini yükseltti, Time ise Dario Amodei'yi 2026'nın Yılın Kişisi seçti.",
