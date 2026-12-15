@@ -396,6 +396,17 @@
     "pub_date": "2026-12-08T06:54:09+03:00"
   },
   {
+    "date": "2026-12-13",
+    "title": "13 Aralık: OpenAI'ın kaçırdığı gelir hedefleri, Anthropic'in 2028 uyarısı, İngiltere AISI kılavuzları",
+    "summary": "WSJ'ye göre OpenAI Kasım'da gelir hedeflerinin çoğunu kaçırdı ve kurumsal satışlarda hedefin %42 gerisinde kaldı; aynı günlerde Anthropic ekonomistleri, yavaşlatma adımları atılmazsa yapay zekânın 2028 sonuna kadar çoğu bilişsel işte en iyi insanları geçme olasılığını yarıdan yüksek gördü.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-13/halimiz-2026-12-13.mp3",
+    "audio_bytes": 11706394,
+    "duration_seconds": 975.5,
+    "guid": "halimiz-2026-12-13",
+    "notes_md": "episodes/2026-12-13/notes.md",
+    "pub_date": "2026-12-13T07:00:00+03:00"
+  },
+  {
     "date": "2026-12-14",
     "title": "14 Aralık: OpenAI'ın Riemann ispatı iddiası, Trump'ın siber güvenlik muhtırası, G20 öncesi Miami",
     "summary": "OpenAI, genişletilmiş Riemann hipotezi ile abc ve Schanuel sanılarına dair Lean destekli ispat iddialarını yayımlayarak Anthropic'le bir \"matematik savaşı\" başlattı; ABD'de Trump yapay zekâ çağında siber güvenlik muhtırası imzalarken G20 öncesi Miami'de Amodei, Altman ve Pichai'nin dünya liderleriyle görüşmeleri başladı.",
