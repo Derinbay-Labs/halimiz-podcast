@@ -394,5 +394,16 @@
     "guid": "halimiz-2026-12-08",
     "notes_md": "episodes/2026-12-08/notes.md",
     "pub_date": "2026-12-08T06:54:09+03:00"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "15 Aralık: OpenAI'ın Skydive'ı, Google'ın ücretsiz Gemini ajanı, G20'nin yapay zekâ çağrısı",
+    "summary": "OpenAI, Mac'i sesle ve gerçek zamanlı yöneten Skydive'ı, Google ise ücretsiz kişisel Gemini ajanını aynı gün çıkardı; OpenAI ayrıca tam özyinelemeli kendini geliştirmenin peşinden gitmeyeceğini açıklarken G20 liderleri Trump'a yapay zekâyı düzenleme çağrısı yaptı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-15/halimiz-2026-12-15.mp3",
+    "audio_bytes": 16718456,
+    "duration_seconds": 1393.2,
+    "guid": "halimiz-2026-12-15",
+    "notes_md": "episodes/2026-12-15/notes.md",
+    "pub_date": "2026-12-15T20:14:07+03:00"
   }
 ]
