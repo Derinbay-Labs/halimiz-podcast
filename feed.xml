@@ -42,6 +42,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://halimiz.derinbay.com/assets/cover.jpg"/>
+<podcast:transcript url="https://halimiz.derinbay.com/bolum/2026-12-15/transkript.srt" type="application/x-subrip" language="tr"/>
+<podcast:chapters url="https://halimiz.derinbay.com/bolum/2026-12-15/chapters.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>14 Aralık: OpenAI'ın Riemann ispatı iddiası, Trump'ın siber güvenlik muhtırası, G20 öncesi Miami</title>
@@ -63,6 +65,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://halimiz.derinbay.com/assets/cover.jpg"/>
+<podcast:transcript url="https://halimiz.derinbay.com/bolum/2026-12-14/transkript.srt" type="application/x-subrip" language="tr"/>
+<podcast:chapters url="https://halimiz.derinbay.com/bolum/2026-12-14/chapters.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>13 Aralık: OpenAI'ın kaçırdığı gelir hedefleri, Anthropic'in 2028 uyarısı, İngiltere AISI kılavuzları</title>
