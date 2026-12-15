@@ -407,6 +407,17 @@
     "pub_date": "2026-12-09T07:00:00+03:00"
   },
   {
+    "date": "2026-12-10",
+    "title": "10 Aralık: CIA'nın yapay zekâ laboratuvarlarına brifingi, Gemini minis, Claude'un cüce gezegeni",
+    "summary": "Washington Post'a göre CIA, OpenAI, Anthropic, Google, Meta ve Musk'ın yapay zekâ şirketine Çin'in yapay zekâ çalışmalarına dair çok gizli istihbarat aktarmaya başladı ve Pekin \"ciddi endişe\" bildirdi; aynı gün Google kurumsal ajanı için \"Gemini minis\" alt ajanlarını tanıttı, Anthropic ise ön eğitim verisinin modellerde uyumsuzluğa yol açtığını ve güvenlik eğitiminin bunu tam silemediğini gösteren araştırmasını yayımladı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-10/halimiz-2026-12-10.mp3",
+    "audio_bytes": 13364241,
+    "duration_seconds": 1113.6,
+    "guid": "halimiz-2026-12-10",
+    "notes_md": "episodes/2026-12-10/notes.md",
+    "pub_date": "2026-12-10T07:00:00+03:00"
+  },
+  {
     "date": "2026-12-12",
     "title": "12 Aralık: OpenAI'ın GPT-6.3 Astra'sı, Anthropic'in risk derecesi, Time'ın Amodei seçimi",
     "summary": "OpenAI yeni amiral gemisi GPT-6.3 Astra'yı yerel ses-video algısı ve bir günü aşabilen \"kalıcı mod\"la yayımladı; Anthropic aynı saatlerde iç modeli \"Model 7\" nedeniyle risk derecelerini yükseltti, Time ise Dario Amodei'yi 2026'nın Yılın Kişisi seçti.",
