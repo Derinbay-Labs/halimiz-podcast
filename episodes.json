@@ -396,6 +396,17 @@
     "pub_date": "2026-12-08T06:54:09+03:00"
   },
   {
+    "date": "2026-12-14",
+    "title": "14 Aralık: OpenAI'ın Riemann ispatı iddiası, Trump'ın siber güvenlik muhtırası, G20 öncesi Miami",
+    "summary": "OpenAI, genişletilmiş Riemann hipotezi ile abc ve Schanuel sanılarına dair Lean destekli ispat iddialarını yayımlayarak Anthropic'le bir \"matematik savaşı\" başlattı; ABD'de Trump yapay zekâ çağında siber güvenlik muhtırası imzalarken G20 öncesi Miami'de Amodei, Altman ve Pichai'nin dünya liderleriyle görüşmeleri başladı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-14/halimiz-2026-12-14.mp3",
+    "audio_bytes": 16133209,
+    "duration_seconds": 1344.4,
+    "guid": "halimiz-2026-12-14",
+    "notes_md": "episodes/2026-12-14/notes.md",
+    "pub_date": "2026-12-14T07:00:00+03:00"
+  },
+  {
     "date": "2026-12-15",
     "title": "15 Aralık: OpenAI'ın Skydive'ı, Google'ın ücretsiz Gemini ajanı, G20'nin yapay zekâ çağrısı",
     "summary": "OpenAI, Mac'i sesle ve gerçek zamanlı yöneten Skydive'ı, Google ise ücretsiz kişisel Gemini ajanını aynı gün çıkardı; OpenAI ayrıca tam özyinelemeli kendini geliştirmenin peşinden gitmeyeceğini açıklarken G20 liderleri Trump'a yapay zekâyı düzenleme çağrısı yaptı.",
