@@ -1,11 +1,12 @@
-"""Post today's episode to the API channels (ADR 0001): YouTube Shorts.
+"""Post today's episode to the API channels (ADR 0001): YouTube Shorts and the LinkedIn page post.
 
 Standard library only. Takes today's Istanbul date and never a date argument, so a back-dated or
 catch-up episode is never posted. Idempotent: a channel with an id in episodes/<date>/posts.json
-is skipped, and YouTube's latest uploads are checked for today's title before uploading.
+is skipped, and each platform's latest posts are checked for today's post before posting.
 
 Environment: ENABLED_CHANNELS (comma list, default none), YOUTUBE_CLIENT_ID,
-YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN, YOUTUBE_API_KEY, GITHUB_REPOSITORY, GH_TOKEN.
+YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN, YOUTUBE_API_KEY, LINKEDIN_CLIENT_ID,
+LINKEDIN_CLIENT_SECRET, LINKEDIN_REFRESH_TOKEN, GITHUB_REPOSITORY, GH_TOKEN.
 Usage: python tools/distribute.py [--dry-run]
 """
 import json
@@ -13,6 +14,7 @@ import os
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -22,6 +24,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ISTANBUL = timezone(timedelta(hours=3))  # no DST; zoneinfo needs tzdata on some runners
 YOUTUBE_CHANNEL_ID = "UC2XMdwm1ir56RYxp6kAdtTA"
+LINKEDIN_ORG = "urn:li:organization:145420215"  # the HAL'imiz Ne Olacak? page
+# LinkedIn sunsets each version about a year after release; Renovate does not bump it (ADR 0001).
+LINKEDIN_VERSION = "202611"
+LINKEDIN_API = "https://api.linkedin.com/rest"
+# Little Text Format reserved characters (LinkedIn Posts API). "#" is left as is: a plain #tag
+# becomes a hashtag, which is what the texts mean.
+LITTLE_TEXT_RESERVED = '\\|{}@[]()<>*_~"'
 ORDER = ("youtube", "linkedin")
 ASSETS = ("audiogram.mp4", "quote.png")
 
@@ -46,10 +55,12 @@ def error_detail(exc):
         body = json.loads(exc.read() or b"{}")
     except (ValueError, OSError):
         body = {}
-    err = body.get("error") if isinstance(body, dict) else None
-    if not isinstance(err, dict):  # e.g. Google's token endpoint: {"error": "invalid_grant"}
-        err = {}
-    for key in ("code", "error_subcode", "type"):
+    if not isinstance(body, dict):
+        body = {}
+    # Graph nests the fields under "error"; LinkedIn puts them at the top level. Google's token
+    # endpoint answers {"error": "invalid_grant"}, which yields no fields.
+    err = body["error"] if isinstance(body.get("error"), dict) else body
+    for key in ("code", "error_subcode", "type", "serviceErrorCode"):
         value = err.get(key)
         if isinstance(value, int) or (isinstance(value, str) and value.isidentifier()):
             parts.append(f"{key}={value}")
@@ -136,6 +147,13 @@ def youtube_upload(token, social, video):
     return json.loads(data)["id"]
 
 
+def download_asset(date, name):
+    with tempfile.TemporaryDirectory() as tmp:
+        subprocess.run(["gh", "release", "download", date, "-p", name, "-D", tmp,
+                        "--repo", os.environ["GITHUB_REPOSITORY"]], check=True)
+        return (Path(tmp) / name).read_bytes()
+
+
 def post_youtube(root, date, social, dry_run):
     title = social["title"]
     existing = youtube_already_posted(title)
@@ -144,14 +162,113 @@ def post_youtube(root, date, social, dry_run):
     if dry_run:
         print(f"dry-run: would upload youtube Short '{title}'")
         return None
-    with tempfile.TemporaryDirectory() as tmp:
-        subprocess.run(["gh", "release", "download", date, "-p", "audiogram.mp4", "-D", tmp,
-                        "--repo", os.environ["GITHUB_REPOSITORY"]], check=True)
-        video = (Path(tmp) / "audiogram.mp4").read_bytes()
-    return youtube_upload(youtube_token(), social, video)
+    return youtube_upload(youtube_token(), social, download_asset(date, "audiogram.mp4"))
 
 
-POSTERS = {"youtube": (post_youtube, lambda vid: f"https://youtube.com/shorts/{vid}")}
+def episode_url(date):
+    return f"https://halimiz.derinbay.com/bolum/{date}/"
+
+
+def little_text(text):
+    """Escape text for a LinkedIn commentary, which is parsed as Little Text Format."""
+    return "".join("\\" + c if c in LITTLE_TEXT_RESERVED else c for c in text)
+
+
+def linkedin_token():
+    body = urllib.parse.urlencode({
+        "grant_type": "refresh_token",
+        "refresh_token": os.environ["LINKEDIN_REFRESH_TOKEN"],
+        "client_id": os.environ["LINKEDIN_CLIENT_ID"],
+        "client_secret": os.environ["LINKEDIN_CLIENT_SECRET"]}).encode()
+    _, _, data = request(urllib.request.Request(
+        "https://www.linkedin.com/oauth/v2/accessToken", data=body,
+        headers={"Content-Type": "application/x-www-form-urlencoded"}), 60)
+    return json.loads(data)["access_token"]
+
+
+def linkedin_headers(token, **extra):
+    return {"Authorization": f"Bearer {token}", "Linkedin-Version": LINKEDIN_VERSION,
+            "X-Restli-Protocol-Version": "2.0.0", **extra}
+
+
+def linkedin_already_posted(token, url):
+    """Return the post URN when one of the page's latest posts links today's episode page."""
+    query = urllib.parse.urlencode({"q": "author", "author": LINKEDIN_ORG, "count": 10,
+                                    "sortBy": "CREATED"})
+    _, _, data = request(urllib.request.Request(
+        f"{LINKEDIN_API}/posts?{query}",
+        headers=linkedin_headers(token, **{"X-RestLi-Method": "FINDER"})), 60)
+    return find_linkedin_post(json.loads(data).get("elements", []), url)
+
+
+def find_linkedin_post(elements, url):
+    for post in elements:
+        article = (post.get("content") or {}).get("article") or {}
+        if article.get("source") == url or url in post.get("commentary", "").replace("\\", ""):
+            return post["id"]
+    return None
+
+
+def linkedin_upload_image(token, png, wait=2, tries=30, sleep=time.sleep):
+    """Upload the card image for the page and return its URN once LinkedIn marks it AVAILABLE."""
+    body = json.dumps({"initializeUploadRequest": {"owner": LINKEDIN_ORG}}).encode()
+    _, _, data = request(urllib.request.Request(
+        f"{LINKEDIN_API}/images?action=initializeUpload", data=body, method="POST",
+        headers=linkedin_headers(token, **{"Content-Type": "application/json"})), 60)
+    value = json.loads(data)["value"]
+    request(urllib.request.Request(value["uploadUrl"], data=png, method="PUT",
+                                   headers={"Authorization": f"Bearer {token}"}), 120)
+    urn = value["image"]
+    for _ in range(tries):
+        _, _, data = request(urllib.request.Request(
+            f"{LINKEDIN_API}/images/{urllib.parse.quote(urn, safe='')}",
+            headers=linkedin_headers(token)), 60)
+        status = json.loads(data).get("status")
+        if status == "AVAILABLE":
+            return urn
+        if status == "PROCESSING_FAILED":
+            raise RuntimeError("linkedin image processing failed")
+        sleep(wait)
+    raise RuntimeError("linkedin image not available in time")
+
+
+def linkedin_post_body(social, url, image):
+    return {
+        "author": LINKEDIN_ORG,
+        "commentary": little_text(social["text"]),
+        "visibility": "PUBLIC",
+        "distribution": {"feedDistribution": "MAIN_FEED", "targetEntities": [],
+                         "thirdPartyDistributionChannels": []},
+        # The Posts API does not scrape links: the episode page card is set explicitly.
+        "content": {"article": {"source": url, "thumbnail": image, "title": social["title"],
+                                "description": social["description"]}},
+        "lifecycleState": "PUBLISHED",
+        "isReshareDisabledByAuthor": False}
+
+
+def linkedin_create_post(token, social, url, image):
+    body = json.dumps(linkedin_post_body(social, url, image)).encode()
+    _, headers, _ = request(urllib.request.Request(
+        f"{LINKEDIN_API}/posts", data=body, method="POST",
+        headers=linkedin_headers(token, **{"Content-Type": "application/json"})), 60)
+    return headers["x-restli-id"]
+
+
+def post_linkedin(root, date, social, dry_run):
+    token = linkedin_token()
+    url = episode_url(date)
+    existing = linkedin_already_posted(token, url)
+    if existing:
+        return existing
+    if dry_run:
+        print(f"dry-run: would post linkedin page post for {url}")
+        return None
+    image = linkedin_upload_image(token, download_asset(date, "quote.png"))
+    return linkedin_create_post(token, social, url, image)
+
+
+POSTERS = {"youtube": (post_youtube, lambda vid: f"https://youtube.com/shorts/{vid}"),
+           "linkedin": (post_linkedin, lambda urn: f"https://www.linkedin.com/feed/update/{urn}/")}
 
 
 def commit_posts(root, date):

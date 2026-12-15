@@ -179,5 +179,91 @@ class YouTube(unittest.TestCase):
         self.assertIsNone(distribute.find_upload(items, "Başka"))
 
 
+LINKEDIN = {"text": "Haber (önemli) #yapayzeka\n🎧 https://halimiz.derinbay.com/bolum/2026-12-02/",
+            "title": "Başlık", "description": "Açıklama"}
+URL = "https://halimiz.derinbay.com/bolum/2026-12-02/"
+
+
+class LinkedIn(unittest.TestCase):
+    def test_little_text_escapes_reserved_but_keeps_hashtags(self):
+        self.assertEqual(distribute.little_text('a (b) [c] @d *e_ ~f| {g} <h> "i" \\ #tag'),
+                         'a \\(b\\) \\[c\\] \\@d \\*e\\_ \\~f\\| \\{g\\} \\<h\\> '
+                         '\\"i\\" \\\\ #tag')
+
+    def test_post_body_is_org_article_with_card_image(self):
+        body = distribute.linkedin_post_body(LINKEDIN, URL, "urn:li:image:I")
+        self.assertEqual(body["author"], "urn:li:organization:145420215")
+        self.assertEqual(body["visibility"], "PUBLIC")
+        self.assertEqual(body["lifecycleState"], "PUBLISHED")
+        self.assertEqual(body["content"]["article"],
+                         {"source": URL, "thumbnail": "urn:li:image:I", "title": "Başlık",
+                          "description": "Açıklama"})
+        self.assertIn("Haber \\(önemli\\) #yapayzeka", body["commentary"])
+
+    def test_find_post_by_article_source_or_link_in_text(self):
+        by_card = [{"id": "urn:li:share:1", "commentary": "x",
+                    "content": {"article": {"source": URL}}}]
+        by_text = [{"id": "urn:li:share:2", "commentary": "a \\(b\\) " + URL}]
+        other = [{"id": "urn:li:share:3", "commentary": "https://halimiz.derinbay.com/bolum/2026-12-01/"}]
+        self.assertEqual(distribute.find_linkedin_post(by_card, URL), "urn:li:share:1")
+        self.assertEqual(distribute.find_linkedin_post(by_text, URL), "urn:li:share:2")
+        self.assertIsNone(distribute.find_linkedin_post(other, URL))
+
+    def test_upload_waits_for_available_image(self):
+        calls, states = [], iter(["PROCESSING", "AVAILABLE"])
+
+        def fake(req, timeout=300):
+            calls.append(req)
+            if "initializeUpload" in req.full_url:
+                return 200, {}, json.dumps({"value": {"uploadUrl": "https://up.example/x",
+                                                      "image": "urn:li:image:I"}}).encode()
+            if req.get_method() == "PUT":
+                return 201, {}, b""
+            return 200, {}, json.dumps({"status": next(states)}).encode()
+
+        with mock.patch.object(distribute, "request", fake):
+            urn = distribute.linkedin_upload_image("tok", b"png", sleep=lambda s: None)
+        self.assertEqual(urn, "urn:li:image:I")
+        init = json.loads(calls[0].data)
+        self.assertEqual(init["initializeUploadRequest"]["owner"], "urn:li:organization:145420215")
+        self.assertEqual(calls[0].get_header("Linkedin-version"), distribute.LINKEDIN_VERSION)
+        self.assertEqual(calls[1].data, b"png")
+        self.assertTrue(calls[2].full_url.endswith("/images/urn%3Ali%3Aimage%3AI"))
+        self.assertEqual(len(calls), 4)
+
+    def test_create_post_returns_restli_id(self):
+        sent = []
+
+        def fake(req, timeout=300):
+            sent.append(req)
+            return 201, {"x-restli-id": "urn:li:share:9"}, b""
+
+        with mock.patch.object(distribute, "request", fake):
+            urn = distribute.linkedin_create_post("tok", LINKEDIN, URL, "urn:li:image:I")
+        self.assertEqual(urn, "urn:li:share:9")
+        self.assertEqual(sent[0].full_url, "https://api.linkedin.com/rest/posts")
+
+    def test_already_posted_skips_upload(self):
+        with mock.patch.object(distribute, "linkedin_token", return_value="tok"), \
+                mock.patch.object(distribute, "linkedin_already_posted", return_value="urn:li:share:1"), \
+                mock.patch.object(distribute, "download_asset") as dl:
+            self.assertEqual(distribute.post_linkedin(None, "2026-12-02", LINKEDIN, False),
+                             "urn:li:share:1")
+            dl.assert_not_called()
+
+    def test_post_url(self):
+        self.assertEqual(distribute.POSTERS["linkedin"][1]("urn:li:share:9"),
+                         "https://www.linkedin.com/feed/update/urn:li:share:9/")
+
+    def test_linkedin_error_reports_codes_not_message(self):
+        import io
+        import urllib.error
+        body = json.dumps({"status": 403, "serviceErrorCode": 100, "code": "ACCESS_DENIED",
+                           "message": "token abc"}).encode()
+        err = urllib.error.HTTPError("https://x", 403, "Forbidden", {}, io.BytesIO(body))
+        self.assertEqual(distribute.error_detail(err),
+                         "HTTPError 403 code=ACCESS_DENIED serviceErrorCode=100")
+
+
 if __name__ == "__main__":
     unittest.main()
