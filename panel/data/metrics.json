@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:15:00+03:00",
+  "updated": "2026-12-15T23:12:03+03:00",
   "goal": {
     "daily_downloads": 300,
     "regular_listeners": 500,
@@ -231,6 +231,16 @@
       },
       "site_visits": null,
       "youtube_views": null
+    },
+    {
+      "date": "2026-12-15",
+      "downloads": null,
+      "by_app": {
+        "GitHub (ham)": 940,
+        "OP3 (son veri 12 Ara: son 7 gün 12, son 30 gün 85; Apple Podcasts %90, LinkedIn %10)": 85
+      },
+      "site_visits": null,
+      "youtube_views": 0
     }
   ],
   "followers": [
@@ -447,11 +457,11 @@
     },
     {
       "date": "2026-12-15",
-      "spotify": null,
+      "spotify": 6,
       "apple": null,
       "youtube": 12,
-      "linkedin": null,
-      "x": null
+      "linkedin": 0,
+      "x": 0
     }
   ],
   "episodes": [
@@ -649,7 +659,7 @@
       "title": "5 Aralık: Cognition'ın 78 milyar $ değerlemesi, Nvidia'nın iç kontrol zafiyeti, MiniMax M4",
       "downloads_7d": 17,
       "youtube_views": 27,
-      "shorts_views": 16
+      "shorts_views": 17
     },
     {
       "date": "2026-12-06",
@@ -662,8 +672,43 @@
       "date": "2026-12-07",
       "title": "7 Aralık: NSA'ya şifreleme bulguları, Artex saldırıları, P-256'nın sonu",
       "downloads_7d": 19,
-      "youtube_views": 0,
+      "youtube_views": 2,
+      "shorts_views": 3
+    },
+    {
+      "date": "2026-12-08",
+      "title": "8 Aralık: Şifreleme açığı ve NSA, ortak ajan standardı çağrısı, LG Energy saldırısı",
+      "downloads_7d": 5,
+      "youtube_views": 3,
       "shorts_views": 1
+    },
+    {
+      "date": "2026-12-12",
+      "title": "12 Aralık: OpenAI'ın GPT-6.3 Astra'sı, Anthropic'in risk derecesi, Time'ın Amodei seçimi",
+      "downloads_7d": null,
+      "youtube_views": 0,
+      "shorts_views": null
+    },
+    {
+      "date": "2026-12-13",
+      "title": "13 Aralık: OpenAI'ın kaçırdığı gelir hedefleri, Anthropic'in 2028 uyarısı, İngiltere AISI kılavuzu",
+      "downloads_7d": null,
+      "youtube_views": 3,
+      "shorts_views": null
+    },
+    {
+      "date": "2026-12-14",
+      "title": "14 Aralık: OpenAI'ın Riemann ispatı iddiası, Trump'ın siber güvenlik muhtırası, G20 öncesi Miami",
+      "downloads_7d": null,
+      "youtube_views": 1,
+      "shorts_views": null
+    },
+    {
+      "date": "2026-12-15",
+      "title": "15 Aralık: OpenAI'ın Skydive'ı, Google'ın ücretsiz Gemini ajanı, G20'nin yapay zekâ çağrısı",
+      "downloads_7d": null,
+      "youtube_views": 0,
+      "shorts_views": null
     }
   ],
   "ads": [],
@@ -671,44 +716,44 @@
     {
       "name": "Yayın ajanı",
       "schedule": "Her gün 06:52",
-      "last_run": "2026-12-07T06:54:17+03:00",
-      "status": "ok",
-      "note": "7 Aralık bölümü feed.xml'de (06:54) ve release'te; 6 Aralık bölümü de geç (07 Ara 06:57) yayımlanmış."
+      "last_run": "2026-12-15T20:14:07+03:00",
+      "status": "warn",
+      "note": "15 Aralık bölümü feed.xml'de ama 20:14'te (geç); 9-11 Aralık'ta bölüm yok, 13-14 Aralık release'leri bugün 20:18 civarı yüklenmiş."
     },
     {
       "name": "Transkript + görseller (Actions)",
       "schedule": "Yayından sonra",
-      "last_run": "2026-12-07T07:00:00+03:00",
-      "status": "ok",
-      "note": "7 Aralık transcript.json depoda, release'te audiogram.mp4 ve quote.png var."
+      "last_run": "2026-12-15T20:15:00+03:00",
+      "status": "warn",
+      "note": "15 Aralık transcript.json ve release'te audiogram.mp4 + quote.png var; 13 Aralık release'inde yalnızca mp3 (audiogram/quote yok)."
     },
     {
       "name": "İçerik ajanı",
       "schedule": "Her gün 07:36",
-      "last_run": "2026-12-07T07:36:00+03:00",
-      "status": "ok",
-      "note": "Onay kuyruğunda 7 Aralık X thread ve X akşam maddeleri var."
+      "last_run": "2026-12-08T07:36:00+03:00",
+      "status": "bad",
+      "note": "Onay kuyruğu dokümanında 'Bugün' boş; son madde 8 Aralık, 9-15 Aralık için gönderi üretilmemiş."
     },
     {
       "name": "Dağıtım sabah (LinkedIn + X)",
       "schedule": "Her gün 08:41",
-      "last_run": "2026-12-07T08:41:00+03:00",
-      "status": "warn",
-      "note": "LinkedIn paylaşıldı; X thread ve X akşam X güvenlik kontrolüne takılıp yayımlanamadı."
+      "last_run": "2026-12-08T08:41:00+03:00",
+      "status": "bad",
+      "note": "Arşivde son kayıt 8 Aralık; bugün LinkedIn/X paylaşımı yok (X'te son gönderi 8 Aralık)."
     },
     {
       "name": "Dağıtım öğlen (Shorts + Reels)",
       "schedule": "Her gün 12:37",
-      "last_run": "2026-12-07T12:37:00+03:00",
-      "status": "warn",
-      "note": "YouTube'da 7 Aralık Shorts'u var (1 izlenme) ama arşivde 7 Aralık Shorts/Reels linki yok."
+      "last_run": "2026-12-08T12:37:00+03:00",
+      "status": "bad",
+      "note": "Arşivde bugünün linki yok; YouTube'da son Short 8 Aralık, 9-15 Aralık Shorts yok."
     },
     {
       "name": "Ölçüm ajanı",
       "schedule": "Her gün 23:07",
-      "last_run": "2026-12-07T23:15:00+03:00",
+      "last_run": "2026-12-15T23:12:03+03:00",
       "status": "warn",
-      "note": "Alındı: GitHub, OP3 (son veri 5 Ara), Spotify, LinkedIn, X, YouTube Studio. Boş: Cloudflare ve Apple Podcasts Connect (giriş istiyor), reklamlar (kampanya yok), YouTube abone (iş akışı yazar)."
+      "note": "Alındı: GitHub, OP3 (son veri 12 Ara), Spotify 6, LinkedIn 0, X 0, YouTube Studio. Boş: Cloudflare ve Apple Podcasts Connect (giriş istiyor), reklamlar (kampanya yok), YouTube abone (iş akışı yazar), günlük indirme (OP3 12 Ara'dan sonrası yok, dünkü kayıt yok)."
     },
     {
       "name": "Haftalık rapor + reklam önerisi",
