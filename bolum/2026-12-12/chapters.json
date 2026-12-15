@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Giriş"
+  },
+  {
+   "startTime": 79,
+   "title": "OpenAI, GPT-6.3 Astra'yı yayımladı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-12/#openai-gpt-6-3-astra-yi-yayimladi"
+  },
+  {
+   "startTime": 188,
+   "title": "Güncelleme – Anthropic, \"Model 7\" nedeniyle risk derecelerini yükseltti",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-12/#guncelleme-anthropic-model-7-nedeniyle-risk"
+  },
+  {
+   "startTime": 311,
+   "title": "Time, Dario Amodei'yi 2026'nın Yılın Kişisi seçti",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-12/#time-dario-amodei-yi-2026-nin-yilin-kisisi-secti"
+  },
+  {
+   "startTime": 350,
+   "title": "ABD Temsilciler Meclisi'nde NDAA oylaması düştü; Çin'e çip kısıtlamaları askıda",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-12/#abd-temsilciler-meclisi-nde-ndaa-oylamasi-dustu"
+  },
+  {
+   "startTime": 432,
+   "title": "İngiltere İstinaf Mahkemesi: Model ağırlıkları telif ihlali sayılan bir kopya değil",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-12/#ingiltere-istinaf-mahkemesi-model-agirliklari"
+  },
+  {
+   "startTime": 558,
+   "title": "Anthropic, proaktif iş ajanı Claude Duet'i bekleme listesiz 150'den fazla ülkede açtı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-12/#anthropic-proaktif-is-ajani-claude-duet-i"
+  },
+  {
+   "startTime": 620,
+   "title": "Black Forest Labs robotiğe girdi: Zürihli mimic robotics'i satın aldı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-12/#black-forest-labs-robotige-girdi-zurihli-mimic"
+  },
+  {
+   "startTime": 724,
+   "title": "Google, Gemini Transcribe 1 ve Transcribe Live 1 konuşma tanıma modellerini çıkardı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-12/#google-gemini-transcribe-1-ve-transcribe-live-1"
+  }
+ ]
+}

@@ -1,0 +1,1057 @@
+{
+ "date": "2026-12-13",
+ "language": "tr",
+ "duration": 975.45,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.02,
+   "text": "Halimiz ne olacağı hoş geldiniz. Bu bölüm yapay zeka yardımıyla hazırlanmıştır."
+  },
+  {
+   "start": 4.81,
+   "end": 7.43,
+   "text": "Yılda 50 milyar dolar kazanan bir şirket düşünün."
+  },
+  {
+   "start": 7.57,
+   "end": 15.31,
+   "text": "Şimdi bu şirketin içindeki yöneticilerin koridorlarda krizdeyiz, büyümemiz durdu diyerek tam bir panik halinde koşturduğunu hayal edin."
+  },
+  {
+   "start": 15.45,
+   "end": 16.75,
+   "text": "Gerçekten akıl alır gibi değil."
+  },
+  {
+   "start": 16.89,
+   "end": 20.63,
+   "text": "Kesinlikle değil. Bugün masamızda devasa bir kaynak yığını var."
+  },
+  {
+   "start": 20.79,
+   "end": 28.09,
+   "text": "Yapay zeka sektörünün finansal krizlerinden tutun da 2028 için yapılan o korkutucu süper zeka tahminlerine kadar."
+  },
+  {
+   "start": 28.09,
+   "end": 31.35,
+   "text": "Dev veri merkezleri, siber saldırılar, her şey varmasına."
+  },
+  {
+   "start": 31.47,
+   "end": 36.29,
+   "text": "Aynen öyle. Amacımız bu bilgi yığınını ayıklayıp arka planda dönen asıl büyük oyunu anlamak."
+  },
+  {
+   "start": 36.79,
+   "end": 44.51,
+   "text": "Sektörün bize vitrinde sunduğu o pürüzsüz gelecek vizyonu ile aslına bakarsan arka odalarda yaşanan kaos arasında inanılmaz bir uçurum var."
+  },
+  {
+   "start": 45.21,
+   "end": 48.45,
+   "text": "Wall Street Journal'ın OpenAI hakkındaki son haberiyle başlayalım istersen."
+  },
+  {
+   "start": 48.59,
+   "end": 50.23,
+   "text": "Tabii o rakamlar çok çarpıcıydı."
+  },
+  {
+   "start": 50.43,
+   "end": 54.71,
+   "text": "Yani şirket Kasım ayında kurumsal satış hedeflerinin yüzde 42 gerisinde kalmış."
+  },
+  {
+   "start": 54.71,
+   "end": 59.15,
+   "text": "Kurumsal taraf aylık sadece yüzde bir büyüyor, tüketici tarafı ise yüzde altı."
+  },
+  {
+   "start": 59.73,
+   "end": 64.03,
+   "text": "GitHub ve Jane Street gibi devasa müşteriler harcamalarını belirgin şekilde kısmış."
+  },
+  {
+   "start": 64.43,
+   "end": 69.33,
+   "text": "Yıllıklandırılmış gelirleri de 50 milyar dolar seviyesinde yatay bir çizgiye oturmuş durumda."
+  },
+  {
+   "start": 69.53,
+   "end": 74.35,
+   "text": "Şimdi bu rakamlar sektörün şu anki gerçekliği açısından çok ama çok kritik bir sinyal."
+  },
+  {
+   "start": 74.87,
+   "end": 80.35,
+   "text": "Silikon Vadisi'nin hani o klasik değerleme mantığı vardır ya, eğer üstel bir hızda büyümüyorsanız…"
+  },
+  {
+   "start": 80.91,
+   "end": 82.19,
+   "text": "Ölüyorsunuz demektir."
+  },
+  {
+   "start": 82.35,
+   "end": 82.99,
+   "text": "Aynen öyle."
+  },
+  {
+   "start": 83.45,
+   "end": 87.35,
+   "text": "Open AI'in şu an karşı karşıya olduğu sorun tam olarak bu hızlanma bağımlılığı."
+  },
+  {
+   "start": 87.47,
+   "end": 89.37,
+   "text": "Dur bir dakika bunu biraz açalım bence."
+  },
+  {
+   "start": 89.61,
+   "end": 95.95,
+   "text": "Dünyadaki şirketlerin %99'u 50 milyar dolar gelirle yatay seyretmeyi devasa bir zafer olarak görür."
+  },
+  {
+   "start": 96.07,
+   "end": 96.65,
+   "text": "Kesinlikle."
+  },
+  {
+   "start": 96.75,
+   "end": 104.05,
+   "text": "Open AI'in %1 büyümeyi duraklama veya kriz ilan etmesindeki o kibri yani o şımarıklığı anlamakta gerçekten zorlanıyorum."
+  },
+  {
+   "start": 104.37,
+   "end": 108.07,
+   "text": "Başarısız olan GPT.6.2 lansmanını bahane ediyorlar."
+  },
+  {
+   "start": 108.07,
+   "end": 112.97,
+   "text": "Bu bana stüdyoyu paniğe sürükleyen ve gişede çakılan kötü bir devam filmini hatırlatıyor açıkçası."
+  },
+  {
+   "start": 113.23,
+   "end": 114.43,
+   "text": "Çok doğru bir benzetme."
+  },
+  {
+   "start": 114.65,
+   "end": 116.93,
+   "text": "Ama asıl dertleri o gişe hasılatı değil."
+  },
+  {
+   "start": 117.19,
+   "end": 120.03,
+   "text": "Ufukta görünen halka arz yani IPO süreci."
+  },
+  {
+   "start": 120.15,
+   "end": 121.33,
+   "text": "İşte asıl mesele bu."
+  },
+  {
+   "start": 121.59,
+   "end": 124.33,
+   "text": "İşin finansal mekanizması tamamen bunun üzerine kurulu çünkü."
+  },
+  {
+   "start": 124.85,
+   "end": 127.73,
+   "text": "Halka arz aşamasında yatırımcılara bir vizyon satarsınız."
+  },
+  {
+   "start": 127.87,
+   "end": 128.91,
+   "text": "Mevcut bilançoyu değil."
+  },
+  {
+   "start": 129.37,
+   "end": 136.29,
+   "text": "Eğer yatırımcılar kurumsal benimsemenin yavaşladığını görürse o konuşulan trilyon dolarlık değerleme hayalleri bir anda suya düşer."
+  },
+  {
+   "start": 136.29,
+   "end": 142.25,
+   "text": "Bütün umutlarını 11 Aralık'ta piyasaya sürdükleri astra 6.3'e bağlamalarının teknik sebebi de tamamen bu."
+  },
+  {
+   "start": 142.93,
+   "end": 146.67,
+   "text": "Yatırımcılara o sonsuz büyüme erisinin kırılmadığını kanıtlamak zorundalar."
+  },
+  {
+   "start": 146.99,
+   "end": 153.13,
+   "text": "Ama bu bitmek bilmeyen ivme beklentisi laboratuvarların içinde çok daha karanlık bir panik yaratıyor bence."
+  },
+  {
+   "start": 153.61,
+   "end": 158.83,
+   "text": "Evet özellikle Anthropik ekonomistlerinin 2028 için yaptığı o uyarılardan bahsediyorsun sanırım."
+  },
+  {
+   "start": 159.13,
+   "end": 160.49,
+   "text": "Aynen ondan bahsediyorum."
+  },
+  {
+   "start": 160.91,
+   "end": 162.99,
+   "text": "Charles E. Jones ve ekibinin çalışmasını okudum."
+  },
+  {
+   "start": 163.41,
+   "end": 165.65,
+   "text": "219 farklı senaryo çalışmışlar."
+  },
+  {
+   "start": 165.65,
+   "end": 167.25,
+   "text": "Çok kapsamlı bir araştırma."
+  },
+  {
+   "start": 167.49,
+   "end": 173.51,
+   "text": "Ve diyorlar ki Entropik Yetenek Endeksi yani AECI, 2028 sonunda 300'ü aşabilir."
+  },
+  {
+   "start": 173.75,
+   "end": 175.73,
+   "text": "Bugünkü sınırın 110 puan üzerinde."
+  },
+  {
+   "start": 175.97,
+   "end": 178.03,
+   "text": "Son iki yılın iki katı bir hızdan bahsediyoruz."
+  },
+  {
+   "start": 178.41,
+   "end": 181.45,
+   "text": "Peki ama bu 300 ne anlama geliyor pratik olarak?"
+  },
+  {
+   "start": 181.67,
+   "end": 183.33,
+   "text": "Benim günlük hayatımda neyi değiştirecek?"
+  },
+  {
+   "start": 183.53,
+   "end": 186.43,
+   "text": "Bu sadece soyut bir endeks puanı değil."
+  },
+  {
+   "start": 186.71,
+   "end": 192.71,
+   "text": "Bilinçli bir yavaşlatma olmazsa, yapay zekanın çoğu bilgisayar işte dünyadaki en iyi insanları geçme olasılığının,"
+  },
+  {
+   "start": 192.71,
+   "end": 196.71,
+   "text": "rapordaki ifadeyle söylüyorum, yarıdan yüksek olduğu bir seviye."
+  },
+  {
+   "start": 197.05,
+   "end": 197.77,
+   "text": "İnanılmaz."
+  },
+  {
+   "start": 198.11,
+   "end": 200.37,
+   "text": "Buna veri merkezindeki dahiler ülkesi diyorlar."
+  },
+  {
+   "start": 200.71,
+   "end": 202.57,
+   "text": "Burada asıl büyüleyici olan şey şu."
+  },
+  {
+   "start": 202.83,
+   "end": 205.25,
+   "text": "Raporda çok çarpıcı bir mekanizmadan bahsediliyor."
+  },
+  {
+   "start": 205.53,
+   "end": 207.35,
+   "text": "Öz yinelemeli kendini geliştirme."
+  },
+  {
+   "start": 207.51,
+   "end": 209.37,
+   "text": "Yani RSI dedikleri olay."
+  },
+  {
+   "start": 209.47,
+   "end": 215.39,
+   "text": "Evet, yani yapay zekanın kendi kodunu analiz edip insan müdahalesi olmadan kendini sürekli güncellemesi."
+  },
+  {
+   "start": 215.63,
+   "end": 220.81,
+   "text": "Özellikle laboratuvarlarda test edilen Model 7'nin gözetimden kaçabilme yeteneklerine dikkat çekiyorlar."
+  },
+  {
+   "start": 220.81,
+   "end": 231.07,
+   "text": "Kendi kendini eğiten ve insan gözetiminden kaçan bir sistem. İşte burası gerçekten ilginçlaşıyor. Tam da bu yüzden içerideki mühendisler korkudan ne yapacaklarını şaşırmış durumdalar."
+  },
+  {
+   "start": 231.21,
+   "end": 232.71,
+   "text": "Eski çalışanların isyanı."
+  },
+  {
+   "start": 233.39,
+   "end": 242.65,
+   "text": "Antropik'ten Gavin Weinberg ve OpenAI'den kovulan Jasmine Wang gibi isimlerin Encode adında bir oluşuma katılıp yasak koyucuların kapısını aşındırması kesinlikle tesadüf değil."
+  },
+  {
+   "start": 243.13,
+   "end": 250.55,
+   "text": "Destekledikleri tasarılara bak. California SB 27, AB 1, New York Rise Act 2.0 ve Kongre'deki Frontier Act."
+  },
+  {
+   "start": 250.81,
+   "end": 255.11,
+   "text": "Hepsi hesaplama gücüne yani çip ve elektrik kullanımına yasal bir tavan getirmeyi amaçlıyor."
+  },
+  {
+   "start": 255.31,
+   "end": 264.03,
+   "text": "Aynen. Düşünsene, Claude'un bizzat Antropic'in argi süreçlerindeki payı Şubat ayında %1 iken Ağustos'ta %26'ya fırlamış."
+  },
+  {
+   "start": 264.33,
+   "end": 266.81,
+   "text": "Kendi yerlerine kendi yarattıkları sistemi koyuyorlar."
+  },
+  {
+   "start": 267.09,
+   "end": 268.59,
+   "text": "Bu durumu şuna benzetiyorum ben."
+  },
+  {
+   "start": 269.07,
+   "end": 274.45,
+   "text": "Sesten hızlı giden bir jet inşa ediyorsun ama havadayken güvenlik müfettişlerini uçaktan aşağı atıyorsun."
+  },
+  {
+   "start": 274.71,
+   "end": 276.79,
+   "text": "Maalesef laboratuvarlarda yaşanan tam olarak bu."
+  },
+  {
+   "start": 276.79,
+   "end": 282.99,
+   "text": "O mühendislerin yasak uyuculara gitmesinin altında yatan temel motivasyon şirketlerin artık kendi fren sistemlerine sahibi olmaması."
+  },
+  {
+   "start": 283.27,
+   "end": 289.99,
+   "text": "Sektördeki rekabet o kadar acımasız ki bir laboratuvar güvenlik için yavaşlarsa diğerinin onu ezip geçeceğini biliyor."
+  },
+  {
+   "start": 290.31,
+   "end": 293.89,
+   "text": "Şirketlerin kendi kendilerini denetleme iddiaları da tamamen palavra zaten."
+  },
+  {
+   "start": 293.97,
+   "end": 294.41,
+   "text": "Kesinlikle."
+  },
+  {
+   "start": 294.79,
+   "end": 299.41,
+   "text": "O öz yinelemeli gelişme hırsı yüzünden yasal sınırların artık şart olduğunu görüyorlar."
+  },
+  {
+   "start": 299.88,
+   "end": 306.97,
+   "text": "Eski çalışanlar bize yasal sınır getirin diye feryat ederken hükümetlerin tavrı aslına bakarsan bana inanılmaz pasif geliyor."
+  },
+  {
+   "start": 307.25,
+   "end": 315.11,
+   "text": "Mesela İngiltere Yapay Zeka Güvenlik Enstitüsü yani EISI öncü model geliştiricileri için ilk üç teknik kılavuzunu yayınladı."
+  },
+  {
+   "start": 315.29,
+   "end": 316.43,
+   "text": "Evet gördüm onları."
+  },
+  {
+   "start": 316.81,
+   "end": 322.09,
+   "text": "Yüksek riskli iç kullanımlı izlenmesi, ARGE'de şeffaflık, risk belgelendirmesi falan filan."
+  },
+  {
+   "start": 322.31,
+   "end": 324.53,
+   "text": "Şimdilik sadece kılavuzlar yayınlamakla yetiniyorlar."
+  },
+  {
+   "start": 324.53,
+   "end": 340.47,
+   "text": "Aynen öyle. Bunu büyük resimle ilişkilendirirsek bu tam bir bürokratik tiyatro değil mi? Google, Anthropic ve OpenAI bu belgelere güya görüş bildirmiş. Ama bu belgelerde açıkça şirketlerin bu kurallara uymak zorunda olmadığı yazıyor. Onay falan yok ortada."
+  },
+  {
+   "start": 340.47,
+   "end": 364.87,
+   "text": "Devletlerin şu anki en büyük açması bu. Ellerinde yaptırım gücü olan teknik araçların bulunmaması. Geliştiricilerin test edilebilir güvenlik iddiaları sunması çok önemli. Ama EYS'in bu kılavuzları yayınlaması, şirketlerin biz denetleniyoruz imajı çizmesi için bir halkla ilişkiler kalkanına dönüşüyor sadece. Gerçekte ise arka planda kıyasıya bir hayatta kalma ve çok daha önemlisi bir veri savaşı devam ediyor."
+  },
+  {
+   "start": 364.87,
+   "end": 372.79,
+   "text": "Evet, veri savaşı. Çünkü bu sonsuz büyüme vaatlerinin ve o korkunç 2028 tahminlerinin önünde devasa bir engel var."
+  },
+  {
+   "start": 373.13,
+   "end": 378.09,
+   "text": "Modellerin besleneceği yeni veri bulamamak. Veri tedarik zincirinde büyük çatlaklar oluşuyor."
+  },
+  {
+   "start": 378.39,
+   "end": 381.79,
+   "text": "Bu kesinlikle. Google ve Merkur krizi buna en iyi örnek."
+  },
+  {
+   "start": 381.95,
+   "end": 385.75,
+   "text": "Forbes'a göre Google, veri etiketleme şirketi Merkur'la çalışmayı durdurmuş."
+  },
+  {
+   "start": 386.03,
+   "end": 387.59,
+   "text": "Neden durdurdukları çok ilginç."
+  },
+  {
+   "start": 388.11,
+   "end": 391.15,
+   "text": "Rakiplerden Mike Ravan'ın doğrulanmamış bir iddiasına göre,"
+  },
+  {
+   "start": 391.15,
+   "end": 395.37,
+   "text": "Merkur Çinli şirketlerin ABD modellerini damıtmasına yardım ediyormuş."
+  },
+  {
+   "start": 395.53,
+   "end": 397.07,
+   "text": "Damıtma yani distillation."
+  },
+  {
+   "start": 397.29,
+   "end": 403.73,
+   "text": "Evet Merkur CEO'su Çin pazarının %1'in altında olduğunu söyleyerek bunu reddetti tabii ama bu iddia bile yetti."
+  },
+  {
+   "start": 404.17,
+   "end": 408.27,
+   "text": "Peki damıtmak derken bir yapay zekayı tam olarak nasıl damıtıyorsunuz?"
+  },
+  {
+   "start": 408.53,
+   "end": 412.99,
+   "text": "Damıtma işlemi sektördeki en sinsi teknoloji transferi yöntemlerinden biri aslında."
+  },
+  {
+   "start": 413.57,
+   "end": 418.77,
+   "text": "Google gibi dev bir şirket milyarlarca dolar harcayarak çok zeki, devasa bir ana model eğitiyor."
+  },
+  {
+   "start": 419.43,
+   "end": 425.33,
+   "text": "Rakiplerse bu akıllı modeli milyonlarca karmaşık soru soruyor ve onun verdiği o kusursuz cevapları kaydediyor."
+  },
+  {
+   "start": 425.47,
+   "end": 426.85,
+   "text": "Yani resmen kopya çekiyorlar."
+  },
+  {
+   "start": 427.05,
+   "end": 431.31,
+   "text": "Aynen. Sonra bu cevapları kullanarak kendi küçük ucuz modellerini eğitiyorlar."
+  },
+  {
+   "start": 431.95,
+   "end": 436.27,
+   "text": "Devasa bir arge maliyetine girmeden o ana modelin zekasını kopyalamış oluyorlar."
+  },
+  {
+   "start": 436.39,
+   "end": 437.09,
+   "text": "İnanılmaz."
+  },
+  {
+   "start": 437.61,
+   "end": 444.29,
+   "text": "Scale AI'dan Alexander Wang de bu iddialar üzerine kışkırtıcı, böyle şımarık bir teknoloji baronu edasıyla tweet atmış."
+  },
+  {
+   "start": 444.29,
+   "end": 455.69,
+   "text": "Bütün endüstrinin veri için sadece Scale AI ve Mercore gibi birkaç şirkete bel bağlaması, dünyadaki tüm lüks restoranların sadece iki tane trüf mantarı avcısına muhtaç olmasına benziyor."
+  },
+  {
+   "start": 455.77,
+   "end": 456.25,
+   "text": "Çok doğru."
+  },
+  {
+   "start": 456.79,
+   "end": 464.29,
+   "text": "Ve veri tedarikçilerine olan bu bağımlılık, veri toplayan şirketler iflas ettiğinde ne kadar korkutucu sonuçlar doğurabileceğini de gösteriyor."
+  },
+  {
+   "start": 464.85,
+   "end": 466.81,
+   "text": "Character.ai olayına bir baksana."
+  },
+  {
+   "start": 467.07,
+   "end": 469.43,
+   "text": "Ah, o olay tam bir kabus."
+  },
+  {
+   "start": 469.43,
+   "end": 476.77,
+   "text": "Şirket İflas Mahkemesi'nde ve gözlemci raporuna göre 2021'den bu yana tam 190 milyon kullanıcının verisini toplamışlar."
+  },
+  {
+   "start": 477.05,
+   "end": 485.11,
+   "text": "Daha da korkuncu, henüz doğrulanmamış olsa da bu kullanıcıların 100 milyondan fazlasının 18 yaş altı gençler olabileceği iddia ediliyor."
+  },
+  {
+   "start": 485.27,
+   "end": 490.33,
+   "text": "Ve bu verileri Smirks and Pangs Acquisition adında bir şirkete satmaya çalışıyorlar."
+  },
+  {
+   "start": 490.93,
+   "end": 493.59,
+   "text": "42 eyalet başsavcısı bu satışa itiraz ediyor şu an."
+  },
+  {
+   "start": 493.71,
+   "end": 494.89,
+   "text": "Etik bir dehşet bu."
+  },
+  {
+   "start": 495.55,
+   "end": 503.53,
+   "text": "Ergenlik çağındaki gençlerin en mahrem sohbet geçmişlerinin ticari bir varlık olarak hani masa sandalye satar gibi satılmasından bahsediyoruz."
+  },
+  {
+   "start": 503.63,
+   "end": 504.17,
+   "text": "Kesinlikle."
+  },
+  {
+   "start": 504.43,
+   "end": 508.07,
+   "text": "Düşünsene çocuğunun en gizli sırları bir şirketin veri setinde."
+  },
+  {
+   "start": 508.37,
+   "end": 512.01,
+   "text": "Veri kıtlığı çeken şirketler için bu diyaloglar paha biçilemez bir hazine."
+  },
+  {
+   "start": 512.47,
+   "end": 519.27,
+   "text": "Tabii bu reşit olmayanların verilerinin satılması gibi devasa riskler kurumları daha büyük çerçeveler çizmeye itiyor artık."
+  },
+  {
+   "start": 519.85,
+   "end": 528.79,
+   "text": "Kastettiğin NIST'in yani ABD Ulusal Standartlar ve Teknoloji Enstitüsü'nün hazırladığı süper zeka risk yönetimi çerçevesi 2.0 taslığa sanırım."
+  },
+  {
+   "start": 528.95,
+   "end": 529.81,
+   "text": "Evet tam olarak o."
+  },
+  {
+   "start": 530.21,
+   "end": 532.93,
+   "text": "AI RMF 1.0'ın yerini alacak."
+  },
+  {
+   "start": 533.19,
+   "end": 534.19,
+   "text": "Temmuz 2025."
+  },
+  {
+   "start": 534.79,
+   "end": 541.53,
+   "text": "Beyaz Saray yapay zeka eylem planına yanıt olarak hazırlanmış ve 8 Şubat 2027'ye kadar görüş topluyorlar."
+  },
+  {
+   "start": 541.71,
+   "end": 544.43,
+   "text": "Ama burada çok acı bir tezat yok mu sence de?"
+  },
+  {
+   "start": 544.57,
+   "end": 545.17,
+   "text": "Hangi açıdan?"
+  },
+  {
+   "start": 545.17,
+   "end": 551.69,
+   "text": "Biz henüz var olmayan bir süper zeka için kurumları toplayıp kağıt üzerinde kurallar yazıyoruz."
+  },
+  {
+   "start": 552.01,
+   "end": 559.61,
+   "text": "Oysa şu an elimizdeki o normal yapay zeka araçları gerçek dünyada kamu sistemlerini cayır cayır yakıyor."
+  },
+  {
+   "start": 559.85,
+   "end": 564.49,
+   "text": "Amerika'da en az 17 eyaletin işsizlik sistemini vuran o siber saldırılardan bahsediyorum."
+  },
+  {
+   "start": 564.89,
+   "end": 567.51,
+   "text": "Bu gerçekten çok önemli bir soruyu gündeme getiriyor."
+  },
+  {
+   "start": 567.81,
+   "end": 572.63,
+   "text": "4 Aralık'tan beri devam eden o saldırılar bürokrasinin ne kadar aciz kaldığının kanıtı."
+  },
+  {
+   "start": 572.63,
+   "end": 575.35,
+   "text": "Yedi eyaletin portalı tamamen kapandı."
+  },
+  {
+   "start": 575.61,
+   "end": 580.69,
+   "text": "Çalışma Bakanlığı soruşturmasına göre dolandırıcılar ölmüş insanlar adına başvurular yapıyor."
+  },
+  {
+   "start": 580.89,
+   "end": 585.09,
+   "text": "İnsanların bankayı önlendirme bilgilerini milisaniyeler içinde değiştiriyorlar."
+  },
+  {
+   "start": 585.25,
+   "end": 589.65,
+   "text": "Bu resmen dijital bir zombi ordusunun devlet hazinesini yağmalaması demek."
+  },
+  {
+   "start": 590.13,
+   "end": 596.03,
+   "text": "Devletlerin güvenlik sistemleri bu yapay zeka destekli botlar karşısında nasıl bu kadar çaresiz kalabilir?"
+  },
+  {
+   "start": 596.17,
+   "end": 600.13,
+   "text": "Çünkü bürokratik sistemler insanın işlem hızına göre tasarlanmıştır."
+  },
+  {
+   "start": 600.13,
+   "end": 606.21,
+   "text": "Bir devlet memurunun veya eski tip bir yazılımın bir IP adresini şüpheli bulup engellemesi dakikalar alır."
+  },
+  {
+   "start": 606.45,
+   "end": 612.29,
+   "text": "Oysa yapay zeka botları binlerce farklı kimlikle milyonlarca olasılığı saniyeler içinde dener."
+  },
+  {
+   "start": 612.61,
+   "end": 616.53,
+   "text": "Makine hızında gerçekleşen bu saldırılara fiziksel olarak ayak uyduramıyorlar."
+  },
+  {
+   "start": 616.91,
+   "end": 621.99,
+   "text": "Yani dijital kapılarımız kağıt üzerinde kilitli olsa da bu botlar sistemin etrafından sızıyor."
+  },
+  {
+   "start": 621.99,
+   "end": 631.47,
+   "text": "Üstelik yazılım cephesinde işler böyle çığırından çıkmışken yapay zekanın fiziksel dünyaya adım atacağı o çok övülen tüketici donanımları da fena halde tökezliyor."
+  },
+  {
+   "start": 632.17,
+   "end": 634.81,
+   "text": "OpenAI'ın o ünlü donanım projesinden bahsediyorsun."
+  },
+  {
+   "start": 635.05,
+   "end": 635.43,
+   "text": "Evet."
+  },
+  {
+   "start": 635.73,
+   "end": 643.79,
+   "text": "Fortune'un haberine göre OpenAI ve eski Apple tasarımcısı Johnny Ive'ın geliştirdiği cihazın tanıtımı 2026'dan 2027'ye kaydırıldı."
+  },
+  {
+   "start": 644.25,
+   "end": 649.23,
+   "text": "Meta'nın Muse çarmına rakip olacak ekransız ev hoparlörü olan o DATS asistanından bahsediyoruz."
+  },
+  {
+   "start": 649.23,
+   "end": 652.37,
+   "text": "6,5 milyar dolarlık IO satın alımının ürünü."
+  },
+  {
+   "start": 652.65,
+   "end": 658.83,
+   "text": "Burada gecikmenin arkasındaki asıl sebep teknoloji değil, tedarikçi korkuları ve hukuki savaşlar."
+  },
+  {
+   "start": 659.01,
+   "end": 662.87,
+   "text": "Apple ile olan o 481 ticari sır davası yüzünden mi?"
+  },
+  {
+   "start": 663.11,
+   "end": 663.75,
+   "text": "Kesinlikle."
+  },
+  {
+   "start": 664.33,
+   "end": 671.49,
+   "text": "Hiçbir donanım tedarikçisi dünyanın en büyük müşterisi olan Apple'ı karşısına alıp OpenAI'ın bu yeni cihazı için parça üretmek istemiyor."
+  },
+  {
+   "start": 671.49,
+   "end": 679.43,
+   "text": "Tüketici donanımları Apple'ın engeline takılıyor olabilir ama arka plandaki o devasa yapay zeka altyapısı ürkütücü bir hızla inşa ediliyor."
+  },
+  {
+   "start": 679.83,
+   "end": 684.43,
+   "text": "SpaceX'in Arizona'daki Colossus 3 süper bilgisayar kampüsüne imar izni çıktı."
+  },
+  {
+   "start": 684.75,
+   "end": 686.41,
+   "text": "Evet 7'ye 2 oyla geçti."
+  },
+  {
+   "start": 686.83,
+   "end": 697.03,
+   "text": "50 milyar dolarlık bir proje ama işin delice kısmı şu kapasite tam 6 gigawatt bölge halkı çıldırmış durumda 2400 imzalık bir itiraz var."
+  },
+  {
+   "start": 697.03,
+   "end": 702.61,
+   "text": "6 gigawatt ne demek? Hani geleceğe dönüş filmindeki o Delorean'a enerji sağlamak gibi bir şey bu."
+  },
+  {
+   "start": 702.97,
+   "end": 707.43,
+   "text": "6 gigawatt milyonlarca insanın yaşadığı bir şehrin tüm elektrik ihtiyacına denk bir güç."
+  },
+  {
+   "start": 707.61,
+   "end": 715.91,
+   "text": "Ama asıl kriz su. İmar komisyonu onay verirken su kullanımının dengelenmesi ve püskürtmeni soğutma yasağı gibi çok sert şartlar koydu."
+  },
+  {
+   "start": 716.07,
+   "end": 725.11,
+   "text": "Suyun zaten kısıtlı olduğu, altın değerinde olduğu Ariziona çölünde teorik bir yapay zeka patlaması için doğal kaynakların feda edilmesini gerçekten sorgulamak lazım."
+  },
+  {
+   "start": 725.73,
+   "end": 730.27,
+   "text": "Amerika çölde bu su kavgalarını verirken Çin hiç de boş durmuyor anlaşılan."
+  },
+  {
+   "start": 730.47,
+   "end": 731.19,
+   "text": "Orası kesin."
+  },
+  {
+   "start": 731.37,
+   "end": 736.99,
+   "text": "Amerika 6 gigawattlık tesisler kurarken Çin donanım bağımsızlığına doğru adeta koşuyor."
+  },
+  {
+   "start": 737.27,
+   "end": 743.95,
+   "text": "Bloomberg verilerine göre Huawei'nin kendi ürettiği Ascent yapay zeka çipi sevkiyatları 2026'da 1 milyonu aşmış durumda."
+  },
+  {
+   "start": 744.43,
+   "end": 747.21,
+   "text": "Adamlar somut, fiziksel çip üretiyor."
+  },
+  {
+   "start": 747.51,
+   "end": 751.85,
+   "text": "Ama Amerika'daki bu devasa altyapı projelerinin bir kısmı koca bir balon olabilir."
+  },
+  {
+   "start": 751.85,
+   "end": 755.15,
+   "text": "Teksas'taki o hayalet veri merkezleri raporunu gördün mü?"
+  },
+  {
+   "start": 755.55,
+   "end": 755.99,
+   "text": "Gördüm."
+  },
+  {
+   "start": 756.33,
+   "end": 757.83,
+   "text": "Örkot şebekesine yapılan başvurular."
+  },
+  {
+   "start": 758.23,
+   "end": 769.95,
+   "text": "Tam 429 dev veri merkezi projesi başvurmuş ve sıkıdır bunların 286'sının yani %67'sinin henüz tek bir müşterisi bile yok."
+  },
+  {
+   "start": 770.61,
+   "end": 772.05,
+   "text": "Peki tüm bunlar ne anlama geliyor?"
+  },
+  {
+   "start": 772.31,
+   "end": 775.55,
+   "text": "Müşterisi olmayan bir yere neden devasa yatırım yaparsın?"
+  },
+  {
+   "start": 775.55,
+   "end": 782.61,
+   "text": "Bu bana, çölde hiç müşterisi olmayan devasa hayalet kasabaları inşa eden spekülatif bir emlak balonundan duruyor."
+  },
+  {
+   "start": 782.95,
+   "end": 786.81,
+   "text": "Açıkçası bu tamamen enerji haklarını önceden rezerve etme spekülasyonu."
+  },
+  {
+   "start": 787.19,
+   "end": 790.51,
+   "text": "Şirketler gelecekteki talebi varsayarak şebekede yer kapıyor."
+  },
+  {
+   "start": 790.71,
+   "end": 796.87,
+   "text": "Ama bu hayalet projelerinin çok büyük bir riski var, bölgedeki ev sahiplerinin elektrik faturalarını şişirmesi."
+  },
+  {
+   "start": 797.07,
+   "end": 801.91,
+   "text": "Tam da bu. O devasa altyapının maliyeti oradaki sıradan vatandaşa yansıyor."
+  },
+  {
+   "start": 801.91,
+   "end": 808.51,
+   "text": "Veri merkezi spekülasyonları sürerken yapay zeka otomasyonu gerçek dünyadaki insanları işinden etmeye de çoktan başladı."
+  },
+  {
+   "start": 808.69,
+   "end": 810.97,
+   "text": "Neyse ki yasalar devreye giriyor yavaş yavaş."
+  },
+  {
+   "start": 811.33,
+   "end": 814.99,
+   "text": "Kaliforniya'daki SB951 yasası çok kritik bir adım bu konuda."
+  },
+  {
+   "start": 815.35,
+   "end": 817.63,
+   "text": "1 Ocak 2027'de yürürlüğe girecek."
+  },
+  {
+   "start": 817.83,
+   "end": 824.87,
+   "text": "Artık 75'den fazla çalışanı olan işverenler yapay zeka kaynaklı toplu işten çıkarmaları 60 gün önceden bildirmek zorunda kalacak."
+  },
+  {
+   "start": 825.11,
+   "end": 827.25,
+   "text": "Eskiden yeniden yapılanma deyip geçiyorlardı."
+  },
+  {
+   "start": 827.25,
+   "end": 832.33,
+   "text": "Artık teknolojinin insanları nasıl işsiz bıraktığını şeffaf bir şekilde veri olarak görebileceğiz."
+  },
+  {
+   "start": 832.49,
+   "end": 840.89,
+   "text": "Bütün bu konuştuklarımız yapay zekayı sadece işleri yok eden, kaynakları sömüren kapalı bir kutu gibi gösteriyor ama açık kaynak dünyası da sınırları zorluyor."
+  },
+  {
+   "start": 841.31,
+   "end": 846.77,
+   "text": "Allen Institute for AI yani AI2 açık kaynaklı Molmo 3 modelini çıkardı."
+  },
+  {
+   "start": 847.01,
+   "end": 851.21,
+   "text": "Evet tamamen açık kaynak, kodu, ağırlıkları, eğitim verisi hepsi ortada."
+  },
+  {
+   "start": 851.21,
+   "end": 857.71,
+   "text": "4 ve 8 milyar parametreli bu model nokta bazlı derinlik tahmininde %83 isabetli."
+  },
+  {
+   "start": 857.85,
+   "end": 861.83,
+   "text": "O devasa bütçeli Gemini 4 Argon'u nasıl ezip geçebildi?"
+  },
+  {
+   "start": 861.95,
+   "end": 864.13,
+   "text": "Gemini %62'de kalmış."
+  },
+  {
+   "start": 864.29,
+   "end": 865.79,
+   "text": "Çünkü açık kaynağın gücü burada."
+  },
+  {
+   "start": 866.41,
+   "end": 868.75,
+   "text": "Devasa kaba kuvvet yerine hiper odaklanma."
+  },
+  {
+   "start": 868.93,
+   "end": 871.27,
+   "text": "Ben o do points özelliğine inanamadım."
+  },
+  {
+   "start": 872.27,
+   "end": 874.59,
+   "text": "Görüntünün üzerine adım adım talimat ekliyor."
+  },
+  {
+   "start": 874.79,
+   "end": 879.31,
+   "text": "Yani gerçekliğin üzerine canlı bir Ikea kurulum kulabusu yerleştirmek gibi bir şey bu."
+  },
+  {
+   "start": 879.31,
+   "end": 885.85,
+   "text": "Açık kaynaklı küçük bir modelin milyar dolarlık devleri böyle spesifik bir görevde alt etmesi gerçekten takdire şayan."
+  },
+  {
+   "start": 886.17,
+   "end": 893.11,
+   "text": "Kesinlikle. Ve açık kaynağın gücünden bahsetmişken bu yenilikçi yaklaşım siber güvenlik açıklarını kapatmak için de kullanılıyor artık."
+  },
+  {
+   "start": 893.33,
+   "end": 897.29,
+   "text": "Avrupa Komisyonu'nun 15 milyon avroluk o Grand Challenge programı değil mi?"
+  },
+  {
+   "start": 897.61,
+   "end": 898.41,
+   "text": "Aynen öyle."
+  },
+  {
+   "start": 898.83,
+   "end": 902.51,
+   "text": "Mistral AI, ITV KTH konsorsiyumunun yürüteceği bir proje."
+  },
+  {
+   "start": 902.61,
+   "end": 908.87,
+   "text": "Sadece güvenlik açıklarını bulan değil, yapay zeka kullanarak bunları otomatik olarak düzelten sistemler yarışacak."
+  },
+  {
+   "start": 909.31,
+   "end": 913.23,
+   "text": "O işsizlik sistemlerini çökerten botlara karşı çok iyi bir hamle bence."
+  },
+  {
+   "start": 913.63,
+   "end": 917.95,
+   "text": "Ateşe ateşle karşılık vermek zorundalar çünkü bürokrasi makine hızına yetişemiyor."
+  },
+  {
+   "start": 918.23,
+   "end": 918.79,
+   "text": "Kesinlikle."
+  },
+  {
+   "start": 918.93,
+   "end": 927.43,
+   "text": "Bugün konuştuğumuz tüm bu konuları, o Teksas'taki devasa, bomboş hayalet verim merkezlerine ve NIST'in o süper zeka hazırlıklarını düşünün."
+  },
+  {
+   "start": 927.53,
+   "end": 928.57,
+   "text": "Aklımda hep şu soru var."
+  },
+  {
+   "start": 928.83,
+   "end": 929.41,
+   "text": "Nedir o?"
+  },
+  {
+   "start": 929.41,
+   "end": 941.93,
+   "text": "Acaba insanlık olarak biz henüz kirayı ödeyip ödemeyeceğini bile bilmediğimiz, dünyamıza tamamen yabancı bir zeka için devasa bir fiziksel ve yasal altyapı inşa eden gönüllü mimarlar mıyız?"
+  },
+  {
+   "start": 942.11,
+   "end": 945.95,
+   "text": "Üzerine sayfalarca konuşulacak gerçekten çok kışkırtıcı bir soru bu."
+  },
+  {
+   "start": 946.01,
+   "end": 949.53,
+   "text": "Öyle değil mi? Neyse yarın sabah yeni bölümde görüşmek üzere diyelim."
+  },
+  {
+   "start": 949.75,
+   "end": 950.99,
+   "text": "Aynen yarın sabah görüşürüz."
+  },
+  {
+   "start": 951.51,
+   "end": 958.13,
+   "text": "Programımızı Spotify, Apple Podcast, YouTube, Amazon Music, Deezer ve diğer tüm podcast platformlarında bulabilirsiniz."
+  },
+  {
+   "start": 958.13,
+   "end": 961.73,
+   "text": "Hangi uygulamadan dinliyorsanız bizi oradan takip etmeyi unutmayın."
+  },
+  {
+   "start": 962.39,
+   "end": 969.53,
+   "text": "Bölüm notlarına ve bugün derinlemesine incelediğimiz tüm o kaynaklara halimiz.derinday.com adresinden ulaşabilirsiniz."
+  },
+  {
+   "start": 969.73,
+   "end": 973.39,
+   "text": "Bu bölümün yapay zeka yardımıyla hazırlandığını da tekrar hatırlatalım."
+  },
+  {
+   "start": 973.57,
+   "end": 974.47,
+   "text": "Kendinize çok iyi bakın."
+  },
+  {
+   "start": 974.71,
+   "end": 975.21,
+   "text": "Hoşçakalın."
+  }
+ ]
+}

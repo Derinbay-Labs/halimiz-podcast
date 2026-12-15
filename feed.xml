@@ -88,6 +88,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://halimiz.derinbay.com/assets/cover.jpg"/>
+<podcast:transcript url="https://halimiz.derinbay.com/bolum/2026-12-13/transkript.srt" type="application/x-subrip" language="tr"/>
+<podcast:chapters url="https://halimiz.derinbay.com/bolum/2026-12-13/chapters.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>12 Aralık: OpenAI'ın GPT-6.3 Astra'sı, Anthropic'in risk derecesi, Time'ın Amodei seçimi</title>
@@ -109,6 +111,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://halimiz.derinbay.com/assets/cover.jpg"/>
+<podcast:transcript url="https://halimiz.derinbay.com/bolum/2026-12-12/transkript.srt" type="application/x-subrip" language="tr"/>
+<podcast:chapters url="https://halimiz.derinbay.com/bolum/2026-12-12/chapters.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>11 Aralık: Yapay zekâ finansmanı kaygısı, Nscale'in durdurduğu kampüs, Huang'ın Çin itirafı</title>

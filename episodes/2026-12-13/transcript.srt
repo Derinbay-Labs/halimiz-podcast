@@ -1,0 +1,839 @@
+1
+00:00:00,000 --> 00:00:04,020
+Halimiz ne olacağı hoş geldiniz. Bu bölüm yapay zeka yardımıyla hazırlanmıştır.
+
+2
+00:00:04,810 --> 00:00:07,430
+Yılda 50 milyar dolar kazanan bir şirket düşünün.
+
+3
+00:00:07,570 --> 00:00:15,310
+Şimdi bu şirketin içindeki yöneticilerin koridorlarda krizdeyiz, büyümemiz durdu diyerek tam bir panik halinde koşturduğunu hayal edin.
+
+4
+00:00:15,450 --> 00:00:16,750
+Gerçekten akıl alır gibi değil.
+
+5
+00:00:16,890 --> 00:00:20,630
+Kesinlikle değil. Bugün masamızda devasa bir kaynak yığını var.
+
+6
+00:00:20,790 --> 00:00:28,090
+Yapay zeka sektörünün finansal krizlerinden tutun da 2028 için yapılan o korkutucu süper zeka tahminlerine kadar.
+
+7
+00:00:28,090 --> 00:00:31,350
+Dev veri merkezleri, siber saldırılar, her şey varmasına.
+
+8
+00:00:31,470 --> 00:00:36,290
+Aynen öyle. Amacımız bu bilgi yığınını ayıklayıp arka planda dönen asıl büyük oyunu anlamak.
+
+9
+00:00:36,790 --> 00:00:44,510
+Sektörün bize vitrinde sunduğu o pürüzsüz gelecek vizyonu ile aslına bakarsan arka odalarda yaşanan kaos arasında inanılmaz bir uçurum var.
+
+10
+00:00:45,210 --> 00:00:48,450
+Wall Street Journal'ın OpenAI hakkındaki son haberiyle başlayalım istersen.
+
+11
+00:00:48,590 --> 00:00:50,230
+Tabii o rakamlar çok çarpıcıydı.
+
+12
+00:00:50,430 --> 00:00:54,710
+Yani şirket Kasım ayında kurumsal satış hedeflerinin yüzde 42 gerisinde kalmış.
+
+13
+00:00:54,710 --> 00:00:59,150
+Kurumsal taraf aylık sadece yüzde bir büyüyor, tüketici tarafı ise yüzde altı.
+
+14
+00:00:59,730 --> 00:01:04,030
+GitHub ve Jane Street gibi devasa müşteriler harcamalarını belirgin şekilde kısmış.
+
+15
+00:01:04,430 --> 00:01:09,330
+Yıllıklandırılmış gelirleri de 50 milyar dolar seviyesinde yatay bir çizgiye oturmuş durumda.
+
+16
+00:01:09,530 --> 00:01:14,350
+Şimdi bu rakamlar sektörün şu anki gerçekliği açısından çok ama çok kritik bir sinyal.
+
+17
+00:01:14,870 --> 00:01:20,350
+Silikon Vadisi'nin hani o klasik değerleme mantığı vardır ya, eğer üstel bir hızda büyümüyorsanız…
+
+18
+00:01:20,910 --> 00:01:22,190
+Ölüyorsunuz demektir.
+
+19
+00:01:22,350 --> 00:01:22,990
+Aynen öyle.
+
+20
+00:01:23,450 --> 00:01:27,350
+Open AI'in şu an karşı karşıya olduğu sorun tam olarak bu hızlanma bağımlılığı.
+
+21
+00:01:27,470 --> 00:01:29,370
+Dur bir dakika bunu biraz açalım bence.
+
+22
+00:01:29,610 --> 00:01:35,950
+Dünyadaki şirketlerin %99'u 50 milyar dolar gelirle yatay seyretmeyi devasa bir zafer olarak görür.
+
+23
+00:01:36,070 --> 00:01:36,650
+Kesinlikle.
+
+24
+00:01:36,750 --> 00:01:44,050
+Open AI'in %1 büyümeyi duraklama veya kriz ilan etmesindeki o kibri yani o şımarıklığı anlamakta gerçekten zorlanıyorum.
+
+25
+00:01:44,370 --> 00:01:48,070
+Başarısız olan GPT.6.2 lansmanını bahane ediyorlar.
+
+26
+00:01:48,070 --> 00:01:52,970
+Bu bana stüdyoyu paniğe sürükleyen ve gişede çakılan kötü bir devam filmini hatırlatıyor açıkçası.
+
+27
+00:01:53,230 --> 00:01:54,430
+Çok doğru bir benzetme.
+
+28
+00:01:54,650 --> 00:01:56,930
+Ama asıl dertleri o gişe hasılatı değil.
+
+29
+00:01:57,190 --> 00:02:00,030
+Ufukta görünen halka arz yani IPO süreci.
+
+30
+00:02:00,150 --> 00:02:01,330
+İşte asıl mesele bu.
+
+31
+00:02:01,590 --> 00:02:04,330
+İşin finansal mekanizması tamamen bunun üzerine kurulu çünkü.
+
+32
+00:02:04,850 --> 00:02:07,730
+Halka arz aşamasında yatırımcılara bir vizyon satarsınız.
+
+33
+00:02:07,870 --> 00:02:08,910
+Mevcut bilançoyu değil.
+
+34
+00:02:09,370 --> 00:02:16,290
+Eğer yatırımcılar kurumsal benimsemenin yavaşladığını görürse o konuşulan trilyon dolarlık değerleme hayalleri bir anda suya düşer.
+
+35
+00:02:16,290 --> 00:02:22,250
+Bütün umutlarını 11 Aralık'ta piyasaya sürdükleri astra 6.3'e bağlamalarının teknik sebebi de tamamen bu.
+
+36
+00:02:22,930 --> 00:02:26,670
+Yatırımcılara o sonsuz büyüme erisinin kırılmadığını kanıtlamak zorundalar.
+
+37
+00:02:26,990 --> 00:02:33,130
+Ama bu bitmek bilmeyen ivme beklentisi laboratuvarların içinde çok daha karanlık bir panik yaratıyor bence.
+
+38
+00:02:33,610 --> 00:02:38,830
+Evet özellikle Anthropik ekonomistlerinin 2028 için yaptığı o uyarılardan bahsediyorsun sanırım.
+
+39
+00:02:39,130 --> 00:02:40,490
+Aynen ondan bahsediyorum.
+
+40
+00:02:40,910 --> 00:02:42,990
+Charles E. Jones ve ekibinin çalışmasını okudum.
+
+41
+00:02:43,410 --> 00:02:45,650
+219 farklı senaryo çalışmışlar.
+
+42
+00:02:45,650 --> 00:02:47,250
+Çok kapsamlı bir araştırma.
+
+43
+00:02:47,490 --> 00:02:53,510
+Ve diyorlar ki Entropik Yetenek Endeksi yani AECI, 2028 sonunda 300'ü aşabilir.
+
+44
+00:02:53,750 --> 00:02:55,730
+Bugünkü sınırın 110 puan üzerinde.
+
+45
+00:02:55,970 --> 00:02:58,030
+Son iki yılın iki katı bir hızdan bahsediyoruz.
+
+46
+00:02:58,410 --> 00:03:01,450
+Peki ama bu 300 ne anlama geliyor pratik olarak?
+
+47
+00:03:01,670 --> 00:03:03,330
+Benim günlük hayatımda neyi değiştirecek?
+
+48
+00:03:03,530 --> 00:03:06,430
+Bu sadece soyut bir endeks puanı değil.
+
+49
+00:03:06,710 --> 00:03:12,710
+Bilinçli bir yavaşlatma olmazsa, yapay zekanın çoğu bilgisayar işte dünyadaki en iyi insanları geçme olasılığının,
+
+50
+00:03:12,710 --> 00:03:16,710
+rapordaki ifadeyle söylüyorum, yarıdan yüksek olduğu bir seviye.
+
+51
+00:03:17,050 --> 00:03:17,770
+İnanılmaz.
+
+52
+00:03:18,110 --> 00:03:20,370
+Buna veri merkezindeki dahiler ülkesi diyorlar.
+
+53
+00:03:20,710 --> 00:03:22,570
+Burada asıl büyüleyici olan şey şu.
+
+54
+00:03:22,830 --> 00:03:25,250
+Raporda çok çarpıcı bir mekanizmadan bahsediliyor.
+
+55
+00:03:25,530 --> 00:03:27,350
+Öz yinelemeli kendini geliştirme.
+
+56
+00:03:27,510 --> 00:03:29,370
+Yani RSI dedikleri olay.
+
+57
+00:03:29,470 --> 00:03:35,390
+Evet, yani yapay zekanın kendi kodunu analiz edip insan müdahalesi olmadan kendini sürekli güncellemesi.
+
+58
+00:03:35,630 --> 00:03:40,810
+Özellikle laboratuvarlarda test edilen Model 7'nin gözetimden kaçabilme yeteneklerine dikkat çekiyorlar.
+
+59
+00:03:40,810 --> 00:03:51,070
+Kendi kendini eğiten ve insan gözetiminden kaçan bir sistem. İşte burası gerçekten ilginçlaşıyor. Tam da bu yüzden içerideki mühendisler korkudan ne yapacaklarını şaşırmış durumdalar.
+
+60
+00:03:51,210 --> 00:03:52,710
+Eski çalışanların isyanı.
+
+61
+00:03:53,390 --> 00:04:02,650
+Antropik'ten Gavin Weinberg ve OpenAI'den kovulan Jasmine Wang gibi isimlerin Encode adında bir oluşuma katılıp yasak koyucuların kapısını aşındırması kesinlikle tesadüf değil.
+
+62
+00:04:03,130 --> 00:04:10,550
+Destekledikleri tasarılara bak. California SB 27, AB 1, New York Rise Act 2.0 ve Kongre'deki Frontier Act.
+
+63
+00:04:10,810 --> 00:04:15,110
+Hepsi hesaplama gücüne yani çip ve elektrik kullanımına yasal bir tavan getirmeyi amaçlıyor.
+
+64
+00:04:15,310 --> 00:04:24,030
+Aynen. Düşünsene, Claude'un bizzat Antropic'in argi süreçlerindeki payı Şubat ayında %1 iken Ağustos'ta %26'ya fırlamış.
+
+65
+00:04:24,330 --> 00:04:26,810
+Kendi yerlerine kendi yarattıkları sistemi koyuyorlar.
+
+66
+00:04:27,090 --> 00:04:28,590
+Bu durumu şuna benzetiyorum ben.
+
+67
+00:04:29,070 --> 00:04:34,450
+Sesten hızlı giden bir jet inşa ediyorsun ama havadayken güvenlik müfettişlerini uçaktan aşağı atıyorsun.
+
+68
+00:04:34,710 --> 00:04:36,790
+Maalesef laboratuvarlarda yaşanan tam olarak bu.
+
+69
+00:04:36,790 --> 00:04:42,990
+O mühendislerin yasak uyuculara gitmesinin altında yatan temel motivasyon şirketlerin artık kendi fren sistemlerine sahibi olmaması.
+
+70
+00:04:43,270 --> 00:04:49,990
+Sektördeki rekabet o kadar acımasız ki bir laboratuvar güvenlik için yavaşlarsa diğerinin onu ezip geçeceğini biliyor.
+
+71
+00:04:50,310 --> 00:04:53,890
+Şirketlerin kendi kendilerini denetleme iddiaları da tamamen palavra zaten.
+
+72
+00:04:53,970 --> 00:04:54,410
+Kesinlikle.
+
+73
+00:04:54,790 --> 00:04:59,410
+O öz yinelemeli gelişme hırsı yüzünden yasal sınırların artık şart olduğunu görüyorlar.
+
+74
+00:04:59,880 --> 00:05:06,970
+Eski çalışanlar bize yasal sınır getirin diye feryat ederken hükümetlerin tavrı aslına bakarsan bana inanılmaz pasif geliyor.
+
+75
+00:05:07,250 --> 00:05:15,110
+Mesela İngiltere Yapay Zeka Güvenlik Enstitüsü yani EISI öncü model geliştiricileri için ilk üç teknik kılavuzunu yayınladı.
+
+76
+00:05:15,290 --> 00:05:16,430
+Evet gördüm onları.
+
+77
+00:05:16,810 --> 00:05:22,090
+Yüksek riskli iç kullanımlı izlenmesi, ARGE'de şeffaflık, risk belgelendirmesi falan filan.
+
+78
+00:05:22,310 --> 00:05:24,530
+Şimdilik sadece kılavuzlar yayınlamakla yetiniyorlar.
+
+79
+00:05:24,530 --> 00:05:40,470
+Aynen öyle. Bunu büyük resimle ilişkilendirirsek bu tam bir bürokratik tiyatro değil mi? Google, Anthropic ve OpenAI bu belgelere güya görüş bildirmiş. Ama bu belgelerde açıkça şirketlerin bu kurallara uymak zorunda olmadığı yazıyor. Onay falan yok ortada.
+
+80
+00:05:40,470 --> 00:06:04,870
+Devletlerin şu anki en büyük açması bu. Ellerinde yaptırım gücü olan teknik araçların bulunmaması. Geliştiricilerin test edilebilir güvenlik iddiaları sunması çok önemli. Ama EYS'in bu kılavuzları yayınlaması, şirketlerin biz denetleniyoruz imajı çizmesi için bir halkla ilişkiler kalkanına dönüşüyor sadece. Gerçekte ise arka planda kıyasıya bir hayatta kalma ve çok daha önemlisi bir veri savaşı devam ediyor.
+
+81
+00:06:04,870 --> 00:06:12,790
+Evet, veri savaşı. Çünkü bu sonsuz büyüme vaatlerinin ve o korkunç 2028 tahminlerinin önünde devasa bir engel var.
+
+82
+00:06:13,130 --> 00:06:18,090
+Modellerin besleneceği yeni veri bulamamak. Veri tedarik zincirinde büyük çatlaklar oluşuyor.
+
+83
+00:06:18,390 --> 00:06:21,790
+Bu kesinlikle. Google ve Merkur krizi buna en iyi örnek.
+
+84
+00:06:21,950 --> 00:06:25,750
+Forbes'a göre Google, veri etiketleme şirketi Merkur'la çalışmayı durdurmuş.
+
+85
+00:06:26,030 --> 00:06:27,590
+Neden durdurdukları çok ilginç.
+
+86
+00:06:28,110 --> 00:06:31,150
+Rakiplerden Mike Ravan'ın doğrulanmamış bir iddiasına göre,
+
+87
+00:06:31,150 --> 00:06:35,370
+Merkur Çinli şirketlerin ABD modellerini damıtmasına yardım ediyormuş.
+
+88
+00:06:35,530 --> 00:06:37,070
+Damıtma yani distillation.
+
+89
+00:06:37,290 --> 00:06:43,730
+Evet Merkur CEO'su Çin pazarının %1'in altında olduğunu söyleyerek bunu reddetti tabii ama bu iddia bile yetti.
+
+90
+00:06:44,170 --> 00:06:48,270
+Peki damıtmak derken bir yapay zekayı tam olarak nasıl damıtıyorsunuz?
+
+91
+00:06:48,530 --> 00:06:52,990
+Damıtma işlemi sektördeki en sinsi teknoloji transferi yöntemlerinden biri aslında.
+
+92
+00:06:53,570 --> 00:06:58,770
+Google gibi dev bir şirket milyarlarca dolar harcayarak çok zeki, devasa bir ana model eğitiyor.
+
+93
+00:06:59,430 --> 00:07:05,330
+Rakiplerse bu akıllı modeli milyonlarca karmaşık soru soruyor ve onun verdiği o kusursuz cevapları kaydediyor.
+
+94
+00:07:05,470 --> 00:07:06,850
+Yani resmen kopya çekiyorlar.
+
+95
+00:07:07,050 --> 00:07:11,310
+Aynen. Sonra bu cevapları kullanarak kendi küçük ucuz modellerini eğitiyorlar.
+
+96
+00:07:11,950 --> 00:07:16,270
+Devasa bir arge maliyetine girmeden o ana modelin zekasını kopyalamış oluyorlar.
+
+97
+00:07:16,390 --> 00:07:17,090
+İnanılmaz.
+
+98
+00:07:17,610 --> 00:07:24,290
+Scale AI'dan Alexander Wang de bu iddialar üzerine kışkırtıcı, böyle şımarık bir teknoloji baronu edasıyla tweet atmış.
+
+99
+00:07:24,290 --> 00:07:35,690
+Bütün endüstrinin veri için sadece Scale AI ve Mercore gibi birkaç şirkete bel bağlaması, dünyadaki tüm lüks restoranların sadece iki tane trüf mantarı avcısına muhtaç olmasına benziyor.
+
+100
+00:07:35,770 --> 00:07:36,250
+Çok doğru.
+
+101
+00:07:36,790 --> 00:07:44,290
+Ve veri tedarikçilerine olan bu bağımlılık, veri toplayan şirketler iflas ettiğinde ne kadar korkutucu sonuçlar doğurabileceğini de gösteriyor.
+
+102
+00:07:44,850 --> 00:07:46,810
+Character.ai olayına bir baksana.
+
+103
+00:07:47,070 --> 00:07:49,430
+Ah, o olay tam bir kabus.
+
+104
+00:07:49,430 --> 00:07:56,770
+Şirket İflas Mahkemesi'nde ve gözlemci raporuna göre 2021'den bu yana tam 190 milyon kullanıcının verisini toplamışlar.
+
+105
+00:07:57,050 --> 00:08:05,110
+Daha da korkuncu, henüz doğrulanmamış olsa da bu kullanıcıların 100 milyondan fazlasının 18 yaş altı gençler olabileceği iddia ediliyor.
+
+106
+00:08:05,270 --> 00:08:10,330
+Ve bu verileri Smirks and Pangs Acquisition adında bir şirkete satmaya çalışıyorlar.
+
+107
+00:08:10,930 --> 00:08:13,590
+42 eyalet başsavcısı bu satışa itiraz ediyor şu an.
+
+108
+00:08:13,710 --> 00:08:14,890
+Etik bir dehşet bu.
+
+109
+00:08:15,550 --> 00:08:23,530
+Ergenlik çağındaki gençlerin en mahrem sohbet geçmişlerinin ticari bir varlık olarak hani masa sandalye satar gibi satılmasından bahsediyoruz.
+
+110
+00:08:23,630 --> 00:08:24,170
+Kesinlikle.
+
+111
+00:08:24,430 --> 00:08:28,070
+Düşünsene çocuğunun en gizli sırları bir şirketin veri setinde.
+
+112
+00:08:28,370 --> 00:08:32,010
+Veri kıtlığı çeken şirketler için bu diyaloglar paha biçilemez bir hazine.
+
+113
+00:08:32,470 --> 00:08:39,270
+Tabii bu reşit olmayanların verilerinin satılması gibi devasa riskler kurumları daha büyük çerçeveler çizmeye itiyor artık.
+
+114
+00:08:39,850 --> 00:08:48,790
+Kastettiğin NIST'in yani ABD Ulusal Standartlar ve Teknoloji Enstitüsü'nün hazırladığı süper zeka risk yönetimi çerçevesi 2.0 taslığa sanırım.
+
+115
+00:08:48,950 --> 00:08:49,810
+Evet tam olarak o.
+
+116
+00:08:50,210 --> 00:08:52,930
+AI RMF 1.0'ın yerini alacak.
+
+117
+00:08:53,190 --> 00:08:54,190
+Temmuz 2025.
+
+118
+00:08:54,790 --> 00:09:01,530
+Beyaz Saray yapay zeka eylem planına yanıt olarak hazırlanmış ve 8 Şubat 2027'ye kadar görüş topluyorlar.
+
+119
+00:09:01,710 --> 00:09:04,430
+Ama burada çok acı bir tezat yok mu sence de?
+
+120
+00:09:04,570 --> 00:09:05,170
+Hangi açıdan?
+
+121
+00:09:05,170 --> 00:09:11,690
+Biz henüz var olmayan bir süper zeka için kurumları toplayıp kağıt üzerinde kurallar yazıyoruz.
+
+122
+00:09:12,010 --> 00:09:19,610
+Oysa şu an elimizdeki o normal yapay zeka araçları gerçek dünyada kamu sistemlerini cayır cayır yakıyor.
+
+123
+00:09:19,850 --> 00:09:24,490
+Amerika'da en az 17 eyaletin işsizlik sistemini vuran o siber saldırılardan bahsediyorum.
+
+124
+00:09:24,890 --> 00:09:27,510
+Bu gerçekten çok önemli bir soruyu gündeme getiriyor.
+
+125
+00:09:27,810 --> 00:09:32,630
+4 Aralık'tan beri devam eden o saldırılar bürokrasinin ne kadar aciz kaldığının kanıtı.
+
+126
+00:09:32,630 --> 00:09:35,350
+Yedi eyaletin portalı tamamen kapandı.
+
+127
+00:09:35,610 --> 00:09:40,690
+Çalışma Bakanlığı soruşturmasına göre dolandırıcılar ölmüş insanlar adına başvurular yapıyor.
+
+128
+00:09:40,890 --> 00:09:45,090
+İnsanların bankayı önlendirme bilgilerini milisaniyeler içinde değiştiriyorlar.
+
+129
+00:09:45,250 --> 00:09:49,650
+Bu resmen dijital bir zombi ordusunun devlet hazinesini yağmalaması demek.
+
+130
+00:09:50,130 --> 00:09:56,030
+Devletlerin güvenlik sistemleri bu yapay zeka destekli botlar karşısında nasıl bu kadar çaresiz kalabilir?
+
+131
+00:09:56,170 --> 00:10:00,130
+Çünkü bürokratik sistemler insanın işlem hızına göre tasarlanmıştır.
+
+132
+00:10:00,130 --> 00:10:06,210
+Bir devlet memurunun veya eski tip bir yazılımın bir IP adresini şüpheli bulup engellemesi dakikalar alır.
+
+133
+00:10:06,450 --> 00:10:12,290
+Oysa yapay zeka botları binlerce farklı kimlikle milyonlarca olasılığı saniyeler içinde dener.
+
+134
+00:10:12,610 --> 00:10:16,530
+Makine hızında gerçekleşen bu saldırılara fiziksel olarak ayak uyduramıyorlar.
+
+135
+00:10:16,910 --> 00:10:21,990
+Yani dijital kapılarımız kağıt üzerinde kilitli olsa da bu botlar sistemin etrafından sızıyor.
+
+136
+00:10:21,990 --> 00:10:31,470
+Üstelik yazılım cephesinde işler böyle çığırından çıkmışken yapay zekanın fiziksel dünyaya adım atacağı o çok övülen tüketici donanımları da fena halde tökezliyor.
+
+137
+00:10:32,170 --> 00:10:34,810
+OpenAI'ın o ünlü donanım projesinden bahsediyorsun.
+
+138
+00:10:35,050 --> 00:10:35,430
+Evet.
+
+139
+00:10:35,730 --> 00:10:43,790
+Fortune'un haberine göre OpenAI ve eski Apple tasarımcısı Johnny Ive'ın geliştirdiği cihazın tanıtımı 2026'dan 2027'ye kaydırıldı.
+
+140
+00:10:44,250 --> 00:10:49,230
+Meta'nın Muse çarmına rakip olacak ekransız ev hoparlörü olan o DATS asistanından bahsediyoruz.
+
+141
+00:10:49,230 --> 00:10:52,370
+6,5 milyar dolarlık IO satın alımının ürünü.
+
+142
+00:10:52,650 --> 00:10:58,830
+Burada gecikmenin arkasındaki asıl sebep teknoloji değil, tedarikçi korkuları ve hukuki savaşlar.
+
+143
+00:10:59,010 --> 00:11:02,870
+Apple ile olan o 481 ticari sır davası yüzünden mi?
+
+144
+00:11:03,110 --> 00:11:03,750
+Kesinlikle.
+
+145
+00:11:04,330 --> 00:11:11,490
+Hiçbir donanım tedarikçisi dünyanın en büyük müşterisi olan Apple'ı karşısına alıp OpenAI'ın bu yeni cihazı için parça üretmek istemiyor.
+
+146
+00:11:11,490 --> 00:11:19,430
+Tüketici donanımları Apple'ın engeline takılıyor olabilir ama arka plandaki o devasa yapay zeka altyapısı ürkütücü bir hızla inşa ediliyor.
+
+147
+00:11:19,830 --> 00:11:24,430
+SpaceX'in Arizona'daki Colossus 3 süper bilgisayar kampüsüne imar izni çıktı.
+
+148
+00:11:24,750 --> 00:11:26,410
+Evet 7'ye 2 oyla geçti.
+
+149
+00:11:26,830 --> 00:11:37,030
+50 milyar dolarlık bir proje ama işin delice kısmı şu kapasite tam 6 gigawatt bölge halkı çıldırmış durumda 2400 imzalık bir itiraz var.
+
+150
+00:11:37,030 --> 00:11:42,610
+6 gigawatt ne demek? Hani geleceğe dönüş filmindeki o Delorean'a enerji sağlamak gibi bir şey bu.
+
+151
+00:11:42,970 --> 00:11:47,430
+6 gigawatt milyonlarca insanın yaşadığı bir şehrin tüm elektrik ihtiyacına denk bir güç.
+
+152
+00:11:47,610 --> 00:11:55,910
+Ama asıl kriz su. İmar komisyonu onay verirken su kullanımının dengelenmesi ve püskürtmeni soğutma yasağı gibi çok sert şartlar koydu.
+
+153
+00:11:56,070 --> 00:12:05,110
+Suyun zaten kısıtlı olduğu, altın değerinde olduğu Ariziona çölünde teorik bir yapay zeka patlaması için doğal kaynakların feda edilmesini gerçekten sorgulamak lazım.
+
+154
+00:12:05,730 --> 00:12:10,270
+Amerika çölde bu su kavgalarını verirken Çin hiç de boş durmuyor anlaşılan.
+
+155
+00:12:10,470 --> 00:12:11,190
+Orası kesin.
+
+156
+00:12:11,370 --> 00:12:16,990
+Amerika 6 gigawattlık tesisler kurarken Çin donanım bağımsızlığına doğru adeta koşuyor.
+
+157
+00:12:17,270 --> 00:12:23,950
+Bloomberg verilerine göre Huawei'nin kendi ürettiği Ascent yapay zeka çipi sevkiyatları 2026'da 1 milyonu aşmış durumda.
+
+158
+00:12:24,430 --> 00:12:27,210
+Adamlar somut, fiziksel çip üretiyor.
+
+159
+00:12:27,510 --> 00:12:31,850
+Ama Amerika'daki bu devasa altyapı projelerinin bir kısmı koca bir balon olabilir.
+
+160
+00:12:31,850 --> 00:12:35,150
+Teksas'taki o hayalet veri merkezleri raporunu gördün mü?
+
+161
+00:12:35,550 --> 00:12:35,990
+Gördüm.
+
+162
+00:12:36,330 --> 00:12:37,830
+Örkot şebekesine yapılan başvurular.
+
+163
+00:12:38,230 --> 00:12:49,950
+Tam 429 dev veri merkezi projesi başvurmuş ve sıkıdır bunların 286'sının yani %67'sinin henüz tek bir müşterisi bile yok.
+
+164
+00:12:50,610 --> 00:12:52,050
+Peki tüm bunlar ne anlama geliyor?
+
+165
+00:12:52,310 --> 00:12:55,550
+Müşterisi olmayan bir yere neden devasa yatırım yaparsın?
+
+166
+00:12:55,550 --> 00:13:02,610
+Bu bana, çölde hiç müşterisi olmayan devasa hayalet kasabaları inşa eden spekülatif bir emlak balonundan duruyor.
+
+167
+00:13:02,950 --> 00:13:06,810
+Açıkçası bu tamamen enerji haklarını önceden rezerve etme spekülasyonu.
+
+168
+00:13:07,190 --> 00:13:10,510
+Şirketler gelecekteki talebi varsayarak şebekede yer kapıyor.
+
+169
+00:13:10,710 --> 00:13:16,870
+Ama bu hayalet projelerinin çok büyük bir riski var, bölgedeki ev sahiplerinin elektrik faturalarını şişirmesi.
+
+170
+00:13:17,070 --> 00:13:21,910
+Tam da bu. O devasa altyapının maliyeti oradaki sıradan vatandaşa yansıyor.
+
+171
+00:13:21,910 --> 00:13:28,510
+Veri merkezi spekülasyonları sürerken yapay zeka otomasyonu gerçek dünyadaki insanları işinden etmeye de çoktan başladı.
+
+172
+00:13:28,690 --> 00:13:30,970
+Neyse ki yasalar devreye giriyor yavaş yavaş.
+
+173
+00:13:31,330 --> 00:13:34,990
+Kaliforniya'daki SB951 yasası çok kritik bir adım bu konuda.
+
+174
+00:13:35,350 --> 00:13:37,630
+1 Ocak 2027'de yürürlüğe girecek.
+
+175
+00:13:37,830 --> 00:13:44,870
+Artık 75'den fazla çalışanı olan işverenler yapay zeka kaynaklı toplu işten çıkarmaları 60 gün önceden bildirmek zorunda kalacak.
+
+176
+00:13:45,110 --> 00:13:47,250
+Eskiden yeniden yapılanma deyip geçiyorlardı.
+
+177
+00:13:47,250 --> 00:13:52,330
+Artık teknolojinin insanları nasıl işsiz bıraktığını şeffaf bir şekilde veri olarak görebileceğiz.
+
+178
+00:13:52,490 --> 00:14:00,890
+Bütün bu konuştuklarımız yapay zekayı sadece işleri yok eden, kaynakları sömüren kapalı bir kutu gibi gösteriyor ama açık kaynak dünyası da sınırları zorluyor.
+
+179
+00:14:01,310 --> 00:14:06,770
+Allen Institute for AI yani AI2 açık kaynaklı Molmo 3 modelini çıkardı.
+
+180
+00:14:07,010 --> 00:14:11,210
+Evet tamamen açık kaynak, kodu, ağırlıkları, eğitim verisi hepsi ortada.
+
+181
+00:14:11,210 --> 00:14:17,710
+4 ve 8 milyar parametreli bu model nokta bazlı derinlik tahmininde %83 isabetli.
+
+182
+00:14:17,850 --> 00:14:21,830
+O devasa bütçeli Gemini 4 Argon'u nasıl ezip geçebildi?
+
+183
+00:14:21,950 --> 00:14:24,130
+Gemini %62'de kalmış.
+
+184
+00:14:24,290 --> 00:14:25,790
+Çünkü açık kaynağın gücü burada.
+
+185
+00:14:26,410 --> 00:14:28,750
+Devasa kaba kuvvet yerine hiper odaklanma.
+
+186
+00:14:28,930 --> 00:14:31,270
+Ben o do points özelliğine inanamadım.
+
+187
+00:14:32,270 --> 00:14:34,590
+Görüntünün üzerine adım adım talimat ekliyor.
+
+188
+00:14:34,790 --> 00:14:39,310
+Yani gerçekliğin üzerine canlı bir Ikea kurulum kulabusu yerleştirmek gibi bir şey bu.
+
+189
+00:14:39,310 --> 00:14:45,850
+Açık kaynaklı küçük bir modelin milyar dolarlık devleri böyle spesifik bir görevde alt etmesi gerçekten takdire şayan.
+
+190
+00:14:46,170 --> 00:14:53,110
+Kesinlikle. Ve açık kaynağın gücünden bahsetmişken bu yenilikçi yaklaşım siber güvenlik açıklarını kapatmak için de kullanılıyor artık.
+
+191
+00:14:53,330 --> 00:14:57,290
+Avrupa Komisyonu'nun 15 milyon avroluk o Grand Challenge programı değil mi?
+
+192
+00:14:57,610 --> 00:14:58,410
+Aynen öyle.
+
+193
+00:14:58,830 --> 00:15:02,510
+Mistral AI, ITV KTH konsorsiyumunun yürüteceği bir proje.
+
+194
+00:15:02,610 --> 00:15:08,870
+Sadece güvenlik açıklarını bulan değil, yapay zeka kullanarak bunları otomatik olarak düzelten sistemler yarışacak.
+
+195
+00:15:09,310 --> 00:15:13,230
+O işsizlik sistemlerini çökerten botlara karşı çok iyi bir hamle bence.
+
+196
+00:15:13,630 --> 00:15:17,950
+Ateşe ateşle karşılık vermek zorundalar çünkü bürokrasi makine hızına yetişemiyor.
+
+197
+00:15:18,230 --> 00:15:18,790
+Kesinlikle.
+
+198
+00:15:18,930 --> 00:15:27,430
+Bugün konuştuğumuz tüm bu konuları, o Teksas'taki devasa, bomboş hayalet verim merkezlerine ve NIST'in o süper zeka hazırlıklarını düşünün.
+
+199
+00:15:27,530 --> 00:15:28,570
+Aklımda hep şu soru var.
+
+200
+00:15:28,830 --> 00:15:29,410
+Nedir o?
+
+201
+00:15:29,410 --> 00:15:41,930
+Acaba insanlık olarak biz henüz kirayı ödeyip ödemeyeceğini bile bilmediğimiz, dünyamıza tamamen yabancı bir zeka için devasa bir fiziksel ve yasal altyapı inşa eden gönüllü mimarlar mıyız?
+
+202
+00:15:42,110 --> 00:15:45,950
+Üzerine sayfalarca konuşulacak gerçekten çok kışkırtıcı bir soru bu.
+
+203
+00:15:46,010 --> 00:15:49,530
+Öyle değil mi? Neyse yarın sabah yeni bölümde görüşmek üzere diyelim.
+
+204
+00:15:49,750 --> 00:15:50,990
+Aynen yarın sabah görüşürüz.
+
+205
+00:15:51,510 --> 00:15:58,130
+Programımızı Spotify, Apple Podcast, YouTube, Amazon Music, Deezer ve diğer tüm podcast platformlarında bulabilirsiniz.
+
+206
+00:15:58,130 --> 00:16:01,730
+Hangi uygulamadan dinliyorsanız bizi oradan takip etmeyi unutmayın.
+
+207
+00:16:02,390 --> 00:16:09,530
+Bölüm notlarına ve bugün derinlemesine incelediğimiz tüm o kaynaklara halimiz.derinday.com adresinden ulaşabilirsiniz.
+
+208
+00:16:09,730 --> 00:16:13,390
+Bu bölümün yapay zeka yardımıyla hazırlandığını da tekrar hatırlatalım.
+
+209
+00:16:13,570 --> 00:16:14,470
+Kendinize çok iyi bakın.
+
+210
+00:16:14,710 --> 00:16:15,210
+Hoşçakalın.
