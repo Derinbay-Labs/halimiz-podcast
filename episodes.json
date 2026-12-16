@@ -471,5 +471,16 @@
     "guid": "halimiz-2026-12-15",
     "notes_md": "episodes/2026-12-15/notes.md",
     "pub_date": "2026-12-15T20:14:07+03:00"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "16 Aralık: G20 ve yapay zeka, OpenAI'ın federal kurum önerisi, Nvidia'nın Çin sevkiyatı",
+    "summary": "G20 zirvesi bağlayıcı bir yapay zekâ kuralı çıkmadan kapandı ve Trump küresel düzenlemeyi reddetti; aynı gün OpenAI riskli geliştirmeyi durdurabilecek bir federal kurum, Anthropic ise laboratuvarların içine yerleşik bağımsız denetçi istedi, Nvidia da satışı serbest dört çipin Çin sevkiyatını durdurdu.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-16/halimiz-2026-12-16.mp3",
+    "audio_bytes": 9447847,
+    "duration_seconds": 787.3,
+    "guid": "halimiz-2026-12-16",
+    "notes_md": "episodes/2026-12-16/notes.md",
+    "pub_date": "2026-12-16T18:15:01+03:00"
   }
 ]
