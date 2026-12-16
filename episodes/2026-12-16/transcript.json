@@ -1,0 +1,937 @@
+{
+ "date": "2026-12-16",
+ "language": "tr",
+ "duration": 787.25,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.14,
+   "text": "Halimiz ne olacağa hoş geldiniz. Bu bölüm yapay zeka yardımıyla hazırlanmıştır."
+  },
+  {
+   "start": 4.3,
+   "end": 7.58,
+   "text": "Evet, bugün elimizde gerçekten devasa bir dosya var."
+  },
+  {
+   "start": 8.0,
+   "end": 12.98,
+   "text": "Aynen öyle. Bakın masamız yığınla rapor, haber bülteni ve yasa tasarısıyla dolu."
+  },
+  {
+   "start": 13.32,
+   "end": 22.52,
+   "text": "Küresel regulasyonlardan tutun da çip savaşlarına, ajansal yapay zekanın geldiği o çılgın son noktaya kadar devasa bir bilgi yığını var önümüzde."
+  },
+  {
+   "start": 22.98,
+   "end": 28.6,
+   "text": "Bugünkü derimlemesini incelememizde misyonumuz bu gürültünün ardındaki en değerli içgörüleri çıkarmak."
+  },
+  {
+   "start": 28.6,
+   "end": 29.46,
+   "text": "Kesinlikle."
+  },
+  {
+   "start": 29.74,
+   "end": 32.68,
+   "text": "Özellikle perde arkasında dönen oyunlar çok çarpıcı."
+  },
+  {
+   "start": 33.29,
+   "end": 34.67,
+   "text": "Pekala bunu bir açalım."
+  },
+  {
+   "start": 35.05,
+   "end": 40.67,
+   "text": "Miami'deki G20 zirvesi kelimenin tam anlamıyla bağlayıcı hiçbir yapay zeka kuralı olmadan kapandı."
+  },
+  {
+   "start": 40.77,
+   "end": 45.69,
+   "text": "Yani liderler bir odaya girdiler ve hiçbir konuda uzlaşamadan çıktılar."
+  },
+  {
+   "start": 45.89,
+   "end": 49.89,
+   "text": "Uzlaşmayı bırakın yani sorunun ne olduğu konusunda bile ortak bir dilleri yok."
+  },
+  {
+   "start": 50.21,
+   "end": 52.71,
+   "text": "Masadan Doral bildirisi diye bir şeyle kalktılar."
+  },
+  {
+   "start": 52.99,
+   "end": 54.67,
+   "text": "O meşhur bildiri."
+  },
+  {
+   "start": 54.67,
+   "end": 61.79,
+   "text": "Evet. Tamamen ulusal politikaları öne çıkaran, işte gönüllü işbirliği falan diyen, pratikte zerre kadar yaptırımı olmayan bir metin."
+  },
+  {
+   "start": 62.19,
+   "end": 66.01,
+   "text": "ABD Başkanı Trump, küresel bir regülasyon rejimini tamamen reddetti."
+  },
+  {
+   "start": 66.25,
+   "end": 71.41,
+   "text": "Doğru, masaya çok net bir tavır koydu. Hatta metindeki terminolojiyi bile değiştirtti, değil mi?"
+  },
+  {
+   "start": 71.55,
+   "end": 77.71,
+   "text": "Aynen öyle. Israrla yapay zeka yerine süper zeka, yani SI teriminin kullanılmasını istedi."
+  },
+  {
+   "start": 78.17,
+   "end": 82.71,
+   "text": "Şey, neden yapay zeka demek yerine süper zeka demek de bu kadar diretiyorlar peki?"
+  },
+  {
+   "start": 82.71,
+   "end": 86.01,
+   "text": "Çünkü meseleyi sıradan bir yazılım aracı olmaktan çıkarıyorlar."
+  },
+  {
+   "start": 86.41,
+   "end": 93.11,
+   "text": "Bunu ulusal güvenlik, jeopolitik üstünlük seviyesine, nükleer silahlar veya uzay yarışı gibi bir güç çarpanı konumuna taşıyorlar."
+  },
+  {
+   "start": 93.77,
+   "end": 97.23,
+   "text": "Yani nükleer kapasitenizi küresel bir kurula devretmek istemezsiniz tabii."
+  },
+  {
+   "start": 97.43,
+   "end": 102.51,
+   "text": "Kesinlikle. Trump'ın yaklaşımı tam olarak bu. Ama bu durum diğer liderleri epey tedirgin etti."
+  },
+  {
+   "start": 103.14,
+   "end": 108.52,
+   "text": "Tedirgin etmek biraz hafif kalıyor aslına bakarsanız. İtalya Başbakanı Meloni'nin çıkışını gördünüz mü?"
+  },
+  {
+   "start": 108.74,
+   "end": 111.12,
+   "text": "Evet. Çocuklar konusundaki o sert uyarısı."
+  },
+  {
+   "start": 111.12,
+   "end": 117.38,
+   "text": "Aynen. Teknolojinin jeopolitik bir silahtan ziyade çocuklarımızın yatak odasına giren bir yabancı olduğunu savundu."
+  },
+  {
+   "start": 117.48,
+   "end": 123.18,
+   "text": "Yani yapay zekanın çocukları için şefkat simüle eden bir gündelik yoldaş haline gelmesini çok sertleştirdi."
+  },
+  {
+   "start": 123.98,
+   "end": 129.9,
+   "text": "Hani hiçbirimiz bir çocuğu onunla ilgileniyormuş gibi yapan bir yabancıya emanet etmeyiz dedi. Çok haklı bir noktaydı aslında."
+  },
+  {
+   "start": 130.3,
+   "end": 130.48,
+   "text": "Evet."
+  },
+  {
+   "start": 130.68,
+   "end": 137.0,
+   "text": "İnsan kontrolünün kaybolması, biyolojik silah riskleri falan derken Finlandiya Cumhurbaşkanı Stap işi daha da ileri götürdü."
+  },
+  {
+   "start": 137.06,
+   "end": 139.58,
+   "text": "Açıkça yapay zeka felaketi uyarısı yaptı."
+  },
+  {
+   "start": 139.58,
+   "end": 146.6,
+   "text": "İngiltere'de konuyu 2027 dönem başkanlığında önceliklendireceğini duyurdu ama sonuçta ortada bağlayıcı tek bir yasa yok."
+  },
+  {
+   "start": 147.08,
+   "end": 153.88,
+   "text": "İşte tam da bu küresel anlaşmazlık durumu ABD'li şirketlerin kendi ulusal ve kurumsal regulasyon modellerini öne sürmesine sebep oldu."
+  },
+  {
+   "start": 154.08,
+   "end": 157.06,
+   "text": "Devletler yapamayınca şirketler biz hallederiz demeye başladı."
+  },
+  {
+   "start": 157.7,
+   "end": 162.34,
+   "text": "Opinaya yöneticileri Altman ve Brockman hemen yeni bir federal kurum önerisiyle geldiler."
+  },
+  {
+   "start": 162.74,
+   "end": 164.96,
+   "text": "Hmm, sadece denetim yapacak bir kurum mu?"
+  },
+  {
+   "start": 164.96,
+   "end": 174.06,
+   "text": "Hayır. En güçlü sistemlere yetenek sınırları koyabilecek, bağımsız denetim yapabilecek ve standartları karşılamayan projeleri tamamen durdurabilecek bir kurumdan bahsediyorlar."
+  },
+  {
+   "start": 174.34,
+   "end": 176.78,
+   "text": "Buna eşlik edecek uluslararası bir yapıda istiyorlar."
+  },
+  {
+   "start": 177.0,
+   "end": 179.58,
+   "text": "Ama Beyaz Saray ağır düzenlemelere karşı değil mi?"
+  },
+  {
+   "start": 179.76,
+   "end": 181.52,
+   "text": "Aynen. Antropik de boş durmadı."
+  },
+  {
+   "start": 181.88,
+   "end": 189.16,
+   "text": "2027 için laboratuvarların içine yerleşik bağımsız denetçileri yani IV yoğları zorunda kılacak 7 ilkeli bir yasa tasarısı önerdiler."
+  },
+  {
+   "start": 189.36,
+   "end": 190.94,
+   "text": "Öncelikleri ne peki bu tasarıda?"
+  },
+  {
+   "start": 191.52,
+   "end": 193.96,
+   "text": "Kontrol kaybı ve otomatik yapay zeka hargesi."
+  },
+  {
+   "start": 193.96,
+   "end": 196.68,
+   "text": "Ama burada büyüleyici olan şey şu."
+  },
+  {
+   "start": 196.86,
+   "end": 197.34,
+   "text": "Nedir?"
+  },
+  {
+   "start": 197.6,
+   "end": 207.44,
+   "text": "Antropik bir yandan devlete bizi denetleyin, şeffaflık şart derken, diğer yandan MTR güvenlik raporunun sansürsüz halini İngiliz parlamentosuna vermeyi reddetti."
+  },
+  {
+   "start": 207.64,
+   "end": 208.76,
+   "text": "Hem de ikinci kez."
+  },
+  {
+   "start": 208.98,
+   "end": 209.74,
+   "text": "Yok artık."
+  },
+  {
+   "start": 210.14,
+   "end": 210.84,
+   "text": "Gidiyor musunuz?"
+  },
+  {
+   "start": 210.98,
+   "end": 211.68,
+   "text": "Neden peki?"
+  },
+  {
+   "start": 212.04,
+   "end": 214.16,
+   "text": "Rakiplerini hızlandırabileceği gerekçesiyle."
+  },
+  {
+   "start": 214.48,
+   "end": 215.92,
+   "text": "Ticari sır bahanesi yani."
+  },
+  {
+   "start": 215.92,
+   "end": 224.08,
+   "text": "Şey, şirketlerin kendi kendilerini denetleyecek kuralları bizzat yazmak istemesi, sınavı hazırlayan öğrencinin kendi kağıdını okumak istemesine benzemiyor mu?"
+  },
+  {
+   "start": 224.18,
+   "end": 225.64,
+   "text": "Bu ne kadar güvenilir olabilir ki?"
+  },
+  {
+   "start": 225.86,
+   "end": 227.12,
+   "text": "Kesinlikle güvenilir Duğul."
+  },
+  {
+   "start": 227.56,
+   "end": 232.78,
+   "text": "Kendi etraflarına yasal bir duvar örüp yeni rakiplerin piyasaya girmesini engellemeye çalışıyorlar açıkçası."
+  },
+  {
+   "start": 233.02,
+   "end": 238.24,
+   "text": "Şimdi, kuralları kimin koyacağı tartışılırken asıl gücün donanımda, yani çiplerde olduğunu unutmayalım."
+  },
+  {
+   "start": 238.46,
+   "end": 240.98,
+   "text": "Donanım kısıtlamaları tarafında ortalık fena karıştı."
+  },
+  {
+   "start": 241.12,
+   "end": 243.8,
+   "text": "Evet, Nvidia'nın hamlesi gündeme bomba gibi düştü."
+  },
+  {
+   "start": 243.8,
+   "end": 252.36,
+   "text": "Nvidia, ABD ihracat kurallarına tamamen uygun olmasına rağmen satışı serbest 4 çipin Çin'e sevkiyatını aniden durdurdu."
+  },
+  {
+   "start": 252.76,
+   "end": 257.9,
+   "text": "L20 RTX Pro 5000-6000D ve aralıkta çıkacak olan 5500 modelleri."
+  },
+  {
+   "start": 258.02,
+   "end": 259.22,
+   "text": "İnanılmaz bir karar."
+  },
+  {
+   "start": 259.76,
+   "end": 265.34,
+   "text": "ByteDance, Alibaba ve Tencent'in 35 milyar doları aşan siparişleri bir gecede etkilendi."
+  },
+  {
+   "start": 265.48,
+   "end": 267.18,
+   "text": "35 milyar dolar."
+  },
+  {
+   "start": 267.74,
+   "end": 273.84,
+   "text": "Üstelik Jensen Huang hakkındaki soruşturmalar sürerken Nvidia hissesi de %3,6 düştü."
+  },
+  {
+   "start": 274.06,
+   "end": 276.72,
+   "text": "Mayıs 2025'den beri en düşük seviyesine indi."
+  },
+  {
+   "start": 277.04,
+   "end": 284.52,
+   "text": "Nvidia kendi kararıyla bu satışları durdururken ABD Temsilciler Meclisi'ndeki resmi çip kısıtlaması yasaları tamamen kilitlenmiş durumda."
+  },
+  {
+   "start": 284.96,
+   "end": 288.52,
+   "text": "Yani savunma bütçesi olan NDA tasarları falan neden takıldı yine?"
+  },
+  {
+   "start": 288.86,
+   "end": 294.42,
+   "text": "Demokratların İran Savaşı'nda sınır getirme talebi gibi tamamen alakasız politik düğümler yüzünden."
+  },
+  {
+   "start": 294.62,
+   "end": 296.92,
+   "text": "Yasa resmen 2027'ye kaldı."
+  },
+  {
+   "start": 297.18,
+   "end": 299.66,
+   "text": "İşte burası gerçekten ilginçleşiyor."
+  },
+  {
+   "start": 300.12,
+   "end": 303.48,
+   "text": "Devletin bir türlü koyamadığı yasağı şirket kendi kendine koyuyor."
+  },
+  {
+   "start": 304.0,
+   "end": 308.82,
+   "text": "Acaba Nvidia hükümetten önce davranarak bir nevi hasar kontrolü mü yapıyor?"
+  },
+  {
+   "start": 309.06,
+   "end": 309.96,
+   "text": "Kesinlikle öyle."
+  },
+  {
+   "start": 310.38,
+   "end": 311.7,
+   "text": "Devleti boşluğunu dolduruyorlar."
+  },
+  {
+   "start": 311.82,
+   "end": 312.9,
+   "text": "Ama asıl soru şu."
+  },
+  {
+   "start": 313.2,
+   "end": 315.84,
+   "text": "Çin neden bu çiplere milyarlarca dolar harcıyor?"
+  },
+  {
+   "start": 316.08,
+   "end": 316.64,
+   "text": "Evet neden?"
+  },
+  {
+   "start": 317.06,
+   "end": 319.24,
+   "text": "Bu donanımlar tam olarak ne işe yarıyor?"
+  },
+  {
+   "start": 319.6,
+   "end": 324.22,
+   "text": "Bu çipler ajan tabağını sistemleri inanılmaz bir hızla ölçeklendirmek için kullanılıyor."
+  },
+  {
+   "start": 324.78,
+   "end": 327.22,
+   "text": "Entropic'in son verilerine bakarsanız tablo çok net."
+  },
+  {
+   "start": 327.64,
+   "end": 329.84,
+   "text": "Şirkette 5300 insan çalışan var."
+  },
+  {
+   "start": 330.02,
+   "end": 333.5,
+   "text": "Buna karşılık aynı anda tam 43 bin yapay zeka ajanı çalışıyor."
+  },
+  {
+   "start": 333.7,
+   "end": 335.7,
+   "text": "Hadi canım, 43 bin ajan mı?"
+  },
+  {
+   "start": 336.12,
+   "end": 338.66,
+   "text": "İnsan çalışan sayısını 8'e falan katlamışlar."
+  },
+  {
+   "start": 338.84,
+   "end": 339.42,
+   "text": "Aynen öyle."
+  },
+  {
+   "start": 339.56,
+   "end": 342.46,
+   "text": "Ve bu ajanların %72'si tek başlarına çalışmıyor."
+  },
+  {
+   "start": 342.76,
+   "end": 345.78,
+   "text": "10 ve daha üzeri kişilik ekipler halinde faaliyet gösteriyorlar."
+  },
+  {
+   "start": 345.92,
+   "end": 347.98,
+   "text": "Yani birbirleriyle organize oluyorlar."
+  },
+  {
+   "start": 348.16,
+   "end": 348.4,
+   "text": "Evet."
+  },
+  {
+   "start": 348.92,
+   "end": 352.78,
+   "text": "100 ajanlık bir ekip, 10 ajanlık bir ekibe göre hedefe tam 10 kat daha hızlı ulaşıyor."
+  },
+  {
+   "start": 352.78,
+   "end": 357.18,
+   "text": "Ajanların yazdığı kodun bir ay sonra sistemde kalma oranı %75'e çıkmış durumda."
+  },
+  {
+   "start": 357.38,
+   "end": 359.34,
+   "text": "İnsanların yazdığı kodda bu oran kaç?"
+  },
+  {
+   "start": 359.72,
+   "end": 363.96,
+   "text": "%85 civarında yani yapay zeka ajanları resmen insan kalitesine yaklaştı."
+  },
+  {
+   "start": 364.28,
+   "end": 370.72,
+   "text": "Bu kadar güçlü ve organize olabilen ajanların yanlış ellerde nasıl bir silaha dönüşebileceğini düşünmek bile istemiyorum."
+  },
+  {
+   "start": 370.94,
+   "end": 372.86,
+   "text": "Düşünmemize gerek yok hala hazırda dönüştü bile."
+  },
+  {
+   "start": 373.24,
+   "end": 374.88,
+   "text": "Scala Technologies vakasına bakın."
+  },
+  {
+   "start": 375.32,
+   "end": 376.68,
+   "text": "Ah şu Moskovalı firma."
+  },
+  {
+   "start": 376.68,
+   "end": 383.62,
+   "text": "Evet. Başta Afrika olmak üzere yaklaşık 20 ülkede yapay zeka destekli sahte siteler ve platformlar kurmuşlar."
+  },
+  {
+   "start": 383.96,
+   "end": 385.52,
+   "text": "Ne yapıyorlar bu platformlarda?"
+  },
+  {
+   "start": 385.86,
+   "end": 390.7,
+   "text": "Genç erkekleri yüksek maaş vaadıyla ağına düşürüp doğrudan Ukrayna Savaşı'na çekmeye çalışıyorlar."
+  },
+  {
+   "start": 391.2,
+   "end": 393.44,
+   "text": "Göz göre göre asker topluyor yani bu ajanlar."
+  },
+  {
+   "start": 394.04,
+   "end": 397.3,
+   "text": "İnanılmaz. Bunu Antropik ve AI nasıl tespit etti?"
+  },
+  {
+   "start": 397.66,
+   "end": 401.22,
+   "text": "Kendi sistemlerinin bu ağlar tarafından kötüye kullanıldığını fark ettiler."
+  },
+  {
+   "start": 401.82,
+   "end": 403.78,
+   "text": "Skala ise tabii ki suçlamaları reddetti."
+  },
+  {
+   "start": 403.78,
+   "end": 408.96,
+   "text": "Bir de üste çıkıp batılı yapay zeka firmalarını Ukrayna'ya destek vermekle suçladılar değil mi?"
+  },
+  {
+   "start": 409.02,
+   "end": 411.24,
+   "text": "Aynen öyle. Klasik bir saptırma taktiği."
+  },
+  {
+   "start": 412.38,
+   "end": 417.26,
+   "text": "Sistemlerimiz dışarıdan gelen bu tarz organizasyonlara karşı zayıf. Peki içeriden ne kadar güvenli?"
+  },
+  {
+   "start": 417.9,
+   "end": 420.62,
+   "text": "Geliştiricileri vuran o kritik vite açığından bahsedelim."
+  },
+  {
+   "start": 421.44,
+   "end": 428.7,
+   "text": "CVE-2026-14-0097 kodla açık. 9.1 puanlık çok tehlikeli bir arka kapı bu."
+  },
+  {
+   "start": 429.06,
+   "end": 430.64,
+   "text": "Ne yapıyor tam olarak bu arka kapı?"
+  },
+  {
+   "start": 430.64,
+   "end": 438.1,
+   "text": "Cloud Code, OpenAI Codex ve Gemini CLI gibi yapay zeka araçlarının doğrudan kimlik bilgilerini çalmak için kullanılıyor."
+  },
+  {
+   "start": 438.3,
+   "end": 440.66,
+   "text": "Yani sistemin beynine giden anahtarları çalıyorlar."
+  },
+  {
+   "start": 441.12,
+   "end": 446.04,
+   "text": "Sadece geliştirici araçlarında değil, cebimizdeki cihazlarda da devasa sorunlar var."
+  },
+  {
+   "start": 446.34,
+   "end": 449.74,
+   "text": "iOS için yamasız bir açık yayımlandı. Hotdog adında."
+  },
+  {
+   "start": 450.16,
+   "end": 456.94,
+   "text": "Evet, iOS 15.0'dan tutun, 273 RC sürümüne kadar etkili olan bir sıfır gün. Yani zero day açığı."
+  },
+  {
+   "start": 457.81,
+   "end": 465.07,
+   "text": "Uygulamaların kendi sanal alanlarından, o meşhur sandbox içinden çıkıp diğer uygulamaların verilerine erişmesine izin veriyormuş."
+  },
+  {
+   "start": 465.29,
+   "end": 466.61,
+   "text": "Bu çok korkunç bir şey."
+  },
+  {
+   "start": 467.05,
+   "end": 471.85,
+   "text": "Sandbox dediğimiz kum havuzu, telefonunuzdaki bir uygulamanın diğerini görmesini engeller."
+  },
+  {
+   "start": 472.21,
+   "end": 482.39,
+   "text": "Eğer uygulamalarımız kum havuzundan kaçabiliyorsa, yapay zeka araçlarımızın şifreleri çalınıyorsa, teknolojiyi kilit altında tuttuğumuzu düşünmek sadece kendimizi kandırmak değil mi?"
+  },
+  {
+   "start": 482.49,
+   "end": 483.89,
+   "text": "Kesinlikle büyük bir yanılgı."
+  },
+  {
+   "start": 483.89,
+   "end": 491.49,
+   "text": "Ama bunu büyük resimle birleştirirsek, teknoloji devleri bu güvenlik açıklarını hiç aldırış etmeden modellerini geliştirmeye son sürat devam ediyor."
+  },
+  {
+   "start": 491.67,
+   "end": 493.49,
+   "text": "Evet, yeni ürünler peş peşe geliyor."
+  },
+  {
+   "start": 494.01,
+   "end": 497.51,
+   "text": "Google'ın müzik üretimi için çıkardığı Liria 4 modeli mesela."
+  },
+  {
+   "start": 497.81,
+   "end": 500.63,
+   "text": "O model gerçekten müzik endüstrisini sarsacak bir şey."
+  },
+  {
+   "start": 500.85,
+   "end": 505.19,
+   "text": "Sadece istem yazıp, işte bana bir pop şarkısı yap demekten çok daha öte."
+  },
+  {
+   "start": 505.73,
+   "end": 509.23,
+   "text": "Zaman damgalı yapı ve bölüm düzenleme özelliği falan varmış sanırım."
+  },
+  {
+   "start": 509.41,
+   "end": 510.55,
+   "text": "Sistem editing diyorlar."
+  },
+  {
+   "start": 510.83,
+   "end": 513.47,
+   "text": "Aynen. Gerçek bir stüdyo işbirlikçisi gibi çalışıyor."
+  },
+  {
+   "start": 513.47,
+   "end": 517.17,
+   "text": "Şarkının belirli bir saniyesindeki belirli bir enstrümanı değiştirtebiliyorsunuz."
+  },
+  {
+   "start": 517.61,
+   "end": 521.47,
+   "text": "Müthişmiş. Bu arada karar modelleri tarafında da hareketlilik var."
+  },
+  {
+   "start": 521.67,
+   "end": 525.37,
+   "text": "Nvidia, ajanların kullanması için yeni Nemotron karar modelini çıkardı."
+  },
+  {
+   "start": 525.65,
+   "end": 527.57,
+   "text": "İki farklı mod seçeneğiyle sundular bunu."
+  },
+  {
+   "start": 527.85,
+   "end": 533.71,
+   "text": "Karar modelleri sadece metin üreten dil modellerinden farklı olarak eylem planı yapıp uygulayabiliyor."
+  },
+  {
+   "start": 534.09,
+   "end": 536.15,
+   "text": "Yeri gelmişken şeffaf bir not düşelim."
+  },
+  {
+   "start": 536.49,
+   "end": 540.03,
+   "text": "Aynı gün Google'ın da bir karar modeli çıkardığına dair söylentiler dolaştı ama"
+  },
+  {
+   "start": 540.03,
+   "end": 544.41,
+   "text": "bizim kendi masamızdaki doğrulanmış kaynaklarda sadece Nvidia'nın modeli yer alıyor."
+  },
+  {
+   "start": 544.61,
+   "end": 544.95,
+   "text": "Doğru."
+  },
+  {
+   "start": 545.51,
+   "end": 550.13,
+   "text": "Bu, devasa modellerin gelişmesi için sürekli yeni ve kaliteli içeriğe ihtiyaçları var."
+  },
+  {
+   "start": 550.61,
+   "end": 553.63,
+   "text": "İşte New York Times'in Google hamlesi tam da bu noktada devreye giriyor."
+  },
+  {
+   "start": 553.95,
+   "end": 558.11,
+   "text": "İçeriklerini Google'ın yapay zeka ürünlerine çok yıllı bir sözleşmeyle lisansladılar."
+  },
+  {
+   "start": 558.39,
+   "end": 561.39,
+   "text": "İşin ilginç yanı, anlaşmada eğitim kelimesi geçmiyor."
+  },
+  {
+   "start": 561.71,
+   "end": 566.81,
+   "text": "Sadece özelliklerde kullanım diyorlar ama sonuçta devasa bir veri havuzunu Google'a açtılar."
+  },
+  {
+   "start": 567.54,
+   "end": 573.1,
+   "text": "NYT'nin OpenAI ve Microsoft'ta açtığı telif davaları hala sürerken, Google ile anlaşmaları."
+  },
+  {
+   "start": 573.28,
+   "end": 574.96,
+   "text": "Peki tüm bunlar ne anlama geliyor?"
+  },
+  {
+   "start": 575.3,
+   "end": 578.84,
+   "text": "Yayın evleri bir devle masaya otururken diğerini dava ediyor."
+  },
+  {
+   "start": 578.96,
+   "end": 582.96,
+   "text": "Bu bir telif savaşı mı yoksa en yüksek teklifi vereni seçme stratejisi mi?"
+  },
+  {
+   "start": 583.52,
+   "end": 586.8,
+   "text": "Bence tamamen en yüksek teklifi vereni seçme stratejisi."
+  },
+  {
+   "start": 587.3,
+   "end": 591.54,
+   "text": "Ellerindeki veriyi bir silah gibi kullanarak pazarın kurallarını kendilerine göre büküyorlar."
+  },
+  {
+   "start": 592.12,
+   "end": 597.76,
+   "text": "Yapay zeka sadece metin veya müzik değil, doğrudan fiziksel dünyamızı ve yasal çerçevelerimizi de hızla etkiliyor."
+  },
+  {
+   "start": 598.08,
+   "end": 600.74,
+   "text": "Evet, somut dünyayı etkileri artık yatsınamaz boyutta."
+  },
+  {
+   "start": 601.34,
+   "end": 607.72,
+   "text": "AB üye devletleri Tesla'nın destekli sürüş sistemine, yani Tesla Assisted Driving'e nitelikli çoğunlukla onay verdi."
+  },
+  {
+   "start": 608.16,
+   "end": 609.54,
+   "text": "Bazı kısıtlamalarla tabii."
+  },
+  {
+   "start": 610.12,
+   "end": 615.96,
+   "text": "Hız sınırı en fazla %10 aşılabilecek ve 130 km hızın üzerinde ellerin direksiyonunda olması zorunlu tutuldu."
+  },
+  {
+   "start": 616.1,
+   "end": 620.7,
+   "text": "Fiziksel dünyadaki bu ilerlemelere karşın ABD Senatosu'nda çok sert tasarılar gündemde."
+  },
+  {
+   "start": 620.7,
+   "end": 623.0,
+   "text": "Frontier Model Visibility Act bunlardan biri."
+  },
+  {
+   "start": 623.58,
+   "end": 632.32,
+   "text": "Banks ve Kim tarafından sunulan tasarı, Ticaret Bakanlığı'na büyük kapalı yapay zeka modellerini ulusal güvenlik riski durumunda durdurma yetkisi veriyor."
+  },
+  {
+   "start": 632.54,
+   "end": 636.2,
+   "text": "Evet, 72 saat içinde bildirim şartıyla 30 güne kadar durdurabiliyorlar."
+  },
+  {
+   "start": 636.6,
+   "end": 642.0,
+   "text": "Senator Hawley ise işi bir adım daha ileri götürdü. Çin'e karşı tamamen bir izolasyon hedefliyor."
+  },
+  {
+   "start": 642.34,
+   "end": 650.36,
+   "text": "No AI Chips to China Act tasarısı sadece çip ihracatını değil, Çin'de yapay zeka araştırmasını ve yatırımını tamamen yasaklamayı öneriyor."
+  },
+  {
+   "start": 650.36,
+   "end": 654.18,
+   "text": "Yani ülkeyi teknolojik olarak tamamen bir karantinaya almak istiyorlar."
+  },
+  {
+   "start": 654.42,
+   "end": 657.04,
+   "text": "Sadece ABD değil Avrupa'da da yaptırımlar devrede."
+  },
+  {
+   "start": 657.14,
+   "end": 660.28,
+   "text": "Fransa Rekabet Kurumu Meta'ya devasa bir ceza kesti."
+  },
+  {
+   "start": 660.7,
+   "end": 662.32,
+   "text": "Evet, 275 milyon euro."
+  },
+  {
+   "start": 662.74,
+   "end": 666.78,
+   "text": "Gerekçesi de bağımsız reklam doğrulama şirketlerine adil erişim vermemesi."
+  },
+  {
+   "start": 666.94,
+   "end": 671.9,
+   "text": "Küresel yaptırımlar, cezalar, kısıtlamalar böyle sürerken ülkeler kendi çözümlerini de üretiyor."
+  },
+  {
+   "start": 672.08,
+   "end": 673.56,
+   "text": "Türkiye'de de önemli bir gelişme var."
+  },
+  {
+   "start": 673.9,
+   "end": 676.66,
+   "text": "Yerli büyük dil modeli Bilge'nin entegrasyonu."
+  },
+  {
+   "start": 676.66,
+   "end": 682.02,
+   "text": "Aynen öyle. Bilge, İletişim Başkanlığı'nın uluslararası medya takip sistemi UMI'ye entegre edildi."
+  },
+  {
+   "start": 682.34,
+   "end": 686.36,
+   "text": "Üstelik gazeteciler için özel bir basın dil modeli geliştirilmeye başlanmış."
+  },
+  {
+   "start": 686.62,
+   "end": 692.24,
+   "text": "Bu regulasyon baskılarına, cezalara ve kıyasıya rekabete rağmen pazar çok ilginç tepkiler veriyor aslında."
+  },
+  {
+   "start": 692.6,
+   "end": 699.26,
+   "text": "Bu önemli bir soruyu gündeme getiriyor. Onca kısıtlama, soruşturma ceza varken yatırımcı ne düşünüyor? Kaçıyorlar mı?"
+  },
+  {
+   "start": 699.26,
+   "end": 707.76,
+   "text": "Asla kaçmıyorlar. Entropik hisseleri o 303 milyon payın satış kısıtlamasının yani lock-up süresinin kalktığı gün dev bir satış dalgası yemedi."
+  },
+  {
+   "start": 708.06,
+   "end": 714.22,
+   "text": "Tam tersine %4,9 artışla 129 dolar 22 centten kapanarak rekor kırdı."
+  },
+  {
+   "start": 714.48,
+   "end": 719.12,
+   "text": "Yapay zekanın tabana ne kadar yayıldığının en büyük kanıtı da Microsoft tarafında yaşandı."
+  },
+  {
+   "start": 719.2,
+   "end": 721.86,
+   "text": "Evet, co-paylatın kullanıcı sayıları inanılmaz."
+  },
+  {
+   "start": 722.1,
+   "end": 727.98,
+   "text": "Haftalık ticari kullanıcı sayısı sadece bir yılda iki kattan fazla artarak 80 milyonu aştı."
+  },
+  {
+   "start": 727.98,
+   "end": 741.18,
+   "text": "80 milyon beyaz yakalı, milyonlarca kullanıcı ve milyarlarca dolarlık yatırım söz konusu. Tasarılar, cezalar ve ambargolar bu devasa hız trenini durdurmaya çalışan küçük birer el freni olmaktan öteye geçebilir mi?"
+  },
+  {
+   "start": 741.6,
+   "end": 750.74,
+   "text": "Zor görünüyor. Çünkü dinleyicilerimizin üzerinde düşünmesi gereken asıl konu şu. Bugün 80 milyon insan ve 43 bin yapay zeka ajanı aynı anda çalışıyor."
+  },
+  {
+   "start": 750.92,
+   "end": 751.24,
+   "text": "Doğru."
+  },
+  {
+   "start": 751.24,
+   "end": 764.68,
+   "text": "Peki çok yakın bir gelecekte sizin kişisel yapay zeka asistanınız gidip Entropy'nin ajanlarıyla veya Co-Pilot ile doğrudan iletişime geçtiğinde yani sizin adınıza kararlar almaya başladığında kontrol hala bizde mi olacak?"
+  },
+  {
+   "start": 765.06,
+   "end": 770.42,
+   "text": "İşte bu geceleri uykumuzu kaçırması gereken gerçek soru. Yarın sabah yeni bölümde görüşmek üzere."
+  },
+  {
+   "start": 770.58,
+   "end": 771.22,
+   "text": "Görüşmek üzere."
+  },
+  {
+   "start": 771.38,
+   "end": 778.18,
+   "text": "Programımızı Spotify, Apple Podcast, YouTube, Amazon Music, Deezer ve dinlediğiniz tüm diğer platformlarda takip etmeyi unutmayın."
+  },
+  {
+   "start": 778.18,
+   "end": 782.68,
+   "text": "bölüm notlarımıza ve kaynaklara halimiz.derinbay.com adresinden ulaşabilirsiniz."
+  },
+  {
+   "start": 782.9,
+   "end": 785.26,
+   "text": "Bu bölüm yapay zeka yardımıyla hazırlanmıştır."
+  },
+  {
+   "start": 785.36,
+   "end": 786.86,
+   "text": "Bizi dinlediğiniz için teşekkürler."
+  }
+ ]
+}

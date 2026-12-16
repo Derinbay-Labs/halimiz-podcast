@@ -1,0 +1,779 @@
+1
+00:00:00,000 --> 00:00:01,840
+Halimiz ne olacağı hoş geldiniz.
+
+2
+00:00:02,080 --> 00:00:04,520
+Bu bölüm yapay zeka yardımıyla hazırlanmıştır.
+
+3
+00:00:04,800 --> 00:00:06,300
+Aynen, herkese merhabalar.
+
+4
+00:00:06,520 --> 00:00:10,960
+Bugün elimizde devasa bir veri ve haber yığını var sizler için.
+
+5
+00:00:11,200 --> 00:00:19,400
+Yani paranın, jeopolitiğin ve günlük hayatımızın en mahrem köşelerine kadar sızan yapay zekanı çarpıştığı bir günü derinlemesine inceleyeceğiz.
+
+6
+00:00:20,060 --> 00:00:28,020
+Bugünkü bilgi yolculuğumuzda hani o teknoloji devlerinin dünyayı kurtarıyoruz kibrinin gerçek dünyanın duvarlarına nasıl çarptığını göreceğiz.
+
+7
+00:00:28,260 --> 00:00:28,900
+Kesinlikle.
+
+8
+00:00:28,900 --> 00:00:38,740
+Sadece teknolojik gelişmeleri değil hani insan doğasını, o küresel güç savaşlarını, devletlerin panik halinde yaptığı hamleleri de çok net göreceğimiz bir inceleme olacak bu.
+
+9
+00:00:38,920 --> 00:00:44,680
+O zaman hiç vakit kaybetmeden piyasalarla yani paranın konuştuğu o devasa krizle başlayalım.
+
+10
+00:00:44,940 --> 00:00:47,360
+Başlayalım çünkü orada ciddi bir sarsıntı var.
+
+11
+00:00:47,780 --> 00:00:50,440
+Valla geçmişte hep şey derdik hani balon sünüyor falan.
+
+12
+00:00:50,820 --> 00:00:55,840
+Ama ben bugünkü durumu kasasında aniden fiş kalmayan bir kumarhaneye benzetiyorum açıkçası.
+
+13
+00:00:56,340 --> 00:00:57,700
+Çok doğru bir benzetme.
+
+14
+00:00:57,700 --> 00:01:12,560
+Çünkü Wall Street kelimenin tam anlamıyla sarsıldı. Yani DAV %3 civarı, COSP %4.9 düştü, NASDAQ, S&P 500 falan sert kayıplar yaşadı. Ama asıl olay, asıl darbe Nvidia'da yaşandı.
+
+15
+00:01:12,800 --> 00:01:14,840
+Tabii o meşhur prim meselesi.
+
+16
+00:01:14,840 --> 00:01:22,380
+Aynen öyle. Hani Jensen Huang'ın dönüşüyle şirkete bir trilyon dolarlık bir Huang firme eklenmişti ya, o prim tamamen silindi gitti.
+
+17
+00:01:22,860 --> 00:01:27,940
+Yüzde beş buçuk kayıpla çakıldılar. Eski Hynix, Samsung falan da fena darbe aldı.
+
+18
+00:01:28,420 --> 00:01:34,940
+Şimdi burada bu düşüşün sadece basit bir piyasa düzeltmesi olmadığını çok iyi anlamamız gerekiyor bence.
+
+19
+00:01:35,460 --> 00:01:37,080
+Yani yapısal bir sorun mu var diyorsun?
+
+20
+00:01:37,080 --> 00:01:47,940
+Kesinlikle öyle. Fed'in faiz arttırımı falan sadece tetikleyici oldu. Asıl mesele bu yapay zeka altyapısının o devasa yatırımların sürdürülebilirliğine dair artan korkular.
+
+21
+00:01:48,400 --> 00:01:53,880
+Teknoloji devlerinin o biz sınırsız büyüyeceğiz kibri var ya işte o kibir sonunda duvara tosladı.
+
+22
+00:01:54,040 --> 00:02:06,800
+Ama bak burada araya gireceğim. Hani şey diyeceksin belki ama Broadcom 2027 yapay zeka çip geliri tahminini 125 milyar dolara çıkardı. Bu yıkımın ortasındaki tek teselli gibi duruyor. Yani bu bir tezat değil mi?
+
+23
+00:02:07,080 --> 00:02:12,100
+Valla bence tezat değil. Çünkü Broadcom olayın altyapısını o tesisatı döşeyen taraf.
+
+24
+00:02:12,280 --> 00:02:20,140
+Yatırımlar mecburen devam ediyor ama sorun donanımı alacak olan şirketlerin, o Neo Cloud dediğimiz ortakların sermaye bulamaması.
+
+25
+00:02:20,460 --> 00:02:22,300
+Elektrit ve arazi bulamıyorlar artık.
+
+26
+00:02:22,480 --> 00:02:24,100
+Tam da o konuya girecektim.
+
+27
+00:02:24,180 --> 00:02:26,920
+O bahsettiğin fiziksel sınırları, beton ve çeliğe.
+
+28
+00:02:27,020 --> 00:02:28,600
+Orada işler fena karıştı.
+
+29
+00:02:28,940 --> 00:02:32,260
+İnanılmaz karıştı hem de. İkinci haberimiz tam da bununla ilgili.
+
+30
+00:02:32,260 --> 00:02:38,080
+İngiliz şirket Nscale, Batı Virginia'daki o devasa Monarch kampüsünde inşaatı tamamen durdurdu.
+
+31
+00:02:38,220 --> 00:02:39,660
+İnşaat durdu çünkü para bitti.
+
+32
+00:02:40,180 --> 00:02:42,380
+Aynen öyle. Proje finansmanı bulamadılar.
+
+33
+00:02:42,780 --> 00:02:45,080
+Dinleyicilerimiz için şöyle canlandırayım gözlerinde.
+
+34
+00:02:45,460 --> 00:02:47,880
+Hani bu tesis 8 gigawatt kapasiteli olacaktı.
+
+35
+00:02:48,140 --> 00:02:52,920
+Ve Antropic buradaki Nvidia çiplerini barındırmak için tam 45 milyar dolar harcayacaktı.
+
+36
+00:02:53,220 --> 00:02:55,260
+Şimdi bu proje 2027'ye sarktı.
+
+37
+00:02:55,760 --> 00:02:59,700
+Yani dünyanın en hızlı arabasını yapıyorsun ama yola çıkacakken benzinin bitiyor.
+
+38
+00:03:00,120 --> 00:03:01,180
+Çok güzel özetlediniz.
+
+39
+00:03:01,180 --> 00:03:03,660
+8 gigawatt devasa bir rakam.
+
+40
+00:03:03,820 --> 00:03:05,940
+Koca bir şehrin elektriğinden bahsediyoruz.
+
+41
+00:03:06,360 --> 00:03:10,500
+Hani firmalar o şımarıkça ne kadar büyük o kadar iyi diyerek girdiler bu yarışa.
+
+42
+00:03:10,680 --> 00:03:13,200
+Ama doğanın da ekonominin de bir sınırı var.
+
+43
+00:03:13,560 --> 00:03:19,280
+Nvidia Bankası dediğimiz o çip teminatlı finansman modeli de kelimenin tam anlamıyla çöküyor şu an.
+
+44
+00:03:19,480 --> 00:03:26,200
+İşte bu finans ve alt yapı krizinden şirketin tam kalbindeki şahsa Janssen Huang'ın kendisine geçelim.
+
+45
+00:03:26,380 --> 00:03:28,320
+Çünkü burası gerçekten çok ilginçleşiyor.
+
+46
+00:03:28,520 --> 00:03:30,180
+İstihbarat komitesi olayı değil mi?
+
+47
+00:03:30,180 --> 00:03:38,400
+Evet. Hoang, Temsilciler Meclisi İstihbarat Komitesi'ndeki o gizli oturumda kelimenin tam anlamıyla ter döktü ve yazılı bir itirafta bulundu.
+
+48
+00:03:38,780 --> 00:03:45,120
+Çin istihbaratıyla bağlantılı olduğu düşünülen Ellie Swang ile ilişkisini ciddi bir kişisel hata olarak kabul etti.
+
+49
+00:03:45,380 --> 00:03:46,820
+Yok artık, yazılı itiraf ha?
+
+50
+00:03:47,240 --> 00:03:54,680
+Evet, dahası var. Kişisel cihazlarını koruyamadığını ve en vahimi Nvidia çiplerinin Çin'e saptırıldığını resmen kabul etti.
+
+51
+00:03:54,680 --> 00:03:57,740
+Bu muazzam bir karşı istihbarat başarısızlığı.
+
+52
+00:03:58,120 --> 00:04:01,060
+Hymes ve Crawford da komitede bunu açıkça belirttiler zaten.
+
+53
+00:04:01,580 --> 00:04:08,080
+Çin gibi devletlerin yapay zekayı kendi emelleri için kullanmak adına bu tür insani zaafları nasıl kullandığını görüyoruz.
+
+54
+00:04:08,520 --> 00:04:14,360
+Huang'ın ulusal güvenlik yerine kendi karını, kişisel kibrini ön plana koyması gerçekten inanılmaz bir skandal.
+
+55
+00:04:14,920 --> 00:04:17,440
+Hemen peşinden yeni önlemler açıkladılar gerçi.
+
+56
+00:04:17,980 --> 00:04:21,780
+Yeni Vera Rubin çiplerinin mülkiyeti ömür boyu Nvidia'da kalacakmış.
+
+57
+00:04:21,780 --> 00:04:26,380
+Bir de Fleet Intelligence ile çiplerin konumu donanımsal olarak doğrulanacakmış falan.
+
+58
+00:04:26,680 --> 00:04:29,160
+Açıkçası bunlar tamamen göz boyama çabaları.
+
+59
+00:04:29,340 --> 00:04:30,960
+Geç kalınmış panik hamleleri yani.
+
+60
+00:04:31,500 --> 00:04:35,060
+Çip Çin'in eline geçtikten sonra konumunu doğrulasan ne yazar?
+
+61
+00:04:35,300 --> 00:04:36,120
+Orası kesin.
+
+62
+00:04:36,460 --> 00:04:41,120
+Peki hani tepedeki bu kurumsal hatalar, bu şımarıklıklar bir yana halk ne düşünüyor sence?
+
+63
+00:04:41,500 --> 00:04:43,120
+O çok ayrı bir boyut.
+
+64
+00:04:43,300 --> 00:04:48,660
+Antropik 180 ülkede tam 490.074 kullanıcıyla devasa bir anket yaptı.
+
+65
+00:04:48,780 --> 00:04:51,480
+Sizce insanlar yapay zekadan en çok ne istiyor?
+
+66
+00:04:51,810 --> 00:04:57,610
+Bak çok çarpıcı. Yüksek gelirli ülkelerin %32'si daha güvenli yapay zeka diyor.
+
+67
+00:04:57,930 --> 00:05:03,010
+Düşük gelirli ülkelerde ise %27 ile en büyük talep daha iyi erişim ve ucuzluk.
+
+68
+00:05:03,230 --> 00:05:06,350
+İşte bu veride muazzam bir psikolojik çelişki var.
+
+69
+00:05:06,650 --> 00:05:13,070
+İnsanlar kendi hayatlarındaki, kendi ekonomik durumlarındaki değişimi %76 oranında olumlu buluyorlar.
+
+70
+00:05:13,150 --> 00:05:14,590
+Evet bana faydası oldu diyorlar.
+
+71
+00:05:14,690 --> 00:05:19,630
+Aynen ama başkalarının deneyimlerini duyduklarında büyük oranda olumsuz karşılıyorlar.
+
+72
+00:05:19,630 --> 00:05:26,430
+Yani bana yaradı ama işte dünyaya zarar veriyor, başkasının işini elinden alıyor gibi müthiş ikiyüzlü bir algı var ortada.
+
+73
+00:05:26,970 --> 00:05:33,070
+E tabii insanların bu güvenlik talebiyle laboratuvarların gerçekteki hali arasında da inanılmaz bir kara mizah var şu an.
+
+74
+00:05:33,570 --> 00:05:35,090
+Axios'un haberi tam evlere şendik.
+
+75
+00:05:35,230 --> 00:05:37,170
+O haberi okurken gerçekten inanamadım.
+
+76
+00:05:38,030 --> 00:05:46,950
+Ya düşünün OpenAI, Antropic, Google falan o en güçlü öncü modellerini, o kıyamet makinelerini Bay Area'daki sıradan gevşek korunan ofislerde geliştiriyormuş.
+
+77
+00:05:47,250 --> 00:05:49,210
+Kapıda ciddi bir güvenlik görevlisi bile yok.
+
+78
+00:05:49,210 --> 00:05:51,710
+Uzaktan dizüstü bilgisayarlarla erişim sağlıyorlar.
+
+79
+00:05:52,210 --> 00:05:56,870
+Valla ulusal güvenlik ajansı yani NSA bu konuda dehşete düşmekte yüzde yüz haklı.
+
+80
+00:05:57,210 --> 00:06:03,650
+Sen dünyayı değiştirecek güçte siber silah olabilecek şeyler inşa ediyorsun ama kapıya bir güvenlik bile koymuyorsun.
+
+81
+00:06:03,810 --> 00:06:09,150
+Bu teknoloji sektörünün biz her şeyi en iyi biliriz şımarıklığının kesinlikle zirvesi.
+
+82
+00:06:09,350 --> 00:06:12,810
+Devlet de bu güvenlik açığına çok sert bir tepki vermeye hazırlanıyor tabii.
+
+83
+00:06:13,330 --> 00:06:15,450
+Trace Act adlı bir yasa tasarısı var gündemde.
+
+84
+00:06:15,450 --> 00:06:19,830
+Açık kaynak modellere müşterin itanı yani KYC zorunluluğu getiriyorlar.
+
+85
+00:06:19,970 --> 00:06:21,910
+Yine o hantal devlet refleksleri.
+
+86
+00:06:22,010 --> 00:06:22,610
+Aynen öyle.
+
+87
+00:06:22,990 --> 00:06:31,390
+Hugging Face veya GitHub'tan özellikle Çin, İran, Kuzey Kore bağlantılı veya belli bir eşiği aşan modelleri indirenlerin kimliği doğrulanacakmış.
+
+88
+00:06:31,850 --> 00:06:35,170
+Platformlara 50 bin, kullanıcılara 10 bin dolar ceza kesilecek.
+
+89
+00:06:35,470 --> 00:06:40,370
+Ya bu yasakçı zihniyet açık kaynak ekosistemini boğmaktan başka hiçbir işe yaramaz ki.
+
+90
+00:06:40,650 --> 00:06:45,250
+Sen sanıyor musun ki kötü niyetli bir devlet aktörü, Çinli bir hacker gidip kimliğini doğrulayacak.
+
+91
+00:06:45,450 --> 00:06:50,970
+Peer-to-peer ağlarla, uçtan ucuya dosya paylaşımıyla bu kuralların etrafından saniyeler içinde dolanırlar.
+
+92
+00:06:51,170 --> 00:06:54,810
+Olan yine evinde model denemeye çalışan bağımsız araştırmacıya olacak yani.
+
+93
+00:06:54,930 --> 00:06:55,610
+Kesinlikle.
+
+94
+00:06:56,750 --> 00:07:03,730
+Devletler teknolojinin o akıllı anma sızını 1990'ların bürokrasisiyle o tozlu raflardaki yöntemlerle yakalamaya çalışıyor.
+
+95
+00:07:04,090 --> 00:07:12,810
+Devletler o açık kaynak modelleri bürokrasiyle kilitlemeye çalışa dursun, dev şirketler o sırada kendi kapalı modellerini her yeri sızdırıyorlar sessiz sedasız.
+
+96
+00:07:12,890 --> 00:07:15,190
+Sızdırmak ne kelime adeta işgal ediyorlar.
+
+97
+00:07:15,450 --> 00:07:20,670
+Google, 30 günlük bir pilot programla en güçlü sürümü olan AI Ultra'yı harici ajanlara açtı.
+
+98
+00:07:20,770 --> 00:07:22,170
+Hem de API anahtarı olmadan.
+
+99
+00:07:22,770 --> 00:07:28,050
+AMP, Versilin, FX'i, Hermes gibi 7 harici kodlama ajanı artık Google'ın gücünü kullanacak.
+
+100
+00:07:28,330 --> 00:07:34,610
+Şöyle düşünün, bir lüks kulüp üyeliğiniz var ve artık o üyelik şehirdeki tüm restoranlarda geçerli olmaya başlıyor.
+
+101
+00:07:34,910 --> 00:07:39,270
+İşte bu strateji, abonelik modelinin geleceği için ölüm kalım meselesi.
+
+102
+00:07:39,390 --> 00:07:43,710
+Google, kendi kapalı ekosisteminden çıkıp, benim beynim her yerde olsun diyor.
+
+103
+00:07:43,710 --> 00:07:50,330
+Üçüncü taraf ajanlara entegre olarak o kapalı ve açık ekosistem savaşlarında çok sinsi bir alan kazanıyor.
+
+104
+00:07:50,490 --> 00:07:53,190
+Sadece yazılımlara değil fiziksel dünyaya da giriyorlar.
+
+105
+00:07:53,370 --> 00:07:54,350
+Arabalarımıza kadar.
+
+106
+00:07:54,950 --> 00:07:57,650
+Rivian araçlarına Entropic'in kludunu getireceğini duyurdu.
+
+107
+00:07:57,810 --> 00:07:59,190
+Otonum araçlara klud mu?
+
+108
+00:07:59,470 --> 00:08:00,550
+Evet, dahası var.
+
+109
+00:08:00,970 --> 00:08:06,430
+R2 SUV tabanlı direksiyonu bile olmayan tamamen amacı önelik D2 robot taksisini tanıttılar.
+
+110
+00:08:06,910 --> 00:08:10,130
+Uber platformu için tam 50 bin adet üretilmesi planlanıyormuş.
+
+111
+00:08:10,230 --> 00:08:11,250
+Bak bu çok kritik.
+
+112
+00:08:11,250 --> 00:08:16,310
+Yapay zeka artık sadece o bilgisayar ekranında sana kod yazan, metin üreten bir şey değil.
+
+113
+00:08:16,550 --> 00:08:21,470
+Tonlarca ağırlığındaki metal kütleleri olarak fiziksel dünyamıza, sokaklarımıza indi.
+
+114
+00:08:21,570 --> 00:08:23,850
+Seni A noktasından B noktasına götürüyor artık.
+
+115
+00:08:23,990 --> 00:08:29,630
+Aynen. Ve bu korkunç bir toplumsal güven testi demek. Sokakta direksiyonsuz, devasa makineler dolaşacak.
+
+116
+00:08:29,890 --> 00:08:33,410
+Ve bu devler yeniyi getirirken eskiye de zerre acımıyorlar.
+
+117
+00:08:33,850 --> 00:08:41,050
+Open AI, chat GPT'deki o eski ses modlarını tamamen kapatıyor. Sadece yeni nesil GPT Live sistemine geçecekler.
+
+118
+00:08:41,250 --> 00:08:47,530
+Eski API sürümlerinin mesela orijinal GPT-5 ve O3'ün fişini hiç gözünün yaşına bakmadan çekiyorlar.
+
+119
+00:08:47,790 --> 00:08:51,550
+Çünkü teknoloji dünyasında amansız bir ilerleme dayatması var.
+
+120
+00:08:51,650 --> 00:08:54,130
+Geriye dönük uyumluluk falan kimsenin umurunda değil.
+
+121
+00:08:54,350 --> 00:09:00,730
+Kullanıcıyı sürekli en yeniye dolayısıyla o en maliyetli, en çok veri tüketen modellere itmek zorundalar.
+
+122
+00:09:00,970 --> 00:09:05,090
+Tüketici tarafından kurumsal tarafa geçersek, meta'nın hamlesi de çok sinsi.
+
+123
+00:09:05,090 --> 00:09:12,330
+Kişisel ajanı MUSE'u sessiz sedasız Adobe, HubSpot, Zendesk gibi devasa iş platformlarıyla entegre edildi.
+
+124
+00:09:12,530 --> 00:09:14,410
+İşte burada büyük resmi görmeliyiz.
+
+125
+00:09:14,870 --> 00:09:17,310
+Meta sadece sosyal medya şirketi değil artık.
+
+126
+00:09:17,590 --> 00:09:23,330
+Kurumsal iş akışlarının tam kalbine, beyaz yakalıların günlük rutinlerini o ajanları yerleştiriyor.
+
+127
+00:09:23,650 --> 00:09:28,830
+İşe giriyorsun e-postanı, müşteri ilişkilerini, her şeyini yapay zeka hallediyor.
+
+128
+00:09:29,090 --> 00:09:31,730
+Beyaz yakalı iş gücü tamamen ele geçiriliyor.
+
+129
+00:09:31,730 --> 00:09:38,470
+Şirketler iş hayatına sızarken devletler cephesinde de yapay zekayı merkezi bir kontrol gücü olarak gören ülkeler var.
+
+130
+00:09:38,910 --> 00:09:46,650
+TikTok'un ana şirketi ByteDance'de CEO Liang Rubo yeniden yapılanmayla Seed adlı büyük model biriminin yönetimini bizzat devraldı.
+
+131
+00:09:47,070 --> 00:09:54,310
+Çinli şirketler için bu iş bir oyun değil. Onlar yapay zekayı yan ürünü olarak değil, Çin devletinin bir beka meselesi olarak görüyor.
+
+132
+00:09:54,450 --> 00:09:56,170
+Doğrudan devlet emri gibi yani değil mi?
+
+133
+00:09:56,170 --> 00:10:03,590
+Kesinlikle. Devlet güdümlü teknoloji hırsı şirketlerin organizasyon şemasını bile böyle diktatöryel bir şekilde değiştirebiliyor işte.
+
+134
+00:10:03,770 --> 00:10:06,510
+Zaten Çin durmuyor. Ambargoları falan da takmıyorlar.
+
+135
+00:10:07,010 --> 00:10:15,410
+Wall Street Journal'ın haberine göre Çinli şirketler ABD'deki yasaklı Nvidia çiplerine Güneydoğu Asya üzerinden kiralama yoluyla uzaktan erişiyormuş.
+
+136
+00:10:15,550 --> 00:10:21,270
+Bak bölümün başında konuştuğumuz o Huang'ın çipler saptırıldığı itirafı tam da bununla ilgili işte.
+
+137
+00:10:21,690 --> 00:10:25,530
+Amerika'nın ihracat kontrolleri resmen bir köstebek vurmacı oyununa döndü.
+
+138
+00:10:25,530 --> 00:10:27,010
+Bir kapanıyor, diğeri açılıyor.
+
+139
+00:10:27,030 --> 00:10:35,670
+Aynen. Devletler bu yapay zeka yarışında hiçbir kural tanımıyor. Bu kadar hilekar, bu kadar etik dışı davranmaları küresel güvenlik için muazzam bir tehdit.
+
+140
+00:10:36,010 --> 00:10:42,530
+Bütün bu kaosun, bu distopyanın ortasında Avrupa insanı korumaya bir nevi frene basmaya çalışıyor.
+
+141
+00:10:42,670 --> 00:10:44,490
+Oradan mantıklı bir ses geldi sonunda.
+
+142
+00:10:44,490 --> 00:10:57,010
+Evet, ABS TİTAM komiseri Roxana Minzatu, şirketlerin İK süreçlerini, o işe alım kararlarını tamamen yapay zekaya bırakmaması gerektiğini, mutlaka bir insan denetiminin şart olduğunu vurgulayan kuralları hatırlattı.
+
+143
+00:10:57,070 --> 00:11:06,670
+Bu o kadar hayati bir duruş ki, insan hayatına, senin benim kariyerimi, o ruhsuz algoritmalara, kod sıtırlarına teslim etme tehlikesine karşı muazzam bir direniş bu.
+
+144
+00:11:07,050 --> 00:11:11,450
+İşe alım kararı gibi devasa bir etik sorumluluğu makineye devredemezsin.
+
+145
+00:11:12,230 --> 00:11:15,290
+İnsan aviğini korumaya çalışıyorlar ama sermayeyi dinlemiyor.
+
+146
+00:11:15,450 --> 00:11:17,790
+Paralar hala yapay zekaya akmaya devam ediyor.
+
+147
+00:11:18,170 --> 00:11:22,310
+Düşünün, eski palantir yöneticilerinin kurduğu Conduct adlı bir girişim var.
+
+148
+00:11:22,510 --> 00:11:25,510
+Sadece kurumsal yazılım mimarilerini analiz ediyorlar.
+
+149
+00:11:25,770 --> 00:11:30,790
+Ve 1,35 milyar dolar değerlemeye ulaşıp 100 milyon dolar yatırım aldılar.
+
+150
+00:11:30,970 --> 00:11:35,230
+Ya bu şey gibi, hani o altına hücum dönemindeki kazma kürek satıcıları var ya.
+
+151
+00:11:35,310 --> 00:11:36,770
+Evet, en çok onlar kazanmıştı.
+
+152
+00:11:36,810 --> 00:11:37,970
+Tam olarak o hesap işte.
+
+153
+00:11:37,970 --> 00:11:41,730
+Yapay zekalar artık kod yazarken devasa hatalar yapıyor.
+
+154
+00:11:41,990 --> 00:11:49,030
+Conduct gibi şirketler de bu yapay zekanın batındığı mimarileri yine yapay zeka ile düzeltmek için milyarlar kazanıyor.
+
+155
+00:11:49,330 --> 00:11:52,090
+Kendi yarattığı sorunu çözen bir ekonomi. İnanılmaz.
+
+156
+00:11:52,270 --> 00:11:55,190
+Bir de günlük hayatımızdaki mesajlaşmalara sızanlar var.
+
+157
+00:11:55,610 --> 00:12:03,030
+10 milyar dolar değerlemeli Instinct yeni bir uygulama indirtmeye bile gerek kalmadan ajanını doğrudan Google Messages'in içine entegre etti.
+
+158
+00:12:03,230 --> 00:12:04,170
+RCS sayesinde.
+
+159
+00:12:04,390 --> 00:12:06,090
+O çok korkutucu bir eşlik bence.
+
+160
+00:12:06,830 --> 00:12:14,690
+Düşünsenize, kullandığınız, en gizli şeyleri konuştuğunuz mesajlaşma uygulamasının içinde aniden her yazdığınızı okuyan akıllı bir varlık beliriyor.
+
+161
+00:12:15,270 --> 00:12:23,130
+Yapay zeka ile aramızdaki o sürtünmenin, yani uygulama indirme, hesap açma zahmetinin sıfıra inmesi büyük kolaylık gibi pazarlanıyor ama
+
+162
+00:12:23,130 --> 00:12:28,230
+aslında veri gizliliğimizin tamamen ortadan kalktığı dehşet verici bir kabullenme bu.
+
+163
+00:12:28,870 --> 00:12:31,530
+Gizlilik bir yana işin çok daha karanlık bir yüzü var.
+
+164
+00:12:32,110 --> 00:12:38,130
+Oterian adlı girişime drone sürüleri için otonom sistem yazılımı geliştirsinler diye 150 milyon dolar yatırım yapıldı.
+
+165
+00:12:38,630 --> 00:12:41,370
+İşin militarizasyon boyutu bu ve en tehlikelisi.
+
+166
+00:12:41,750 --> 00:12:44,450
+Değerlemeleri 1,75 milyar dolar olmuş.
+
+167
+00:12:44,970 --> 00:12:52,090
+Bak gökyüzünde sürü halinde dolaşan ve tamamen otonom karar alan, belki de hedef seçip vuran katil dronlardan bahsediyoruz.
+
+168
+00:12:52,450 --> 00:13:01,330
+Devletlerin bu teknolojiyi kendi silahlanma yarışları için, kendi karanlık emelleri için fütursuzca kullanması insanlık adına tam bir ahlaki çöküştür.
+
+169
+00:13:01,530 --> 00:13:03,490
+Herkeste kazanamıyor gerçi bu furyada.
+
+170
+00:13:03,750 --> 00:13:10,930
+Eski nesil devlerden Adobe, 2027 yılı için açıkladığı zayıf gelir tahmini sonrası borsada %5,9 düştü.
+
+171
+00:13:11,030 --> 00:13:12,350
+Piyasa onları affetmedi.
+
+172
+00:13:12,710 --> 00:13:16,170
+Bölümün başındaki o genel piyasa sarsıntısına geri döndük aslında.
+
+173
+00:13:16,350 --> 00:13:17,350
+Çemberi tamamladık.
+
+174
+00:13:17,790 --> 00:13:20,630
+Yatırımcıların o yapay zeka yorgunluğu bu işte.
+
+175
+00:13:21,110 --> 00:13:24,090
+Eskiden yapay zeka yapıyoruz deyip hayal satmak yetiyordu.
+
+176
+00:13:24,410 --> 00:13:27,410
+Şimdi piyasa hayal değil, gerçek getiri istiyor.
+
+177
+00:13:27,410 --> 00:13:32,890
+Eski nesil yazılımlarda bu devrime ayak uydurmuş gibi yapsalar da yatırımcı artık yemiyor.
+
+178
+00:13:33,490 --> 00:13:35,830
+Günün son haberini Hindistan'dan verip kapatalım istersen.
+
+179
+00:13:36,330 --> 00:13:41,850
+Bengaluru merkezli kişisel finans ajanı OK, yeni adıyla Druva, 45 milyon dolar topladı.
+
+180
+00:13:42,130 --> 00:13:44,230
+İşte cüzdanlarımıza da ortak oldular.
+
+181
+00:13:44,630 --> 00:13:48,630
+Yapay zekan sadece şirketleri, drone sürülerini veya küresel savaşları değil,
+
+182
+00:13:48,930 --> 00:13:54,870
+senin, benim tasarruflarımızı, borçlarımızı, cebimizdeki parayı da yönetmeye talip artık.
+
+183
+00:13:54,870 --> 00:13:59,410
+Zaten benim de bütün bu konuştuklarımızdan sonra kafamda dönüp duran tek bir soru var.
+
+184
+00:13:59,710 --> 00:14:00,270
+Nedir o?
+
+185
+00:14:01,260 --> 00:14:22,840
+Sevgili dinleyenler, eğer yapay zeka paramızı yönetiyorsa, bu Ouka gibi ajanlarla, arabalarımızı Rivi'nde olduğu gibi onlar kullanıyorsa, şirketteki işe alımlara AB'nin endişe ettiği gibi onlar karar veriyorsa, hatta Otaryon'daki drone sürüleriyle savaşları bile onlar yürütüyorsa, geriye bizim insan olarak kendi hül irademizle karar vereceğimiz ne kaldı ki?
+
+186
+00:14:22,840 --> 00:14:27,680
+Bence bu soru bugünkü kaynakların ve geldiğimiz noktanın en vurucu özeti.
+
+187
+00:14:27,820 --> 00:14:31,720
+Kendi irademizi, kendi ellerimizle teslim ettiğimiz bir döneme giriyoruz.
+
+188
+00:14:31,980 --> 00:14:34,920
+Üzerine çok düşünülmesi gereken provokatif bir nokta gerçekten.
+
+189
+00:14:35,540 --> 00:14:38,980
+Yarın sabah yeni bölümle, yeni haberlerle yeniden görüşeceğiz.
+
+190
+00:14:39,180 --> 00:14:41,180
+Kesinlikle. Herkes kendine çok iyi baksın.
+
+191
+00:14:41,760 --> 00:14:48,740
+Programımız Spotify, Apple Podcasts, YouTube, Amazon Music, Deezer ve aklınıza gelen tüm diğer platformlar da yayında.
+
+192
+00:14:48,740 --> 00:14:53,560
+Şu an bizi hangi uygulamadan dinliyorsanız lütfen oradan takip etmeyi, abone olmayı unutmayın.
+
+193
+00:14:54,270 --> 00:15:01,650
+Bugünkü incelememizde kullandığımız bölüm notlarına ve tüm kaynaklara halimiz.derinbay.com adresinden ulaşabilirsiniz.
+
+194
+00:15:02,030 --> 00:15:04,670
+Bu bölüm yapay zeka yardımıyla hazırlanmıştır.
+
+195
+00:15:05,090 --> 00:15:06,690
+Kendinize çok iyi bakın. Hoşçakalın.
