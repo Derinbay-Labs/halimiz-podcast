@@ -42,7 +42,7 @@ decision issue.
   again. No Reels, no Instagram link, metric or follow list; `INSTAGRAM_TOKEN` and
   `INSTAGRAM_USER_ID` are deleted. Earlier Instagram decisions (#50, #51, #62) are void.
 - Distribution (CEO, 2026-12-01, issue #46, `docs/adr/0001-api-distribution.md`): YouTube
-  Shorts (step 1 of the cutover, issue #51; switches on when the YouTube secrets exist, #52) and the LinkedIn page post move from Chrome to the official APIs
+  Shorts (step 1 of the cutover, issue #51, live since 2026-12-02) and the LinkedIn page post (step 3, live since 2026-12-16) moved from Chrome to the official APIs
   (YouTube Data API v3, LinkedIn Community Management /
   Posts API); X stays in the browser. `içerik` commits the texts to
   `episodes/<date>/social.json`; `.github/workflows/distribute.yml` posts them on a push or
@@ -52,7 +52,7 @@ decision issue.
   that enables a channel's API removes its browser step. Until a channel's cutover PR merges,
   that channel keeps its browser flow. Tokens are created once by an OAuth flow piped into
   `gh secret set` and are never printed.
-- Browser: the metrics routine, the X posts and, until their API cutover, the LinkedIn post of the morning distribution and the noon distribution use the dedicated kobe Chrome profile `HALimiz` (deviceId
+- Browser: the metrics routine and the X posts of the morning distribution use the dedicated kobe Chrome profile `HALimiz` (deviceId
   `f17c296d-28c4-4570-a73d-01a63b5da930`), which holds only the podcast accounts. The YouTube
   subscriber count comes from the YouTube Data API (GCP project `halimiz-podcast-derinbay`, secret `YOUTUBE_API_KEY`).
 - Link order in posts:
