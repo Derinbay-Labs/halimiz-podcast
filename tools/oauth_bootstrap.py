@@ -5,7 +5,8 @@ Usage: python tools/oauth_bootstrap.py youtube <client_secret.json>
 youtube: <client_secret.json> is the Desktop-app OAuth client downloaded from the GCP console;
 needs the consent screen In production.
 linkedin: <client_id> is the "HAL'imiz Publisher" app's Client ID; the Client Secret is asked
-for without echo. The app's Auth tab must list the redirect URL http://localhost:8765/callback.
+for without echo. The app's Auth tab must list the redirect URL http://localhost:8766/callback
+(8765 is taken by the newtab helper, which always runs on kobe).
 Sign in as an admin of the HAL'imiz page. The refresh token lives 365 days from this consent.
 Client and tokens are read only inside this process and piped to `gh secret set` on stdin;
 nothing is printed or written to disk.
@@ -22,7 +23,7 @@ import webbrowser
 
 REPO = "Derinbay-Labs/halimiz-podcast"
 SCOPE = "https://www.googleapis.com/auth/youtube.upload"
-LINKEDIN_PORT = 8765
+LINKEDIN_PORT = 8766  # not 8765: the newtab helper listens there on kobe
 LINKEDIN_SCOPE = "w_organization_social r_organization_social"
 
 

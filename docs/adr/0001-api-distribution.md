@@ -134,7 +134,7 @@ written to disk. In the workflow every token is passed through `::add-mask::`.
 |---|---|
 | `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_REFRESH_TOKEN` | Refresh token does not expire while the consent screen is **In production**; it dies after 7 days if left in **Testing**, after 6 months unused, or on revocation. Each run mints a 1 h access token. |
 | `INSTAGRAM_TOKEN` (repo variable `INSTAGRAM_USER_ID`) | System-user access token of the Meta app "HAL'imiz Publisher" (business portfolio "Derinbay Labs"); it never expires. No refresh, no rotation, no secrets-writing PAT. Generated once in the Meta dashboard and piped into `gh secret set INSTAGRAM_TOKEN`. |
-| `LINKEDIN_CLIENT_ID`, `LINKEDIN_CLIENT_SECRET`, `LINKEDIN_REFRESH_TOKEN` (the page URN is a constant in `distribute.py`; scopes `w_organization_social r_organization_social`; consent redirect `http://localhost:8765/callback`) | Access token 60 days, refresh token 365 days from consent and **not** extended by refreshing. Each run mints an access token; re-consent once a year (calendar it as a `ceo-action` issue 30 days before expiry). |
+| `LINKEDIN_CLIENT_ID`, `LINKEDIN_CLIENT_SECRET`, `LINKEDIN_REFRESH_TOKEN` (the page URN is a constant in `distribute.py`; scopes `w_organization_social r_organization_social`; consent redirect `http://localhost:8766/callback`; 8765 is the newtab helper's port) | Access token 60 days, refresh token 365 days from consent and **not** extended by refreshing. Each run mints an access token; re-consent once a year (calendar it as a `ceo-action` issue 30 days before expiry). |
 
 ### Cutover plan
 
