@@ -37,7 +37,7 @@
     },
     {
       "trigger_id": "trig_018kAEXNonvHgnWUt3tdqz2n",
-      "name": "HAL'imiz — Dağıtım sabah (LinkedIn + X)",
+      "name": "HAL'imiz — Dağıtım sabah (X)",
       "file": "agents/dagitim-sabah.md",
       "cron": "CRON_TZ=Europe/Istanbul 41 8 * * *",
       "model": "claude-sonnet-5-5",
