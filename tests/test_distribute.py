@@ -239,6 +239,7 @@ class LinkedIn(unittest.TestCase):
         self.assertEqual(init["initializeUploadRequest"]["owner"], "urn:li:organization:145420215")
         self.assertEqual(calls[0].get_header("Linkedin-version"), distribute.LINKEDIN_VERSION)
         self.assertEqual(calls[1].data, b"png")
+        self.assertEqual(calls[1].get_header("Content-type"), "image/png")
         self.assertTrue(calls[2].full_url.endswith("/images/urn%3Ali%3Aimage%3AI"))
         self.assertEqual(len(calls), 4)
 

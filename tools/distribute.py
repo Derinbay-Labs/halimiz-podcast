@@ -239,8 +239,11 @@ def linkedin_upload_image(token, png, wait=2, tries=30, sleep=time.sleep):
         f"{LINKEDIN_API}/images?action=initializeUpload", data=body, method="POST",
         headers=linkedin_headers(token, **{"Content-Type": "application/json"})), 60)
     value = json.loads(data)["value"]
+    # The upload takes the raw image bytes; without an explicit type urllib sends
+    # application/x-www-form-urlencoded, which the upload endpoint rejects with 400.
     request(urllib.request.Request(value["uploadUrl"], data=png, method="PUT",
-                                   headers={"Authorization": f"Bearer {token}"}), 120)
+                                   headers={"Authorization": f"Bearer {token}",
+                                            "Content-Type": "image/png"}), 120)
     urn = value["image"]
     for _ in range(tries):
         _, _, data = request(urllib.request.Request(
