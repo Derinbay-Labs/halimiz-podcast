@@ -42,6 +42,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://halimiz.derinbay.com/assets/cover.jpg"/>
+<podcast:transcript url="https://halimiz.derinbay.com/bolum/2026-12-17/transkript.srt" type="application/x-subrip" language="tr"/>
+<podcast:chapters url="https://halimiz.derinbay.com/bolum/2026-12-17/chapters.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>16 Aralık: G20 ve yapay zeka, OpenAI'ın federal kurum önerisi, Nvidia'nın Çin sevkiyatı</title>
@@ -198,6 +200,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://halimiz.derinbay.com/assets/cover.jpg"/>
+<podcast:transcript url="https://halimiz.derinbay.com/bolum/2026-12-10/transkript.srt" type="application/x-subrip" language="tr"/>
+<podcast:chapters url="https://halimiz.derinbay.com/bolum/2026-12-10/chapters.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>9 Aralık: Microsoft'un güvenlik yasası çağrısı, Anthropic'in şifre kırma yasağı, AB'nin bulut kararı</title>
