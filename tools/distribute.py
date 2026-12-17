@@ -11,6 +11,7 @@ Usage: python tools/distribute.py [--dry-run]
 """
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -45,25 +46,47 @@ def request(req, timeout=300):
         return r.status, r.headers, r.read()
 
 
+def safe_token(value):
+    """True for an error code or field path: identifier characters, dots and slashes only."""
+    return isinstance(value, str) and bool(re.fullmatch(r"[A-Za-z0-9_./-]{1,100}", value))
+
+
 def error_detail(exc):
     """Name a failure without echoing text that could carry a token: the exception class, and for
-    an HTTP error its status and the error body's numeric code, subcode and type (never message)."""
+    an HTTP error its status, the endpoint (host and path, never the query) and the error body's
+    codes, type and failing field paths (never message or description)."""
     if not isinstance(exc, urllib.error.HTTPError):
         return type(exc).__name__
     parts = [f"HTTPError {exc.code}"]
+    url = urllib.parse.urlsplit(exc.url or "")
+    if url.netloc:
+        parts.append(f"at {url.netloc}{url.path}")
     try:
         body = json.loads(exc.read() or b"{}")
     except (ValueError, OSError):
         body = {}
     if not isinstance(body, dict):
         body = {}
-    # Graph nests the fields under "error"; LinkedIn puts them at the top level. Google's token
-    # endpoint answers {"error": "invalid_grant"}, which yields no fields.
+    # Graph nests the fields under "error"; LinkedIn puts them at the top level; an OAuth token
+    # endpoint (Google, LinkedIn) answers {"error": "invalid_grant"}.
+    if safe_token(body.get("error")):
+        parts.append(f"error={body['error']}")
     err = body["error"] if isinstance(body.get("error"), dict) else body
-    for key in ("code", "error_subcode", "type", "serviceErrorCode"):
+    for key in ("code", "error_subcode", "type", "serviceErrorCode", "errorDetailType"):
         value = err.get(key)
-        if isinstance(value, int) or (isinstance(value, str) and value.isidentifier()):
+        if isinstance(value, int) or safe_token(value):
             parts.append(f"{key}={value}")
+    # A LinkedIn validation error lists each rejected field under errorDetails.inputErrors.
+    details = err.get("errorDetails")
+    for item in (details.get("inputErrors") if isinstance(details, dict) else None) or []:
+        if not isinstance(item, dict):
+            continue
+        source = item.get("input")
+        where = source.get("inputPath") if isinstance(source, dict) else None
+        path = where.get("fieldPath") if isinstance(where, dict) else None
+        named = [v for v in (path, item.get("code")) if safe_token(v)]
+        if named:
+            parts.append("input=" + ":".join(named))
     return " ".join(parts)
 
 

@@ -110,17 +110,28 @@ class Run(unittest.TestCase):
         import urllib.error
         body = json.dumps({"error": {"message": "token abc leaked", "type": "OAuthException",
                                      "code": 190, "error_subcode": 463}}).encode()
-        err = urllib.error.HTTPError("https://x", 400, "Bad", {}, io.BytesIO(body))
+        err = urllib.error.HTTPError("https://graph.facebook.com/v1/me?access_token=abc", 400,
+                                     "Bad", {}, io.BytesIO(body))
         detail = distribute.error_detail(err)
-        self.assertEqual(detail, "HTTPError 400 code=190 error_subcode=463 type=OAuthException")
+        self.assertEqual(detail, "HTTPError 400 at graph.facebook.com/v1/me "
+                                 "code=190 error_subcode=463 type=OAuthException")
         self.assertNotIn("abc", detail)
 
     def test_http_failure_with_non_object_error_body(self):
         import io
         import urllib.error
-        for body in (b'{"error": "invalid_grant"}', b'[1]', b'not json', b''):
-            err = urllib.error.HTTPError("https://x", 400, "Bad", {}, io.BytesIO(body))
+        for body in (b'{"error": "invalid grant abc"}', b'[1]', b'not json', b''):
+            err = urllib.error.HTTPError("", 400, "Bad", {}, io.BytesIO(body))
             self.assertEqual(distribute.error_detail(err), "HTTPError 400")
+
+    def test_oauth_token_error_names_endpoint_and_error_code(self):
+        import io
+        import urllib.error
+        body = b'{"error": "invalid_grant", "error_description": "token abc expired"}'
+        err = urllib.error.HTTPError("https://www.linkedin.com/oauth/v2/accessToken", 400, "Bad",
+                                     {}, io.BytesIO(body))
+        self.assertEqual(distribute.error_detail(err),
+                         "HTTPError 400 at www.linkedin.com/oauth/v2/accessToken error=invalid_grant")
 
     def test_non_http_failure_reports_class_only(self):
         self.assertEqual(distribute.error_detail(RuntimeError("token abc")), "RuntimeError")
@@ -260,9 +271,28 @@ class LinkedIn(unittest.TestCase):
         import urllib.error
         body = json.dumps({"status": 403, "serviceErrorCode": 100, "code": "ACCESS_DENIED",
                            "message": "token abc"}).encode()
-        err = urllib.error.HTTPError("https://x", 403, "Forbidden", {}, io.BytesIO(body))
-        self.assertEqual(distribute.error_detail(err),
-                         "HTTPError 403 code=ACCESS_DENIED serviceErrorCode=100")
+        err = urllib.error.HTTPError("https://api.linkedin.com/rest/posts?q=author", 403,
+                                     "Forbidden", {}, io.BytesIO(body))
+        self.assertEqual(distribute.error_detail(err), "HTTPError 403 at api.linkedin.com/rest/posts "
+                                                       "code=ACCESS_DENIED serviceErrorCode=100")
+
+    def test_linkedin_validation_error_names_rejected_fields(self):
+        import io
+        import urllib.error
+        body = json.dumps({
+            "status": 400, "message": "token abc",
+            "errorDetailType": "com.linkedin.common.error.BadRequest",
+            "errorDetails": {"inputErrors": [
+                {"description": "abc too long", "code": "FIELD_LENGTH_TOO_LONG",
+                 "input": {"inputPath": {"fieldPath": "/content/article/title"}}},
+                {"code": "has space abc", "input": "x"}, "junk"]}}).encode()
+        err = urllib.error.HTTPError("https://api.linkedin.com/rest/posts", 400, "Bad", {},
+                                     io.BytesIO(body))
+        detail = distribute.error_detail(err)
+        self.assertEqual(detail, "HTTPError 400 at api.linkedin.com/rest/posts "
+                                 "errorDetailType=com.linkedin.common.error.BadRequest "
+                                 "input=/content/article/title:FIELD_LENGTH_TOO_LONG")
+        self.assertNotIn("abc", detail)
 
 
 if __name__ == "__main__":
