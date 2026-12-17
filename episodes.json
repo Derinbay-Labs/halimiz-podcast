@@ -482,5 +482,16 @@
     "guid": "halimiz-2026-12-16",
     "notes_md": "episodes/2026-12-16/notes.md",
     "pub_date": "2026-12-16T18:15:01+03:00"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "17 Aralık: Dört eyaletin yapay zekâ davası, Gemini Titanium, Google'ın 1 milyar $'lık FTC cezası",
+    "summary": "Dört ABD eyaleti, en gelişmiş yapay zekâ modellerinin geliştirilmesini durdurmak için OpenAI, Anthropic, Google ve Meta dahil dokuz şirkete dava açtı; aynı gün Google hem siber savunma modeli Gemini Titanium’u çıkardı hem de çocukların gizliliği davasında rekor 1 milyar $ ödemeyi kabul etti.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-17/halimiz-2026-12-17.mp3",
+    "audio_bytes": 12090394,
+    "duration_seconds": 1007.5,
+    "guid": "halimiz-2026-12-17",
+    "notes_md": "episodes/2026-12-17/notes.md",
+    "pub_date": "2026-12-17T06:54:05+03:00"
   }
 ]
