@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:11:08+03:00",
+  "updated": "2026-12-17T23:20:00+03:00",
   "goal": {
     "daily_downloads": 300,
     "regular_listeners": 500,
@@ -251,6 +251,16 @@
       },
       "site_visits": null,
       "youtube_views": 5
+    },
+    {
+      "date": "2026-12-17",
+      "downloads": 25,
+      "by_app": {
+        "GitHub (ham)": 1020,
+        "OP3 (son veri 15 Ara: son 7 gün 13, son 30 gün 87; Apple Podcasts %90, LinkedIn %10)": 87
+      },
+      "site_visits": 8,
+      "youtube_views": 8
     }
   ],
   "followers": [
@@ -484,11 +494,12 @@
     },
     {
       "date": "2026-12-17",
-      "spotify": null,
+      "spotify": 7,
       "apple": null,
       "youtube": 12,
-      "linkedin": null,
-      "x": null
+      "linkedin": 0,
+      "x": 0,
+      "instagram": null
     }
   ],
   "episodes": [
@@ -713,7 +724,7 @@
       "date": "2026-12-12",
       "title": "12 Aralık: OpenAI'ın GPT-6.3 Astra'sı, Anthropic'in risk derecesi, Time'ın Amodei seçimi",
       "downloads_7d": null,
-      "youtube_views": 0,
+      "youtube_views": 4,
       "shorts_views": null
     },
     {
@@ -727,22 +738,29 @@
       "date": "2026-12-14",
       "title": "14 Aralık: OpenAI'ın Riemann ispatı iddiası, Trump'ın siber güvenlik muhtırası, G20 öncesi Miami",
       "downloads_7d": null,
-      "youtube_views": 1,
+      "youtube_views": 13,
       "shorts_views": null
     },
     {
       "date": "2026-12-15",
       "title": "15 Aralık: OpenAI'ın Skydive'ı, Google'ın ücretsiz Gemini ajanı, G20'nin yapay zekâ çağrısı",
       "downloads_7d": null,
-      "youtube_views": 0,
+      "youtube_views": 1,
       "shorts_views": null
     },
     {
       "date": "2026-12-16",
       "title": "16 Aralık: G20 ve yapay zeka, OpenAI'ın federal kurum önerisi, Nvidia'nın Çin sevkiyatı",
       "downloads_7d": null,
-      "youtube_views": 5,
+      "youtube_views": 12,
       "shorts_views": null
+    },
+    {
+      "date": "2026-12-17",
+      "title": "17 Aralık: Dört eyaletin yapay zekâ davası, Gemini Titanium, Google'ın 1 milyar $'lık FTC cezası",
+      "downloads_7d": null,
+      "youtube_views": 8,
+      "shorts_views": 0
     }
   ],
   "ads": [],
@@ -750,44 +768,44 @@
     {
       "name": "Yayın ajanı",
       "schedule": "Her gün 06:52",
-      "last_run": "2026-12-16T18:15:38+03:00",
-      "status": "warn",
-      "note": "16 Aralık bölümü feed.xml'de ve release'te (18:15, geç yayın; sabah 06:52 çalışması görünmüyor)."
+      "last_run": "2026-12-17T06:54:05+03:00",
+      "status": "ok",
+      "note": "17 Aralık bölümü 06:54'te feed.xml'de ve release'te (mp3, audiogram, quote.png)."
     },
     {
       "name": "Transkript + görseller (Actions)",
       "schedule": "Yayından sonra",
-      "last_run": "2026-12-16T18:20:00+03:00",
+      "last_run": "2026-12-17T07:00:00+03:00",
       "status": "ok",
-      "note": "16 Aralık transcript.json depoda; release'te audiogram.mp4 ve quote.png var."
+      "note": "17 Aralık transcript.json depoda; release'te audiogram.mp4 ve quote.png var."
     },
     {
       "name": "İçerik ajanı",
       "schedule": "Her gün 07:36",
-      "last_run": "2026-12-08T07:36:00+03:00",
-      "status": "bad",
-      "note": "Onay kuyruğunda 'Bugün' boş; son arşiv maddesi 8 Aralık, 9-16 Aralık için gönderi üretilmemiş."
+      "last_run": "2026-12-17T07:36:00+03:00",
+      "status": "ok",
+      "note": "Onay kuyruğunda 'Bugün' boş; 17 Aralık için gönderiler üretilmiş ve arşive işlenmiş (9-16 Aralık atlanmıştı)."
     },
     {
       "name": "Dağıtım sabah (LinkedIn + X)",
       "schedule": "Her gün 08:41",
-      "last_run": "2026-12-08T08:41:00+03:00",
-      "status": "bad",
-      "note": "Arşivde son kayıt 8 Aralık; bugün LinkedIn/X paylaşımı yok (X'te son gönderi 5 Aralık görünüyor)."
+      "last_run": "2026-12-17T08:42:07+03:00",
+      "status": "warn",
+      "note": "LinkedIn (08:42) ve X thread paylaşıldı; dokümanın arşivinde 17 Aralık için yalnız X thread linki var, LinkedIn linki yok."
     },
     {
       "name": "Dağıtım öğlen (Shorts + Reels)",
       "schedule": "Her gün 12:37",
-      "last_run": "2026-12-08T12:37:00+03:00",
-      "status": "bad",
-      "note": "Arşivde bugünün linki yok; YouTube'da bugün yalnızca ana bölüm videosu var, Shorts/Reels kaydı yok."
+      "last_run": "2026-12-17T07:39:28+03:00",
+      "status": "warn",
+      "note": "17 Aralık Shorts'u YouTube'da (07:39, 0 izlenme) ama arşivde linki yok; Reels kaydı yok."
     },
     {
       "name": "Ölçüm ajanı",
       "schedule": "Her gün 23:07",
-      "last_run": "2026-12-16T23:11:08+03:00",
+      "last_run": "2026-12-17T23:20:00+03:00",
       "status": "warn",
-      "note": "Alındı: GitHub, OP3 (son veri 15 Ara), Spotify 6, LinkedIn 0, X 0, YouTube Studio. Boş: Cloudflare ve Apple Podcasts Connect (giriş istiyor), reklamlar (kampanya yok), YouTube abone (iş akışı yazar); günlük indirme GitHub mp3 artışından (940→995)."
+      "note": "Alındı: GitHub, OP3 (son veri 15 Ara), Spotify 7, LinkedIn 0, X 0, Cloudflare 8 ziyaret, YouTube Studio. Boş: Apple Podcasts Connect (giriş istiyor), reklamlar (kampanya yok), YouTube abone (iş akışı yazar); günlük indirme GitHub mp3 artışından (995→1020)."
     },
     {
       "name": "Haftalık rapor + reklam önerisi",
