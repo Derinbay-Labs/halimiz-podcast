@@ -1,0 +1,39 @@
+{
+ "start": 92.35,
+ "duration": 55.7,
+ "quote": "İstedikleri tek şey, yeni öncü modellerin geliştirilmesinin bağımsız denetçiler onaylayana kadar tamamen durdurulması.",
+ "quote_time": "01:57",
+ "hook": "4 eyalet: Yapay zekâyı durdurun",
+ "topic": "Yapay zekâya durdurma davası",
+ "beats": [
+  {
+   "at": 96.23,
+   "kind": "number",
+   "value": "4 eyalet",
+   "label": "İki Demokrat, iki Cumhuriyetçi başsavcı",
+   "icon": "users"
+  },
+  {
+   "at": 117.93,
+   "kind": "number",
+   "value": "%10",
+   "label": "İşlem gücünden güvenliğe istenen en az pay",
+   "icon": "shield",
+   "tag": "GÜVENLİK"
+  },
+  {
+   "at": 137.85,
+   "kind": "term",
+   "value": "Doktrin",
+   "label": "Dava dosyası: “aşırı tehlikeli faaliyet”",
+   "icon": "scales",
+   "tag": "HUKUK"
+  }
+ ],
+ "captions": [
+  {
+   "at": 102.57,
+   "text": "Değil mi? Ve gittiler OpenAI, Anthropic, Google, Meta, SpaceX ve hatta Alibaba ile DeepSeek gibi Çinli firmalara da toplu bir dava açtılar."
+  }
+ ]
+}
