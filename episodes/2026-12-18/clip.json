@@ -1,0 +1,37 @@
+{
+ "start": 64.88,
+ "duration": 59.3,
+ "quote": "Tıpkı milyonlarca kitabı aynı anda okuyup on binlerce sayfa arasındaki o tek satırlık gizli bağlantıyı bulabilen insanüstü bir stajyer gibi davranıyor resmen.",
+ "quote_time": "02:13",
+ "hook": "Claude'dan yüzlerce keşif adayı",
+ "topic": "Claude Conjectures kataloğu",
+ "beats": [
+  {
+   "at": 77.92,
+   "kind": "number",
+   "value": "2 ay",
+   "label": "Binlerce Claude ajanı açık veriyi taradı",
+   "icon": "clock"
+  },
+  {
+   "at": 92.18,
+   "kind": "term",
+   "value": "Sekizli grup",
+   "label": "DNA'yı üçlü değil sekizli okuyan virüsler",
+   "tag": "BİYOLOJİ"
+  },
+  {
+   "at": 101.88,
+   "kind": "term",
+   "value": "FRIDGE",
+   "label": "DNA kesebilen yepyeni bir enzim ailesi",
+   "tag": "KEŞİF"
+  }
+ ],
+ "captions": [
+  {
+   "at": 70.66,
+   "text": "Şirket Claude Conjectures yani Claude Sanıları adında bir biyoloji keşifleri kataloğu yayınladı."
+  }
+ ]
+}

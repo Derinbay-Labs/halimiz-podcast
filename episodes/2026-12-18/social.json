@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-18",
+ "youtube": {
+  "title": "Claude yüzlerce biyoloji keşif adayı buldu",
+  "description": "Binlerce Claude ajanı iki ayda açık genom ve protein verisini taradı; adaylar arasında DNA'yı sekizli gruplar hâlinde okuyabilen virüsler ve FRIDGE adlı yeni bir DNA kesen enzim ailesi var. Anthropic bu sanıları test edecek laboratuvarlara 100 milyon $'a kadar hibe veriyor, ama hiçbiri henüz hakemli incelemeden geçmedi.\n\nBölüm ve kaynaklar: https://halimiz.derinbay.com/bolum/2026-12-18/\nSpotify: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\nBölümler yapay zekâ yardımı ile hazırlanır."
+ },
+ "linkedin": {
+  "text": "Yapay zekâ bir laboratuvara \"şunu dene\" dediğinde ne olur? Anthropic bu soruyu 100 milyon $'a varan hibeyle sınamaya hazırlanıyor.\n\nGünün üç haberi:\n\n▪️ Anthropic, binlerce Claude ajanının açık genom ve protein verisinden çıkardığı birkaç yüz biyoloji keşif adayını Claude Conjectures kataloğunda yayımladı. Laboratuvarlara proje başına 120 bin $ nakit ve 100 bin $ Claude kredisi veriliyor.\nNeden önemli: Sanılar henüz hakemli incelemeden geçmedi, ama başarısız sonuçları da altı ay içinde yayımlatma şartı bilimin kör noktasına dokunuyor.\n\n▪️ ABD Ticaret Bakanı Lutnick, Nvidia çiplerinin Çin'e sızması konusunda Senato'da iki partiden sert eleştiri aldı.\nNeden önemli: Bir Dışişleri yazısına göre son 18 ayda en az 1,2 milyar $'lık çip Çin'e ulaştı; çip ihracatı artık bir güvenlik meselesi.\n\n▪️ Mistral, Nvidia ile eğittiği açık ağırlıklı Mistral 5 modellerini önizlemeye açtı; Nano tek bir H100'de çalışabiliyor.\nNeden önemli: Lisans büyük şirketleri ve barındırma hizmetlerini dışarıda bırakıyor. \"Açık ağırlık\" her zaman \"açık kaynak\" demek değil.\n\n🎧 Bölüm, kaynaklar ve transkript: https://halimiz.derinbay.com/bolum/2026-12-18/\nSpotify'da takip et: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\n\nBölümler yapay zekâ yardımı ile hazırlanır.\n\n#yapayzeka #teknoloji #biyoteknoloji",
+  "title": "18 Aralık: Anthropic'in Claude Conjectures kataloğu, Lutnick'in Senato oturumu, Mistral 5",
+  "description": "Anthropic, Claude ajanlarının bulduğu yüzlerce biyoloji keşif adayını 100 milyon $’a kadar hibeyle bilim insanlarına açtı."
+ }
+}
