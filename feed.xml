@@ -40,6 +40,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://halimiz.derinbay.com/assets/cover.jpg"/>
+<podcast:transcript url="https://halimiz.derinbay.com/bolum/2026-12-18/transkript.srt" type="application/x-subrip" language="tr"/>
+<podcast:chapters url="https://halimiz.derinbay.com/bolum/2026-12-18/chapters.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>17 Aralık: Dört eyaletin yapay zekâ davası, Gemini Titanium, Google'ın 1 milyar $'lık FTC cezası</title>
@@ -242,6 +244,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://halimiz.derinbay.com/assets/cover.jpg"/>
+<podcast:transcript url="https://halimiz.derinbay.com/bolum/2026-12-09/transkript.srt" type="application/x-subrip" language="tr"/>
+<podcast:chapters url="https://halimiz.derinbay.com/bolum/2026-12-09/chapters.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>8 Aralık: Şifreleme açığı ve NSA, ortak ajan standardı çağrısı, LG Energy saldırısı</title>

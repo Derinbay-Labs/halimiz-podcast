@@ -1,0 +1,39 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Giriş"
+  },
+  {
+   "startTime": 64,
+   "title": "Anthropic, Claude’un bulduğu biyoloji keşif adaylarını açık bir katalogda yayımladı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-18/#anthropic-claude-un-buldugu-biyoloji-kesif"
+  },
+  {
+   "startTime": 216,
+   "title": "Lutnick, Nvidia çip skandalında Senato’da iki partiden sert eleştiri aldı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-18/#lutnick-nvidia-cip-skandalinda-senato-da-iki"
+  },
+  {
+   "startTime": 332,
+   "title": "Mistral, Nvidia ile birlikte eğittiği açık ağırlıklı Mistral 5 modellerini önizlemeye açtı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-18/#mistral-nvidia-ile-birlikte-egittigi-acik"
+  },
+  {
+   "startTime": 453,
+   "title": "Micron rekor çeyrek açıkladı, ama hisse kapanış sonrası düştü",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-18/#micron-rekor-ceyrek-acikladi-ama-hisse-kapanis"
+  },
+  {
+   "startTime": 632,
+   "title": "Meta, Muse ajanına video ve görsel üretimi getirdi",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-18/#meta-muse-ajanina-video-ve-gorsel-uretimi"
+  },
+  {
+   "startTime": 693,
+   "title": "OpenAI Vakfı, ilk büyük Ar-Ge hibelerini tüberküloz ve yenidoğan ölümlerine ayırdı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-18/#openai-vakfi-ilk-buyuk-ar-ge-hibelerini"
+  }
+ ]
+}
