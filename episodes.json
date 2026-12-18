@@ -493,5 +493,16 @@
     "guid": "halimiz-2026-12-17",
     "notes_md": "episodes/2026-12-17/notes.md",
     "pub_date": "2026-12-17T06:54:05+03:00"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "18 Aralık: Anthropic'in Claude Conjectures kataloğu, Lutnick'in Senato oturumu, Mistral 5",
+    "summary": "Anthropic, Claude ajanlarının bulduğu yüzlerce biyoloji keşif adayını 100 milyon $’a kadar hibeyle bilim insanlarına açtı; ABD Ticaret Bakanı Lutnick Nvidia çip skandalında Senato’da iki partiden sert eleştiri aldı, Mistral da Nvidia ile geliştirdiği açık ağırlıklı Mistral 5 modellerini yayımladı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-18/halimiz-2026-12-18.mp3",
+    "audio_bytes": 14634825,
+    "duration_seconds": 1219.5,
+    "guid": "halimiz-2026-12-18",
+    "notes_md": "episodes/2026-12-18/notes.md",
+    "pub_date": "2026-12-18T06:54:06+03:00"
   }
 ]
