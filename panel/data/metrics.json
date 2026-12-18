@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:20:00+03:00",
+  "updated": "2026-12-18T23:12:03+03:00",
   "goal": {
     "daily_downloads": 300,
     "regular_listeners": 500,
@@ -261,6 +261,16 @@
       },
       "site_visits": 8,
       "youtube_views": 8
+    },
+    {
+      "date": "2026-12-18",
+      "downloads": 32,
+      "by_app": {
+        "GitHub (ham)": 1052,
+        "OP3 (son veri 17 Ara: son 7 gün 14, son 30 gün 85; Apple Podcasts %90, LinkedIn %10)": 85
+      },
+      "site_visits": 14,
+      "youtube_views": 10
     }
   ],
   "followers": [
@@ -503,11 +513,11 @@
     },
     {
       "date": "2026-12-18",
-      "spotify": null,
+      "spotify": 7,
       "apple": null,
       "youtube": 12,
-      "linkedin": null,
-      "x": null
+      "linkedin": 0,
+      "x": 0
     }
   ],
   "episodes": [
@@ -739,14 +749,14 @@
       "date": "2026-12-13",
       "title": "13 Aralık: OpenAI'ın kaçırdığı gelir hedefleri, Anthropic'in 2028 uyarısı, İngiltere AISI kılavuzu",
       "downloads_7d": null,
-      "youtube_views": 4,
+      "youtube_views": 5,
       "shorts_views": null
     },
     {
       "date": "2026-12-14",
       "title": "14 Aralık: OpenAI'ın Riemann ispatı iddiası, Trump'ın siber güvenlik muhtırası, G20 öncesi Miami",
       "downloads_7d": null,
-      "youtube_views": 13,
+      "youtube_views": 15,
       "shorts_views": null
     },
     {
@@ -769,6 +779,13 @@
       "downloads_7d": null,
       "youtube_views": 8,
       "shorts_views": 0
+    },
+    {
+      "date": "2026-12-18",
+      "title": "18 Aralık: Anthropic'in Claude Conjectures kataloğu, Lutnick'in Senato oturumu, Mistral 5",
+      "downloads_7d": null,
+      "youtube_views": 10,
+      "shorts_views": 50
     }
   ],
   "ads": [],
@@ -776,44 +793,44 @@
     {
       "name": "Yayın ajanı",
       "schedule": "Her gün 06:52",
-      "last_run": "2026-12-17T06:54:05+03:00",
+      "last_run": "2026-12-18T06:54:06+03:00",
       "status": "ok",
-      "note": "17 Aralık bölümü 06:54'te feed.xml'de ve release'te (mp3, audiogram, quote.png)."
+      "note": "18 Aralık bölümü 06:54'te feed.xml'de ve release'te (mp3, audiogram.mp4, quote.png)."
     },
     {
       "name": "Transkript + görseller (Actions)",
       "schedule": "Yayından sonra",
-      "last_run": "2026-12-17T07:00:00+03:00",
+      "last_run": "2026-12-18T07:00:00+03:00",
       "status": "ok",
-      "note": "17 Aralık transcript.json depoda; release'te audiogram.mp4 ve quote.png var."
+      "note": "18 Aralık transcript.json depoda; release'te audiogram.mp4 ve quote.png var."
     },
     {
       "name": "İçerik ajanı",
       "schedule": "Her gün 07:36",
-      "last_run": "2026-12-17T07:36:00+03:00",
+      "last_run": "2026-12-18T07:36:00+03:00",
       "status": "ok",
-      "note": "Onay kuyruğunda 'Bugün' boş; 17 Aralık için gönderiler üretilmiş ve arşive işlenmiş (9-16 Aralık atlanmıştı)."
+      "note": "Onay kuyruğunda 'Bugün' boş; 18 Aralık gönderileri arşive işlenmiş."
     },
     {
       "name": "Dağıtım sabah (LinkedIn + X)",
       "schedule": "Her gün 08:41",
-      "last_run": "2026-12-17T08:42:07+03:00",
+      "last_run": "2026-12-18T08:41:00+03:00",
       "status": "warn",
-      "note": "LinkedIn (08:42) ve X thread paylaşıldı; dokümanın arşivinde 17 Aralık için yalnız X thread linki var, LinkedIn linki yok."
+      "note": "Arşivde 18 Aralık için yalnız X thread linki var, LinkedIn linki yok; X akşam gönderisi 18:00'e zamanlanmış."
     },
     {
       "name": "Dağıtım öğlen (Shorts + Reels)",
       "schedule": "Her gün 12:37",
-      "last_run": "2026-12-17T07:39:28+03:00",
+      "last_run": "2026-12-18T12:37:00+03:00",
       "status": "warn",
-      "note": "17 Aralık Shorts'u YouTube'da (07:39, 0 izlenme) ama arşivde linki yok; Reels kaydı yok."
+      "note": "18 Aralık Shorts'u YouTube'da (50 izlenme) ama arşivde linki yok; Reels kaydı yok."
     },
     {
       "name": "Ölçüm ajanı",
       "schedule": "Her gün 23:07",
-      "last_run": "2026-12-17T23:20:00+03:00",
+      "last_run": "2026-12-18T23:12:03+03:00",
       "status": "warn",
-      "note": "Alındı: GitHub, OP3 (son veri 15 Ara), Spotify 7, LinkedIn 0, X 0, Cloudflare 8 ziyaret, YouTube Studio. Boş: Apple Podcasts Connect (giriş istiyor), reklamlar (kampanya yok), YouTube abone (iş akışı yazar); günlük indirme GitHub mp3 artışından (995→1020)."
+      "note": "Alındı: GitHub, OP3 (son veri 17 Ara), Spotify 7, LinkedIn 0, X 0, Cloudflare 14 ziyaret, YouTube Studio. Boş: Apple Podcasts Connect (giriş istiyor), reklamlar (kampanya yok), YouTube abone (iş akışı yazar); günlük indirme GitHub mp3 artışından (1020→1052)."
     },
     {
       "name": "Haftalık rapor + reklam önerisi",
