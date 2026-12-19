@@ -504,5 +504,16 @@
     "guid": "halimiz-2026-12-18",
     "notes_md": "episodes/2026-12-18/notes.md",
     "pub_date": "2026-12-18T06:54:06+03:00"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "19 Aralık: GPT-Live-1.2, ABD'nin 47 şirketlik kara listesi, Gemini Helium",
+    "summary": "OpenAI, ChatGPT’nin aynı anda dinleyip konuşup kamerayı izleyebildiği GPT-Live-1.2’yi çıkardı; ABD Lutnick oturumunun ertesi günü 47 şirketi çip sızması gerekçesiyle kara listeye aldı, Google da ucuz ve hızlı Gemini Helium’u, Meta ise tek GPU’da çalışan açık modeli Muse Glimmer 1.5’i yayımladı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-19/halimiz-2026-12-19.mp3",
+    "audio_bytes": 10797647,
+    "duration_seconds": 899.8,
+    "guid": "halimiz-2026-12-19",
+    "notes_md": "episodes/2026-12-19/notes.md",
+    "pub_date": "2026-12-19T06:54:13+03:00"
   }
 ]
