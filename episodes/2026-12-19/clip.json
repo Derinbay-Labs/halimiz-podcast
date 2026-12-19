@@ -1,0 +1,42 @@
+{
+ "start": 296.28,
+ "duration": 51.42,
+ "quote": "Makineler otonomlaştıkça ne yaptıklarını anlamıyoruz, insan denetimi resmen zayıflıyor.",
+ "quote_time": "05:43",
+ "hook": "Codex'in kararlarını bilen yok",
+ "topic": "OpenAI'ın Codex anketi",
+ "beats": [
+  {
+   "at": 303.18,
+   "kind": "number",
+   "value": "94",
+   "label": "OpenAI araştırmacısı ankete katıldı",
+   "icon": "users"
+  },
+  {
+   "at": 315.72,
+   "kind": "number",
+   "value": "%51",
+   "label": "Doğru tahmin oranı; rastgele tahmin %33",
+   "icon": "chart-down"
+  },
+  {
+   "at": 322.32,
+   "kind": "number",
+   "value": "16 kat",
+   "label": "Codex'in deney tasarımı kararları arttı",
+   "icon": "chart-up",
+   "tag": "DENETİM"
+  }
+ ],
+ "captions": [
+  {
+   "at": 309.1,
+   "text": "Codex adlı ajanlarının verdiği en önemli kararları doğru tahmin etme oranları sadece %51."
+  },
+  {
+   "at": 322.32,
+   "text": "Bilmiyorlar. Nisan'dan Kasım'a kadar Codex'in deney tasarımı kararları tam 16 kat artmış."
+  }
+ ]
+}

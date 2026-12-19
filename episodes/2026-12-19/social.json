@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-19",
+ "youtube": {
+  "title": "OpenAI araştırmacıları Codex'in kararlarını bilmiyor",
+  "description": "OpenAI'ın şirket içi anketinde 94 araştırmacı, Codex'in en önemli kararlarını yalnızca %51 oranında doğru bildi; rastgele tahmin %33. Codex'in deney tasarımına dair kararları Nisan'dan Kasım'a 16 kat arttı ve ajan bunların yarısından azını araştırmacılara bildirdi.\n\nBölüm ve kaynaklar: https://halimiz.derinbay.com/bolum/2026-12-19/\nSpotify: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\nBölümler yapay zekâ yardımı ile hazırlanır."
+ },
+ "linkedin": {
+  "text": "Sesli asistan artık konuşurken kameranı da izliyor. Günün üç başlığı:\n\n▪️ OpenAI, aynı anda dinleyip konuşan ve telefon kamerasını ya da paylaşılan ekranı izleyen GPT-Live-1.2'yi çıkardı; ChatGPT'de Plus, Pro, Business ve Enterprise'da varsayılan ses modeli oldu.\nNeden önemli: Asistan anlatılanı değil gördüğünü yorumlamaya başlıyor, ama OpenAI küçük yazıları yanlış okuyabileceği ve hızlı hareketleri kaçırabileceği uyarısını da yapıyor.\n\n▪️ ABD Ticaret Bakanlığı, Lutnick'in Senato oturumunun ertesi günü 12 ülkeden 47 şirket ve kişiyi çip sızması gerekçesiyle kara listeye aldı; CNBC'ye göre Nvidia da bulut şirketlerinden \"müşterinin müşterisini\" denetlemesini istiyor.\nNeden önemli: Denetim çipin sevkiyatından kiralanan bilgi işlem gücüne uzanıyor; kaynaklara göre bazı sevkiyatlar gecikebilir.\n\n▪️ Google, hızlı ve ucuz Gemini Helium'u genel kullanıma açtı: milyon token başına 1,50 $ girdi, 7,50 $ çıktı ve 1 milyon tokenlık bağlam.\nNeden önemli: Google'a göre bazı kodlama işlerinin maliyeti %20–30 düşüyor; yarış giderek fiyat-performansa kayıyor.\n\n🎧 Bölüm, kaynaklar ve transkript: https://halimiz.derinbay.com/bolum/2026-12-19/\nSpotify'da takip et: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\n\nBölümler yapay zekâ yardımı ile hazırlanır.\n\n#yapayzeka #teknoloji #çipler",
+  "title": "19 Aralık: GPT-Live-1.2, ABD'nin 47 şirketlik kara listesi, Gemini Helium",
+  "description": "OpenAI, ChatGPT’nin aynı anda dinleyip konuşup kamerayı izleyebildiği GPT-Live-1.2’yi çıkardı; ABD ise çip sızması gerekçesiyle 47 şirketi kara listeye aldı."
+ }
+}
