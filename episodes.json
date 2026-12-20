@@ -515,5 +515,16 @@
     "guid": "halimiz-2026-12-19",
     "notes_md": "episodes/2026-12-19/notes.md",
     "pub_date": "2026-12-19T06:54:13+03:00"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "20 Aralık: Opus'ta ön eğitim kısıtı, Google'ın Cogentic ajanları, Nvidia'nın Kongre mektubu",
+    "summary": "Anthropic bir sonraki Opus modelinin büyük dil modeli ön eğitim araştırmasına yardım etmeyeceğini açıkladı; Google’ın Gemini tabanlı ajan sistemi sayılar kuramından oyun kuramına uzanan problemlerde yeni ispatlar üretti, Nvidia yönetimi de Jensen Huang’ı geri getirmeden önce Trump yönetimiyle görüştüğünü Kongre’ye bildirdi.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-20/halimiz-2026-12-20.mp3",
+    "audio_bytes": 14579655,
+    "duration_seconds": 1214.9,
+    "guid": "halimiz-2026-12-20",
+    "notes_md": "episodes/2026-12-20/notes.md",
+    "pub_date": "2026-12-20T13:24:48+03:00"
   }
 ]
