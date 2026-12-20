@@ -1,0 +1,59 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Giriş"
+  },
+  {
+   "startTime": 52,
+   "title": "Anthropic, bir sonraki Opus modelinde ön eğitim araştırmasını engelleyecek",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-20/#anthropic-bir-sonraki-opus-modelinde-on-egitim"
+  },
+  {
+   "startTime": 154,
+   "title": "Google’ın Cogentic ajanları sekiz araştırma probleminde sonuçları ilerletti",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-20/#google-in-cogentic-ajanlari-sekiz-arastirma"
+  },
+  {
+   "startTime": 226,
+   "title": "Güncelleme – Nvidia yönetimi, Huang’ı geri getirmeden önce yönetim yetkilileriyle görüştüğünü Kongre’ye yazdı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-20/#guncelleme-nvidia-yonetimi-huang-i-geri"
+  },
+  {
+   "startTime": 269,
+   "title": "Güncelleme – ABD, Çin’e kaçırılan çipleri uzaktan kapatmayı zorunlu kılmaya hazırlanıyor",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-20/#guncelleme-abd-cin-e-kacirilan-cipleri-uzaktan"
+  },
+  {
+   "startTime": 358,
+   "title": "Meta, Muse sohbetlerinden çıkan ilgi alanlarını Facebook ve Instagram’a taşıyacak",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-20/#meta-muse-sohbetlerinden-cikan-ilgi-alanlarini"
+  },
+  {
+   "startTime": 415,
+   "title": "CarMax: Gelen aramaların tamamını yapay zekâ karşılıyor, çağrı merkezi 3.000 kişiden 900’e indi",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-20/#carmax-gelen-aramalarin-tamamini-yapay-zeka"
+  },
+  {
+   "startTime": 491,
+   "title": "FAA’dan muhbir: Yapay zekâ destekli rota sistemi SMART uçuş güvenliğini tehlikeye atıyor",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-20/#faa-dan-muhbir-yapay-zeka-destekli-rota-sistemi"
+  },
+  {
+   "startTime": 554,
+   "title": "OpenAI modelleri, eğitim verisinde hiç görmedikleri Etched çipine çıkarım kodu yazdı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-20/#openai-modelleri-egitim-verisinde-hic"
+  },
+  {
+   "startTime": 584,
+   "title": "Agent Arena: 15 milyon gerçek ajan oturumundan çıkan rastgele kontrollü deney",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-20/#agent-arena-15-milyon-gercek-ajan-oturumundan"
+  },
+  {
+   "startTime": 648,
+   "title": "Newsweek, OpenAI’a karşı yayıncılar adına ilk toplu telif davasını açtı",
+   "url": "https://halimiz.derinbay.com/bolum/2026-12-20/#newsweek-openai-a-karsi-yayincilar-adina-ilk"
+  }
+ ]
+}
