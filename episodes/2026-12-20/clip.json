@@ -1,0 +1,54 @@
+{
+ "start": 154.96,
+ "duration": 53.48,
+ "quote": "Büyük dil modelleri artık sadece bir sonraki kelimeyi tahmin eden o gelişmiş papağanlar değiller.",
+ "quote_time": "03:07",
+ "hook": "Yapay zekâ 8 problemi ilerletti",
+ "topic": "Google'ın Cogentic ajanları",
+ "beats": [
+  {
+   "at": 165.4,
+   "kind": "number",
+   "value": "8 problem",
+   "label": "Araştırma probleminde sonuç ilerletildi",
+   "icon": "rocket"
+  },
+  {
+   "at": 180.24,
+   "kind": "term",
+   "value": "Lean 4",
+   "label": "İnsan uzmanlar ya da Lean 4 ile doğrulandı",
+   "icon": "shield",
+   "tag": "DOĞRULAMA"
+  },
+  {
+   "at": 196.96,
+   "kind": "term",
+   "value": "Hipotez",
+   "label": "Kuruyor, tartışıyor, test edip ispatlıyor",
+   "icon": "chip"
+  }
+ ],
+ "captions": [
+  {
+   "at": 163.78,
+   "text": "Evet o yeni Cogentic sistemi."
+  },
+  {
+   "at": 165.4,
+   "text": "Aynen. Gemini 4 tabanlı işte bu argon, karbon, neon modellerini kullanan çok ajanlı Cogentic sistemi tam 8 araştırma probleminde sonuçları ilerletmiş."
+  },
+  {
+   "at": 174.86,
+   "text": "Neş dengesi, ayrık logaritma, Erdős–Hajnal sanısı falan."
+  },
+  {
+   "at": 180.24,
+   "text": "Üstelik bu çözümler insan uzmanlar veya Lean 4 sistemiyle de doğrulanmış. Yani uydurma değil."
+  },
+  {
+   "at": 192.6,
+   "text": "Cogentic'in yaptığı şey resmen bilim yapmak."
+  }
+ ]
+}

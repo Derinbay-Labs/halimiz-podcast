@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-20",
+ "youtube": {
+  "title": "Google'ın yapay zekâ ajanları 8 problemi ilerletti",
+  "description": "Google'ın Gemini 4 tabanlı çok ajanlı sistemi Cogentic, sekiz araştırma probleminde ispat bulup test etti ve sonuçları ilerletti. Her sonuç ya insan uzmanlarca ya da Lean 4'te makineyle doğrulandı.\n\nBölüm ve kaynaklar: https://halimiz.derinbay.com/bolum/2026-12-20/\nSpotify: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\nBölümler yapay zekâ yardımı ile hazırlanır."
+ },
+ "linkedin": {
+  "text": "Bir yapay zekâ şirketi, kendi modelinin bir işi yapmasını bilerek engelliyor. Günün üç başlığı:\n\n▪️ Anthropic, bir sonraki Opus modelinin ön eğitim verisi, tokenizer, mimari, optimize edici ve ölçekleme isteklerini reddedeceğini açıkladı; bu işler daha eski bir Claude modeline düşecek.\nNeden önemli: Gerekçe, algoritmik verimlilik sıçramalarının güvenlik önlemi olmayan geliştiricilere ve Çin'e güçlü model yolunu açabilmesi.\n\n▪️ Google'ın Gemini 4 tabanlı çok ajanlı sistemi Cogentic, sekiz araştırma probleminde sonuçları ilerletti; aralarında yaklaşık Nash dengesi ve Erdős–Hajnal sanısı var.\nNeden önemli: Her sonuç insan uzmanlarca ya da Lean 4'te makineyle doğrulandı; \"yapay zekâ matematik yaptı\" iddiası bu kez kontrol edilebilir.\n\n▪️ Nvidia yönetim kurulu, Jensen Huang'ı geri getirmeden önce Hazine Bakanı Bessent ve Ulusal İstihbarat Direktörü Clayton ile görüştüğünü Senatör Booker'a yazdı.\nNeden önemli: Bir CEO dönüşü ulusal güvenlik meselesi olarak ele alınmış; Booker yanıtları yetersiz buldu ve yöneticilerden ifade istiyor.\n\n🎧 Bölüm, kaynaklar ve transkript: https://halimiz.derinbay.com/bolum/2026-12-20/\nSpotify'da takip et: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\n\nBölümler yapay zekâ yardımı ile hazırlanır.\n\n#yapayzeka #teknoloji #matematik",
+  "title": "20 Aralık: Opus'ta ön eğitim kısıtı, Google'ın Cogentic ajanları, Nvidia'nın Kongre mektubu",
+  "description": "Anthropic bir sonraki Opus modelinin ön eğitim araştırmasına yardım etmeyeceğini açıkladı; Google'ın Gemini tabanlı ajan sistemi de yeni matematik ispatları üretti."
+ }
+}
