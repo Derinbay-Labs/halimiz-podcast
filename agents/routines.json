@@ -6,7 +6,7 @@
       "name": "Günlük AI & Teknoloji Bülteni",
       "file": "agents/ai-bulteni.md",
       "cron": "CRON_TZ=Europe/Istanbul 47 4 * * *",
-      "model": "claude-opus-5-5",
+      "model": "claude-sonnet-5-6",
       "permission_mode": "auto",
       "connectors": [
         "Claude_Code_Remote",
@@ -23,7 +23,7 @@
       "name": "Günlük ABD Borsa Bülteni",
       "file": "agents/borsa-bulteni.md",
       "cron": "CRON_TZ=Europe/Istanbul 45 9 * * *",
-      "model": "claude-opus-5-5",
+      "model": "claude-sonnet-5-6",
       "permission_mode": "auto",
       "connectors": [
         "Claude_Code_Remote",
@@ -57,7 +57,7 @@
       "name": "HAL'imiz — Haftalık içerik (özet, konular, sözlük)",
       "file": "agents/haftalik-icerik.md",
       "cron": "CRON_TZ=Europe/Istanbul 41 10 * * 1",
-      "model": "claude-opus-5-5",
+      "model": "claude-sonnet-5-6",
       "permission_mode": "auto",
       "connectors": [
         "Claude_Code_Remote",
@@ -74,7 +74,7 @@
       "name": "HAL'imiz — Haftalık rapor ve reklam önerisi",
       "file": "agents/haftalik.md",
       "cron": "CRON_TZ=Europe/Istanbul 13 9 * * 1",
-      "model": "claude-opus-5-5",
+      "model": "claude-sonnet-5-6",
       "permission_mode": "auto",
       "connectors": [
         "Claude_Code_Remote",
@@ -91,7 +91,7 @@
       "name": "HAL'imiz — İçerik ajanı (günlük sosyal içerik)",
       "file": "agents/icerik.md",
       "cron": "CRON_TZ=Europe/Istanbul 36 7 * * *",
-      "model": "claude-opus-5-5",
+      "model": "claude-sonnet-5-6",
       "permission_mode": "auto",
       "connectors": [
         "Claude_Code_Remote",
