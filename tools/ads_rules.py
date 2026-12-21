@@ -9,7 +9,8 @@ impressions that watched 25/50/75/100% of the video. budget.json gives each budg
 Definitions
 - cost per view = spend / views
 - cost per subscriber = spend / earned subscribers; spend above the limit with no
-  subscriber at all counts as crossed
+  subscriber at all counts as crossed. When no row has a subscriber count (null: the
+  channel is not linked to Google Ads), it is no data and the rule is skipped
 - average watch = mean of the four play rates, each weighted by impressions across the
   days. It is the lower bound of the average share of the video watched.
 
@@ -28,6 +29,8 @@ SUMS = ("spend", "impressions", "views", "clicks", "subscribers")
 def figures(rows):
     """Sum a campaign's daily rows and derive cost per view, cost per subscriber and watch."""
     total = {k: sum(r.get(k) or 0 for r in rows) for k in SUMS}
+    if not any(r.get("subscribers") is not None for r in rows):
+        total["subscribers"] = None  # not read (channel not linked): no data, not zero
     rated = [r for r in rows if r.get("impressions") and all(r.get(p) is not None for p in RATES)]
     weight = sum(r["impressions"] for r in rated)
     for p in RATES:
@@ -43,7 +46,7 @@ def crossed(f, rules):
     """Return the crossed rules: "stop_cost_per_subscriber", "stop_avg_watch", "cpv_over_target"."""
     out = []
     limit = rules.get("max_cost_per_subscriber")
-    if limit is not None and f["spend"] > limit and (f["subscribers"] == 0 or f["cost_per_subscriber"] > limit):
+    if limit is not None and f["subscribers"] is not None and f["spend"] > limit and (f["subscribers"] == 0 or f["cost_per_subscriber"] > limit):
         out.append("stop_cost_per_subscriber")
     floor = rules.get("min_avg_watch")
     if floor is not None and f["avg_watch"] is not None and f["avg_watch"] < floor:

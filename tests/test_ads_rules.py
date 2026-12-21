@@ -50,6 +50,12 @@ class Crossed(unittest.TestCase):
         f = ads_rules.figures([row("2026-12-22", spend=26, views=100, subscribers=0)])
         self.assertIn("stop_cost_per_subscriber", ads_rules.crossed(f, RULES))
 
+    def test_unknown_subscribers_are_no_data_not_zero(self):
+        f = ads_rules.figures([row("2026-12-22", spend=30, views=100, subscribers=None)])
+        self.assertIsNone(f["subscribers"])
+        self.assertIsNone(f["cost_per_subscriber"])
+        self.assertEqual(ads_rules.crossed(f, RULES), [])
+
     def test_small_spend_with_no_subscriber_is_not_yet_crossed(self):
         f = ads_rules.figures([row("2026-12-22", spend=10, views=100, subscribers=0)])
         self.assertEqual(ads_rules.crossed(f, RULES), [])

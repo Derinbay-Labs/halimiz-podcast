@@ -134,6 +134,7 @@ async function load() {
   const RATES = ['p25', 'p50', 'p75', 'p100'];
   const figures = rows => {
     const f = {}; ['spend', 'impressions', 'views', 'clicks', 'subscribers'].forEach(k => f[k] = rows.reduce((s, r) => s + (r[k] || 0), 0));
+    if (!rows.some(r => r.subscribers != null)) f.subscribers = null;
     const rated = rows.filter(r => r.impressions && RATES.every(p => r[p] != null)), w = rated.reduce((s, r) => s + r.impressions, 0);
     RATES.forEach(p => f[p] = w ? rated.reduce((s, r) => s + r[p] * r.impressions, 0) / w : null);
     f.cpv = f.views ? f.spend / f.views : null; f.cps = f.subscribers ? f.spend / f.subscribers : null;
@@ -141,7 +142,7 @@ async function load() {
     return f;
   };
   const crossed = (f, r) => ({
-    cps: r.max_cost_per_subscriber != null && f.spend > r.max_cost_per_subscriber && (!f.subscribers || f.cps > r.max_cost_per_subscriber),
+    cps: r.max_cost_per_subscriber != null && f.subscribers != null && f.spend > r.max_cost_per_subscriber && (!f.subscribers || f.cps > r.max_cost_per_subscriber),
     watch: r.min_avg_watch != null && f.watch != null && f.watch < r.min_avg_watch,
     cpv: r.cost_per_view_target != null && f.cpv != null && f.cpv > r.cost_per_view_target });
   const ads = m.ads || [], adsDaily = m.ads_daily || [];
@@ -152,7 +153,7 @@ async function load() {
   const adRow = (label, a, f, r) => { const x = crossed(f, r);
     const notes = [x.cps && 'DURDUR: abone başına maliyet sınırı aşıldı', x.watch && 'DURDUR: ortalama izlenme sınırın altında', x.cpv && 'izlenme başına maliyet hedefin üstünde'].filter(Boolean);
     return `<tr><td>${label}</td><td>${a.status || ''}</td><td class="n">${tl(f.spend)}</td><td class="n">${nf.format(f.impressions)}</td><td class="n">${nf.format(f.views)}</td>
-      <td class="n">${mark(x.cpv, 'warn', tl2(f.cpv))}</td><td class="n">${nf.format(f.subscribers)}</td><td class="n">${mark(x.cps, 'bad', f.cps == null ? '—' : tl(f.cps))}</td>
+      <td class="n">${mark(x.cpv, 'warn', tl2(f.cpv))}</td><td class="n">${f.subscribers == null ? '—' : nf.format(f.subscribers)}</td><td class="n">${mark(x.cps, 'bad', f.cps == null ? '—' : tl(f.cps))}</td>
       <td class="n">${mark(x.watch, 'bad', pct(f.watch))}</td><td>${notes.length ? notes.join('; ') : (r.cost_per_view_target != null ? 'sınırların içinde' : '')}</td></tr>`; };
   const week = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
   const adRows = ads.flatMap(a => {
