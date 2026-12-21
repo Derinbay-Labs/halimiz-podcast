@@ -82,12 +82,12 @@ async function load() {
   const fl = (m.followers || []).slice().sort((a, c) => a.date.localeCompare(c.date)).at(-1) || {};
   const totalFollowers = ['spotify','apple','youtube','linkedin','x'].reduce((s, k) => s + (fl[k] || 0), 0);
   const spend = (m.ads || []).reduce((s, a) => s + (a.spend || 0), 0);
-  const adFollowers = (m.ads || []).reduce((s, a) => s + (a.followers || 0), 0);
+  const adSubs = (m.ads || []).reduce((s, a) => s + (a.subscribers ?? a.followers ?? 0), 0);
   const kpis = [
     ['Bugünkü indirme', last ? nf.format(last.downloads || 0) : '—', last && prev ? `dün ${nf.format(prev.downloads || 0)}` : 'veri yok'],
     ['7 günlük ortalama', daily.length ? nf.format(Math.round(avg7)) : '—', `hedef <b>${g.daily_downloads}</b> / gün`],
     ['Toplam takipçi', fl.date ? nf.format(totalFollowers) : '—', fl.date ? `son: ${trd(fl.date)}` : 'veri yok'],
-    ['Takipçi başına maliyet', adFollowers ? tl(spend / adFollowers) : '—', spend ? `toplam harcama ${tl(spend)}` : 'reklam başlamadı'],
+    ['Abone başına maliyet', adSubs ? tl(spend / adSubs) : '—', spend ? `toplam harcama ${tl(spend)}` : 'reklam başlamadı'],
   ];
   document.getElementById('kpis').innerHTML = kpis.map(([l, v, d]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="d">${d}</div></div>`).join('');
 
@@ -130,11 +130,42 @@ async function load() {
     <table style="margin-top:14px"><tr><th>Kalem</th><th>Platform</th><th>Tarih</th><th class="n">Plan</th><th class="n">Harcanan</th></tr>
     ${(b.items || []).map(it => `<tr><td>${it.name}</td><td>${it.platform || '—'}</td><td>${trd(it.from)} – ${trd(it.to)}</td><td class="n">${tl(it.planned)}</td><td class="n">${tl(spentBy[it.name] || 0)}</td></tr>`).join('')}</table>`;
 
-  // ads
-  const ads = m.ads || [];
-  document.getElementById('ads').innerHTML = ads.length ? `<table><tr><th>Kampanya</th><th>Platform</th><th>Durum</th><th class="n">Harcama</th><th class="n">Gösterim</th><th class="n">Tıklama</th><th class="n">TL/tık</th><th class="n">Takipçi</th><th class="n">TL/takipçi</th></tr>
-    ${ads.map(a => `<tr><td>${a.campaign}</td><td>${a.platform}</td><td>${a.status || ''}</td><td class="n">${tl(a.spend || 0)}</td><td class="n">${nf.format(a.impressions || 0)}</td><td class="n">${nf.format(a.clicks || 0)}</td><td class="n">${a.clicks ? tl(a.spend / a.clicks) : '—'}</td><td class="n">${nf.format(a.followers || 0)}</td><td class="n">${a.followers ? tl(a.spend / a.followers) : '—'}</td></tr>`).join('')}</table>`
-    : '<div class="empty">Reklam kampanyası henüz yok; ilk test 18 Kasım\'da başlıyor.</div>';
+  // ads: same figures and stop rules as tools/ads_rules.py (budget.json stop_rules)
+  const RATES = ['p25', 'p50', 'p75', 'p100'];
+  const figures = rows => {
+    const f = {}; ['spend', 'impressions', 'views', 'clicks', 'subscribers'].forEach(k => f[k] = rows.reduce((s, r) => s + (r[k] || 0), 0));
+    const rated = rows.filter(r => r.impressions && RATES.every(p => r[p] != null)), w = rated.reduce((s, r) => s + r.impressions, 0);
+    RATES.forEach(p => f[p] = w ? rated.reduce((s, r) => s + r[p] * r.impressions, 0) / w : null);
+    f.cpv = f.views ? f.spend / f.views : null; f.cps = f.subscribers ? f.spend / f.subscribers : null;
+    f.watch = w ? RATES.reduce((s, p) => s + f[p], 0) / RATES.length : null;
+    return f;
+  };
+  const crossed = (f, r) => ({
+    cps: r.max_cost_per_subscriber != null && f.spend > r.max_cost_per_subscriber && (!f.subscribers || f.cps > r.max_cost_per_subscriber),
+    watch: r.min_avg_watch != null && f.watch != null && f.watch < r.min_avg_watch,
+    cpv: r.cost_per_view_target != null && f.cpv != null && f.cpv > r.cost_per_view_target });
+  const ads = m.ads || [], adsDaily = m.ads_daily || [];
+  const rulesOf = a => ((b.items || []).find(i => i.name === (a.budget_item || a.campaign)) || {}).stop_rules || {};
+  const tl2 = v => v == null ? '—' : v.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' TL';
+  const pct = v => v == null ? '—' : '%' + Math.round(v * 100);
+  const mark = (on, cls, text) => on ? `<span class="dot ${cls}"></span>${text}` : text;
+  const adRow = (label, a, f, r) => { const x = crossed(f, r);
+    const notes = [x.cps && 'DURDUR: abone başına maliyet sınırı aşıldı', x.watch && 'DURDUR: ortalama izlenme sınırın altında', x.cpv && 'izlenme başına maliyet hedefin üstünde'].filter(Boolean);
+    return `<tr><td>${label}</td><td>${a.status || ''}</td><td class="n">${tl(f.spend)}</td><td class="n">${nf.format(f.impressions)}</td><td class="n">${nf.format(f.views)}</td>
+      <td class="n">${mark(x.cpv, 'warn', tl2(f.cpv))}</td><td class="n">${nf.format(f.subscribers)}</td><td class="n">${mark(x.cps, 'bad', f.cps == null ? '—' : tl(f.cps))}</td>
+      <td class="n">${mark(x.watch, 'bad', pct(f.watch))}</td><td>${notes.length ? notes.join('; ') : (r.cost_per_view_target != null ? 'sınırların içinde' : '')}</td></tr>`; };
+  const week = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+  const adRows = ads.flatMap(a => {
+    const r = rulesOf(a), days = adsDaily.filter(d => d.campaign === a.campaign);
+    const total = days.length ? figures(days) : figures([{ ...a, subscribers: a.subscribers ?? a.followers }]);
+    const last7 = days.filter(d => d.date > week);
+    return [adRow(`${a.campaign} <span class="goal">· ${a.platform || ''} · başlangıçtan beri</span>`, a, total, r),
+            ...(last7.length ? [adRow(`<span class="goal">son 7 gün</span>`, {}, figures(last7), r)] : [])];
+  });
+  const ruleText = (b.items || []).filter(i => i.stop_rules).map(i => `${i.name}: izlenme başına hedef ${tl2(i.stop_rules.cost_per_view_target)}; abone başına ${tl(i.stop_rules.max_cost_per_subscriber)} üstünde veya ortalama izlenme ${pct(i.stop_rules.min_avg_watch)} altında DURDUR (ortalama izlenme: %25/50/75/100 oynatma oranlarının ortalaması).`).join(' ');
+  document.getElementById('ads').innerHTML = ads.length ? `<table><tr><th>Kampanya</th><th>Durum</th><th class="n">Harcama</th><th class="n">Gösterim</th><th class="n">İzlenme</th><th class="n">TL/izlenme</th><th class="n">Abone</th><th class="n">TL/abone</th><th class="n">Ort. izlenme</th><th>Kurallar</th></tr>
+    ${adRows.join('')}</table><div class="goal" style="margin-top:10px">${ruleText}</div>`
+    : `<div class="empty">Reklam kampanyası henüz yok. ${ruleText}</div>`;
 
   // episodes
   const eps = (m.episodes || []).slice().sort((a, c) => c.date.localeCompare(a.date)).slice(0, 30);

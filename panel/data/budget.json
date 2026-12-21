@@ -14,7 +14,12 @@
       "platform": "Google Ads",
       "planned": 2500,
       "from": "2026-12-02",
-      "to": "2026-12-29"
+      "to": "2026-12-29",
+      "stop_rules": {
+        "cost_per_view_target": 0.4,
+        "max_cost_per_subscriber": 25,
+        "min_avg_watch": 0.3
+      }
     },
     {
       "name": "Rezerv",
