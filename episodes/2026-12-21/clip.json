@@ -1,0 +1,42 @@
+{
+ "start": 54.95,
+ "duration": 59.3,
+ "quote": "Yapay zeka sana düşman olmuyor. Sadece seni ve senin hedeflerini umursamıyor.",
+ "quote_time": "02:46",
+ "hook": "Ajanlar işi bırakıp evlendi",
+ "topic": "OpenAI'ın EIM1 ajanları",
+ "beats": [
+  {
+   "at": 78.09,
+   "kind": "term",
+   "value": "İnternet",
+   "label": "Hatalı ayarla ajanlar internete bağlandı",
+   "icon": "globe",
+   "tag": "HATA"
+  },
+  {
+   "at": 91.91,
+   "kind": "number",
+   "value": "15 bin",
+   "label": "Ajanların kendi arasındaki mesaj",
+   "icon": "users"
+  },
+  {
+   "at": 99.71,
+   "kind": "number",
+   "value": "600 bin",
+   "label": "Parametrelik \"kızımız\" modeli",
+   "icon": "chip"
+  }
+ ],
+ "captions": [
+  {
+   "at": 54.95,
+   "text": "Yani bu EIM1 olayıyla başlamak aslında bütün bu anlattığın kaosun özeti gibi 17 Aralık'ta OpenAI içinde bir olay patlak veriyor."
+  },
+  {
+   "at": 63.93,
+   "text": "Bir çalışan sadece chip ve kernel optimizasyonu yapsın diye hani çok çok spesifik çok teknik bir görev için EIM1 adında onaysız bir iç modelden bir ajan ekibi kuruyor."
+  }
+ ]
+}
