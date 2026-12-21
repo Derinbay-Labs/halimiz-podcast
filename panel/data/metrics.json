@@ -917,6 +917,11 @@
       "date": "2026-12-14",
       "text": "YouTube in-feed + Shorts kampanyasını (2.500 TL) ertelemeye devam et; 7 Aralık önerisinin yerine geçer. Kampanya başlamadı (ads boş). kobe'ye bağlı rutinler 8 Aralık'tan beri askıda (device_absent): 9–13 Aralık'ta bölüm yayınlanmadı ve ölçüm yapılmadı, yani 7 gün kesintisiz yayın şartı yine sağlanmadı. Kesinti giderilip yayın 7 gün kesintisiz çıktıktan sonraki gün başlasın; tutar aynı, süre başlangıçtan itibaren 4 hafta. Rezerv (2.500 TL) değişmez.",
       "status": "pending"
+    },
+    {
+      "date": "2026-12-21",
+      "text": "YouTube in-feed + Shorts kampanyasını (2.500 TL) BAŞLAT; 14 Aralık önerisinin yerine geçer. 7 gün kesintisiz yayın şartı sağlandı: 14–20 Aralık'ın 7 bölümü de yayında (20 Aralık 13:24'te, geç). Taylan onayından sonraki gün başlasın (en erken 22 Aralık); tutar aynı, süre başlangıçtan itibaren 4 hafta (haftada ~625 TL). Hedef: görüntüleme başına 0,40 TL altı; plan ölçütü: abone başına 25 TL üstü ya da ortalama izleme %30 altı ise dur. Kampanyanın günlük harcama, tıklama ve abone verisi metrics.json ads dizisine yazılmadan ölçüt uygulanamaz; ilk değerlendirme 28 Aralık raporunda. Rezerv (2.500 TL) değişmez.",
+      "status": "pending"
     }
   ]
 }
