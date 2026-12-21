@@ -131,10 +131,17 @@ async function load() {
     ${(b.items || []).map(it => `<tr><td>${it.name}</td><td>${it.platform || '—'}</td><td>${trd(it.from)} – ${trd(it.to)}</td><td class="n">${tl(it.planned)}</td><td class="n">${tl(spentBy[it.name] || 0)}</td></tr>`).join('')}</table>`;
 
   // ads
+  // Durdurma ölçütleri (plan dokümanı): görüntüleme başına hedef 0,40 TL altı; abone başına 25 TL üstü ya da ortalama izleme %30 altı ise dur.
   const ads = m.ads || [];
-  document.getElementById('ads').innerHTML = ads.length ? `<table><tr><th>Kampanya</th><th>Platform</th><th>Durum</th><th class="n">Harcama</th><th class="n">Gösterim</th><th class="n">Tıklama</th><th class="n">TL/tık</th><th class="n">Takipçi</th><th class="n">TL/takipçi</th></tr>
-    ${ads.map(a => `<tr><td>${a.campaign}</td><td>${a.platform}</td><td>${a.status || ''}</td><td class="n">${tl(a.spend || 0)}</td><td class="n">${nf.format(a.impressions || 0)}</td><td class="n">${nf.format(a.clicks || 0)}</td><td class="n">${a.clicks ? tl(a.spend / a.clicks) : '—'}</td><td class="n">${nf.format(a.followers || 0)}</td><td class="n">${a.followers ? tl(a.spend / a.followers) : '—'}</td></tr>`).join('')}</table>`
-    : '<div class="empty">Reklam kampanyası henüz yok; ilk test 18 Kasım\'da başlıyor.</div>';
+  const adsDaily = m.ads_daily || [];
+  const tl2 = v => new Intl.NumberFormat('tr-TR', {minimumFractionDigits: 2, maximumFractionDigits: 2}).format(v) + ' TL';
+  const flag = bad => bad ? ' style="color:var(--bad);font-weight:600"' : '';
+  const lastDay = c => adsDaily.filter(d => d.campaign === c).map(d => d.date).sort().at(-1);
+  document.getElementById('ads').innerHTML = ads.length ? `<table><tr><th>Kampanya</th><th>Durum</th><th class="n">Harcama</th><th class="n">Görüntüleme</th><th class="n">TL/görüntüleme</th><th class="n">Abone</th><th class="n">TL/abone</th><th class="n">Ort. izleme</th><th class="n">Tıklama</th><th>Son veri</th></tr>
+    ${ads.map(a => { const sp = a.spend || 0, cpv = a.views ? sp / a.views : null, cps = a.followers ? sp / a.followers : (sp > 25 ? Infinity : null), w = a.avg_watch_pct ?? null, ld = lastDay(a.campaign);
+      return `<tr><td>${a.campaign}</td><td>${a.status || ''}</td><td class="n">${tl(sp)}</td><td class="n">${nf.format(a.views || 0)}</td><td class="n"${flag(cpv != null && cpv > 0.40)}>${cpv != null ? tl2(cpv) : '—'}</td><td class="n">${nf.format(a.followers || 0)}</td><td class="n"${flag(cps != null && cps > 25)}>${cps == null ? '—' : cps === Infinity ? '0 abone' : tl(cps)}</td><td class="n"${flag(w != null && w < 30)}>${w != null ? '%' + nf.format(w) : '—'}</td><td class="n">${nf.format(a.clicks || 0)}</td><td>${ld ? trd(ld) : 'veri yok'}</td></tr>`; }).join('')}</table>
+    <div class="goal" style="margin-top:8px">Kırmızı: ölçüt aşıldı (TL/görüntüleme 0,40 üstü, TL/abone 25 üstü, ortalama izleme %30 altı). Ortalama izleme Google Ads oynatma yüzdelerinden yaklaşık hesaplanır.</div>`
+    : '<div class="empty">Reklam kampanyası henüz yok.</div>';
 
   // episodes
   const eps = (m.episodes || []).slice().sort((a, c) => c.date.localeCompare(a.date)).slice(0, 30);
