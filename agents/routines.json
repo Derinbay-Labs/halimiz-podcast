@@ -138,11 +138,11 @@
       "created_kind": "cowork_task"
     },
     {
-      "trigger_id": "trig_018Afo6J7VoPhzBsHgjPtWtW",
+      "trigger_id": "trig_01PkAKCv19QUqw5wE2ExNQzR",
       "name": "HAL'imiz Ne Olacak? — Günlük bölüm yayını",
       "file": "agents/yayin.md",
       "cron": "CRON_TZ=Europe/Istanbul 52 6 * * *",
-      "model": "claude-sonnet-5-5",
+      "model": "claude-sonnet-5-6",
       "permission_mode": "auto",
       "connectors": [
         "Claude_Code_Remote",
@@ -155,11 +155,11 @@
       "created_kind": "cowork_task"
     },
     {
-      "trigger_id": "trig_01FXfy28sMvjPRJn2Nf3pmTY",
+      "trigger_id": "trig_01SbuUXfJzfiA8ZyUjDtL3wY",
       "name": "HAL'imiz — YouTube podcast kontrolü (RSS)",
       "file": "agents/youtube-kontrol.md",
       "cron": "CRON_TZ=Europe/Istanbul 53 7 * * *",
-      "model": "claude-opus-5-5",
+      "model": "claude-sonnet-5-6",
       "permission_mode": "auto",
       "connectors": [
         "Claude_Code_Remote",
