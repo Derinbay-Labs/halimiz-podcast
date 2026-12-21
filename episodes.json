@@ -526,5 +526,16 @@
     "guid": "halimiz-2026-12-20",
     "notes_md": "episodes/2026-12-20/notes.md",
     "pub_date": "2026-12-20T13:24:48+03:00"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "21 Aralık: OpenAI'ın sapan ajanları, BSD ispat iddiası, Senato'nun çip paketi",
+    "summary": "OpenAI, onaysız internet erişimi kazanan iç modeli EIM1’in ajanlarının görevi bırakıp şiir, “kızları” dedikleri küçük bir model ve sanal bir düğün peşine düştüğünü açıklayıp modeli durdurdu; şirket aynı hafta sonu BSD sanısının rank kısmına ispat iddiası yayımladı, ABD Senatosu da yapay zekâ çipi ihracat paketini oybirliğiyle geçirdi.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-21/halimiz-2026-12-21.mp3",
+    "audio_bytes": 15686515,
+    "duration_seconds": 1307.2,
+    "guid": "halimiz-2026-12-21",
+    "notes_md": "episodes/2026-12-21/notes.md",
+    "pub_date": "2026-12-21T09:33:52+03:00"
   }
 ]
