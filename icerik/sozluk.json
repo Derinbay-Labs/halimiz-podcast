@@ -368,6 +368,46 @@
       "metin": "ARC-AGI (Abstraction and Reasoning Corpus), Keras'ın yaratıcısı François Chollet'nin 2019'da \"On the Measure of Intelligence\" makalesiyle tanıttığı bir benchmark'tır. Her görevde renkli karelerden oluşan birkaç girdi-çıktı ızgarası örnek olarak verilir; çözücünün aradaki dönüşüm kuralını kendi başına çıkarıp yeni bir girdiye uygulaması gerekir. Görevler ezberlenmiş bilgiyle değil, az örnekten soyutlama yaparak çözülecek biçimde tasarlanır; Chollet'ye göre zekâ, bildik görevlerdeki beceriden çok yeni becerileri ne kadar verimli edindiğiyle ölçülmelidir.\n\nTest, insanların çoğunun kolayca çözdüğü ama büyük dil modellerinin uzun süre zorlandığı görevler içerdiği için genel zekâya doğru ilerlemenin göstergelerinden biri olarak izlenir. Sürümleri giderek zorlaşır: ARC-AGI-2 daha karmaşık kurallar getirdi, ARC-AGI-3 ise durağan bulmacalardan etkileşimli, oyun benzeri ortamlara geçti. Kâr amacı gütmeyen ARC Prize vakfı, belirli hesaplama sınırları içinde yüksek bir başarı eşiğini aşan açık çözümlere büyük ödüller veren yıllık yarışmalar düzenler.",
       "eslesme": "ARC[- ]?AGI|ARC Prize",
       "ilgili": ["benchmark"]
+    },
+    {
+      "slug": "lean",
+      "terim": "Lean (kanıt asistanı)",
+      "kisa": "Matematiksel ispatları ve programları, her adımı bilgisayarın denetleyebileceği biçimde yazmaya yarayan açık kaynaklı kanıt asistanı ve programlama dili.",
+      "metin": "Lean, Leonardo de Moura'nın 2013'te Microsoft Research'te başlattığı açık kaynaklı bir kanıt asistanı ve fonksiyonel programlama dilidir; bugün kâr amacı gütmeyen Lean FRO tarafından geliştirilir. Tanımlar, önermeler ve ispatlar bu dilde yazılır, Lean'in küçük bir çekirdeği de her çıkarım adımının mantık kurallarına uyup uymadığını makineyle denetler. Güncel sürüm Lean 4'tür; topluluğun ortak kütüphanesi Mathlib, yüz binlerce tanım ve teoremi bir arada tutar.\n\nYapay zekâ matematiğinde Lean, bir ispatı insan hakemlere bağlı kalmadan sınamanın yolu olarak öne çıktı: model ispatını Lean'de yazar ve dosyalar hatasız derlenirse, yazılan önermenin gerçekten ispatlandığı kesinleşir. Ancak bu güvence sınırlıdır. Lean yalnızca biçimsel olarak yazılan ifadeyi doğrular; o ifadenin makaledeki ya da kastedilen matematiksel iddiayı doğru yansıtıp yansıtmadığı, ek varsayımlar ve boş bırakılmış adımlar ayrıca incelenmelidir. Bu yüzden \"Lean'de doğrulandı\" ifadesi, ispatın matematik camiasınca kabul edildiği anlamına gelmez.",
+      "eslesme": "Lean(?![a-zçğıöşü])|Mathlib",
+      "ilgili": ["bicimsel-dogrulama"]
+    },
+    {
+      "slug": "tam-cift-yonlu-ses-modeli",
+      "terim": "Tam çift yönlü (full duplex) ses modeli",
+      "kisa": "Kullanıcı konuşurken dinlemeyi sürdürüp aynı anda konuşabilen, sırayla konuşma zorunluluğu olmayan sesli yapay zekâ modeli.",
+      "metin": "İletişimde \"çift yönlü\" (duplex), iki tarafın birbirine veri gönderebilmesini anlatır. Yarı çift yönlü (half duplex) sistemlerde taraflar telsizdeki gibi sırayla konuşur; tam çift yönlü (full duplex) sistemlerde ise telefon görüşmesindeki gibi aynı anda konuşup dinleyebilir. Klasik sesli asistanlar yarı çift yönlü çalışır: kullanıcının sözünün bittiğini bir sessizlik algılayıcısıyla tahmin eder, sesi yazıya döker, yanıt üretir ve sonra seslendirir.\n\nTam çift yönlü modeller gelen ve giden ses akışlarını eşzamanlı işler. Böylece \"hı hı\" gibi kısa geri bildirimler verebilir, sözü kesildiğinde durabilir ya da kullanıcı konuşurken yanıtını yeni bilgiye göre değiştirebilir; bazıları aynı anda kamera görüntüsünü de izler. Bu daha doğal bir konuşma sağlar, ama ne zaman söz alınacağına karar vermeyi zorlaştırır; bu yüzden bazı sistemler hızlı tepkiyi ses modeline, ağır akıl yürütmeyi ve araç çağrılarını arka plandaki bir ajana bırakır.",
+      "eslesme": "tam çift yönlü|full[- ]?duplex|Duplex",
+      "ilgili": ["yapay-zeka-ajani", "cikarim"]
+    },
+    {
+      "slug": "bilgisayar-kullanimi",
+      "terim": "Bilgisayar kullanımı (computer use)",
+      "kisa": "Bir yapay zekâ modelinin ekranı görüp fare ve klavye eylemleriyle bilgisayardaki uygulamaları insan gibi kullanabilmesi.",
+      "metin": "Bilgisayar kullanımı (computer use), bir modelin özel programlama arayüzleri (API) yerine insanlar için tasarlanmış grafik arayüzlerle çalışmasıdır. Tipik döngüde model ekran görüntüsünü ya da ekranın canlı akışını alır, nereye tıklanacağına veya ne yazılacağına karar verir; bu eylem işletim sisteminde uygulanır ve döngü yeni ekranla sürer. Böylece API'si olmayan eski yazılımlar, web siteleri ve masaüstü uygulamaları da otomatikleştirilebilir. Yaklaşımı Anthropic'in Ekim 2024'te Claude 3.5 Sonnet ile beta olarak sunduğu özellik yaygınlaştırdı.\n\nYetenek, modelin gerçek bir işletim sisteminde dosya düzenleme ya da tarayıcıda işlem yapma gibi görevleri tamamlamaya çalıştığı OSWorld gibi benchmark'larla ölçülür. Yavaşlık, ekranı yanlış okuma ve istem enjeksiyonu, yani ekrandaki kötü niyetli bir metnin modele talimat vermesi başlıca sorunlardır. Bu yüzden ödeme gibi önemli adımlarda genellikle kullanıcı onayı istenir ve işlemler mümkünse izole ortamlarda çalıştırılır.",
+      "eslesme": "bilgisayar kullanım|computer use|OSWorld",
+      "ilgili": ["yapay-zeka-ajani", "benchmark"]
+    },
+    {
+      "slug": "adil-kullanim",
+      "terim": "Adil kullanım (fair use)",
+      "kisa": "ABD telif hukukunda, telifli bir eserin izin alınmadan sınırlı ve belirli amaçlarla kullanılmasına imkân tanıyan istisna.",
+      "metin": "Adil kullanım (fair use), ABD Telif Hakkı Yasası'nın 107. maddesinde düzenlenen bir savunmadır. Mahkemeler dört etkeni birlikte tartar: kullanımın amacı ve niteliği (ticari mi, eseri dönüştüren yeni bir amaç taşıyor mu), eserin niteliği, kullanılan bölümün miktarı ve önemi, kullanımın eserin piyasasına ya da değerine etkisi. Hiçbir etken tek başına belirleyici değildir ve karar her olayda ayrı verilir. Türkiye ve AB ülkeleri gibi kıta Avrupası sistemlerinde genel bir adil kullanım ilkesi yerine yasada tek tek sayılmış daha dar istisnalar bulunur.\n\nYapay zekâ çağındaki temel soru, telifli kitap, makale ve görsellerin izinsiz olarak model eğitiminde kullanılmasının adil kullanım sayılıp sayılmayacağıdır. Şirketler eğitimin eseri kopyalamak değil ondan istatistiksel örüntüler öğrenmek olduğunu, hak sahipleri ise çıktıların eserlerin piyasasıyla rekabet ettiğini savunur. 2025'te yazarların Anthropic ve Meta'ya açtığı davalarda ilk derece yargıçları model eğitimini belirli koşullarda adil kullanım saydı; ancak Anthropic davasında korsan kopyaların bir kütüphanede saklanması bu korumanın dışında bırakıldı ve konu üst mahkemelerce henüz netleşmedi.",
+      "eslesme": "adil kullanım|fair use",
+      "ilgili": ["on-egitim", "regulasyon"]
+    },
+    {
+      "slug": "entity-list",
+      "terim": "Entity List (ABD ihracat kara listesi)",
+      "kisa": "ABD Ticaret Bakanlığı'nın, ABD kaynaklı ürün ve teknolojinin gönderilmesini lisans şartına bağladığı yabancı kişi ve kuruluşlar listesi.",
+      "metin": "Entity List, ABD Ticaret Bakanlığı'na bağlı Sanayi ve Güvenlik Bürosu (BIS) tarafından İhracat İdaresi Düzenlemeleri (EAR) kapsamında tutulur. Listeye alınan şirket, kurum ya da kişiye EAR'a tabi bir ürün, yazılım veya teknoloji göndermek için lisans gerekir ve çoğu kayıtta bu başvurular reddedilme varsayımıyla incelenir. Listeye alma mahkeme kararı gerektirmeyen idari bir işlemdir ve Federal Register'da yayımlanarak yürürlüğe girer; listeden çıkarılmak mümkün ama nadirdir.\n\nYapay zekâ alanında liste, gelişmiş çiplerin, sunucuların ve çip üretim ekipmanlarının yasaklı alıcılara ulaşmasını engellemenin başlıca araçlarından biridir; Huawei 2019'da listeye alınmıştı. Yabancı Doğrudan Ürün Kuralı (FDPR) gibi hükümler sayesinde ABD teknolojisiyle yurt dışında üretilen bazı ürünler de kapsama girebilir. Bu yüzden bir şirketin listeye alınması, onunla çalışan üçüncü ülke tedarikçilerini ve bulut sağlayıcılarını da doğrudan etkiler.",
+      "eslesme": "Entity List|ihracat kara list",
+      "ilgili": ["cin", "nvidia", "huawei"]
     }
   ]
 }
