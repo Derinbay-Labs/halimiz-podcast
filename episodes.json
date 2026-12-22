@@ -537,5 +537,16 @@
     "guid": "halimiz-2026-12-21",
     "notes_md": "episodes/2026-12-21/notes.md",
     "pub_date": "2026-12-21T09:33:52+03:00"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "22 Aralık: Claude Opus 5.6 ve Sonnet 5.6, GPT-Ada, çip ihracat paketi",
+    "summary": "Anthropic Claude Opus 5.6 ve Sonnet 5.6’yı, OpenAI ise dışarıya sınırlı açtığı GPT-Ada modelini aynı gün duyurdu; ABD Temsilciler Meclisi de çip ihracat paketini 331-0 oyla geçirip Trump’a gönderdi.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-22/halimiz-2026-12-22.mp3",
+    "audio_bytes": 17172674,
+    "duration_seconds": 1431.0,
+    "guid": "halimiz-2026-12-22",
+    "notes_md": "episodes/2026-12-22/notes.md",
+    "pub_date": "2026-12-22T06:54:45+03:00"
   }
 ]
