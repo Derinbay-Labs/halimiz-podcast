@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-22",
+ "youtube": {
+  "title": "Opus 5.6 zirvede, GPT-Ada davetle: aynı günün iki modeli",
+  "description": "Claude Opus 5.6 ve Sonnet 5.6 aynı fiyatla geldi, Sonnet 5.6 ücretsiz kullanıcıların varsayılan modeli oldu. Opus 5.6 bağımsız bir endekste ilk sıraya çıktı, ama bazı iş görevi testlerinde yeni modeller eskilerin gerisinde kaldı.\n\nBölüm ve kaynaklar: https://halimiz.derinbay.com/bolum/2026-12-22/\nSpotify: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\nBölümler yapay zekâ yardımı ile hazırlanır."
+ },
+ "linkedin": {
+  "text": "Aynı gün iki yeni model: biri ücretsiz kullanıcıya kadar indi, diğerine yalnızca davetle girilebiliyor. Günün üç başlığı:\n\n▪️ Anthropic, Claude Opus 5.6 ve Sonnet 5.6'yı çıkardı. Token fiyatı değişmedi, Sonnet 5.6 ücretsiz kullanıcıların varsayılan modeli oldu.\nNeden önemli: Opus 5.6, Artificial Analysis endeksinde 65 puanla ilk sırada; yine de bazı iş görevi testlerinde yeni modeller eskilerin gerisinde. Kendi işinizde denemeden karar vermeyin.\n\n▪️ OpenAI, yayımlanmamış modellerini Voyager programıyla seçili kurumlara açıyor; ilki GPT-Ada.\nNeden önemli: Şirketin sistem kartına göre model siber güvenlikte \"Critical\" eşiğinde. Güçlü bir modele kimin erişeceğine şirket karar veriyor.\n\n▪️ ABD Temsilciler Meclisi çip ihracat paketini 331-0 oyla geçirip Trump'a gönderdi; imza henüz belirsiz.\nNeden önemli: Paket en üst sınıf çiplerin Çin'e satışını yasaklıyor, bulut üzerinden uzaktan erişime de lisans getiriyor.\n\n🎧 Bölüm, kaynaklar ve transkript: https://halimiz.derinbay.com/bolum/2026-12-22/\nSpotify'da takip et: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\n\nBölümler yapay zekâ yardımı ile hazırlanır.\n\n#yapayzeka #teknoloji #çipihracatı",
+  "title": "22 Aralık: Claude Opus 5.6 ve Sonnet 5.6, GPT-Ada, çip ihracat paketi",
+  "description": "Anthropic Claude 5.6 modellerini, OpenAI davetle açılan GPT-Ada'yı duyurdu; ABD Meclisi de çip ihracat paketini 331-0 oyla geçirdi."
+ }
+}

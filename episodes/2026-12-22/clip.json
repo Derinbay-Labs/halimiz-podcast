@@ -1,0 +1,44 @@
+{
+ "start": 85.24,
+ "duration": 55.5,
+ "quote": "Opus 5.6 65 puanla GPT-6.3 Astra'nın 61 puanlık liderliğini resmen elinden aldı.",
+ "quote_time": "01:54",
+ "hook": "Claude 5.6 geldi, fiyat aynı",
+ "topic": "Opus 5.6 ve Sonnet 5.6",
+ "beats": [
+  {
+   "at": 96.52,
+   "kind": "number",
+   "value": "20 $",
+   "label": "Opus 5.6: milyon çıktı token'ı",
+   "icon": "money"
+  },
+  {
+   "at": 105.84,
+   "kind": "number",
+   "value": "10 $",
+   "label": "Sonnet 5.6: ücretsizde varsayılan",
+   "icon": "users"
+  },
+  {
+   "at": 114.94,
+   "kind": "number",
+   "value": "65 puan",
+   "label": "Artificial Analysis endeksinde Opus 5.6",
+   "icon": "chart-up"
+  },
+  {
+   "at": 131.94,
+   "kind": "number",
+   "value": "%94",
+   "label": "540 sayfalık belgede bulunan hata oranı",
+   "icon": "chart-up"
+  }
+ ],
+ "captions": [
+  {
+   "at": 85.24,
+   "text": "Anthropic aynı gün içinde hem Claude Opus 5.6'yı hem de Sonnet 5.6 modellerini duyurdu."
+  }
+ ]
+}
