@@ -548,5 +548,16 @@
     "guid": "halimiz-2026-12-22",
     "notes_md": "episodes/2026-12-22/notes.md",
     "pub_date": "2026-12-22T06:54:45+03:00"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "23 Aralık: Çip paketi Trump'ta, OpenAI'ın eğitim duraklamaları, SpaceX'in çifte yakalaması",
+    "summary": "Trump çip ihracat paketini imzalayıp imzalamayacağını “göreceğiz” diye açık bırakırken çip hisseleri sert düştü; OpenAI eğitim koşularını en az 41 kez durdurduğunu açıkladı, SpaceX de Starship’in iki parçasını birden yakaladı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-23/halimiz-2026-12-23.mp3",
+    "audio_bytes": 11452798,
+    "duration_seconds": 954.4,
+    "guid": "halimiz-2026-12-23",
+    "notes_md": "episodes/2026-12-23/notes.md",
+    "pub_date": "2026-12-23T06:54:24+03:00"
   }
 ]
