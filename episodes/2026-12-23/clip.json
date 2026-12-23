@@ -1,0 +1,39 @@
+{
+ "start": 49.06,
+ "duration": 51.2,
+ "quote": "Çip paketi Trump'ın masasında ve piyasa buna gerçekten sert tepki verdi.",
+ "quote_time": "00:49",
+ "hook": "Çip paketi: piyasa sert düştü",
+ "topic": "Trump ve çip ihracat paketi",
+ "beats": [
+  {
+   "at": 62.4,
+   "kind": "number",
+   "value": "331–0",
+   "label": "Temsilciler Meclisi oylaması",
+   "icon": "scales"
+  },
+  {
+   "at": 71.06,
+   "kind": "term",
+   "value": "Göreceğiz",
+   "label": "Trump imzayı açık bıraktı",
+   "icon": "clock"
+  },
+  {
+   "at": 83.67,
+   "kind": "number",
+   "value": "−%1,08",
+   "label": "Nasdaq'ta günlük düşüş",
+   "icon": "chart-down"
+  },
+  {
+   "at": 90.13,
+   "kind": "number",
+   "value": "−%4,6",
+   "label": "Nvidia hissesi",
+   "tag": "PİYASA",
+   "icon": "chip"
+  }
+ ]
+}
