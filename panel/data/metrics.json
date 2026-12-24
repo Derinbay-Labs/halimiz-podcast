@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:14:00+03:00",
+  "updated": "2026-12-24T23:13:02+03:00",
   "goal": {
     "daily_downloads": 300,
     "regular_listeners": 500,
@@ -320,6 +320,16 @@
       },
       "site_visits": 9,
       "youtube_views": 8
+    },
+    {
+      "date": "2026-12-24",
+      "downloads": 26,
+      "by_app": {
+        "GitHub (ham)": 1235,
+        "OP3 (son veri 23 Ara: son 7 gün 24, son 30 gün 94; uygulama kırılımı Kasım: Apple Podcasts %90, LinkedIn %10)": 94
+      },
+      "site_visits": 14,
+      "youtube_views": 6
     }
   ],
   "followers": [
@@ -610,11 +620,11 @@
     },
     {
       "date": "2026-12-24",
-      "spotify": null,
+      "spotify": 7,
       "apple": null,
       "youtube": 12,
-      "linkedin": null,
-      "x": null
+      "linkedin": 0,
+      "x": 0
     }
   ],
   "episodes": [
@@ -895,29 +905,36 @@
       "date": "2026-12-20",
       "title": "20 Aralık: Opus'ta ön eğitim kısıtı, Google'ın Cogentic ajanları, Nvidia'nın Kongre mektubu",
       "downloads_7d": 2,
-      "youtube_views": 29,
+      "youtube_views": 30,
       "shorts_views": 415
     },
     {
       "date": "2026-12-21",
       "title": "21 Aralık: OpenAI'ın sapan ajanları, BSD ispat iddiası, Senato'nun çip paketi",
       "downloads_7d": 3,
-      "youtube_views": 4,
+      "youtube_views": 5,
       "shorts_views": 64
     },
     {
       "date": "2026-12-22",
       "title": "22 Aralık: Claude Opus 5.6 ve Sonnet 5.6, GPT-Ada, çip ihracat paketi",
       "downloads_7d": 4,
-      "youtube_views": 16,
-      "shorts_views": 124
+      "youtube_views": 27,
+      "shorts_views": 123
     },
     {
       "date": "2026-12-23",
       "title": "23 Aralık: Çip paketi Trump'ta, OpenAI'ın eğitim duraklamaları, SpaceX'in çifte yakalaması",
-      "downloads_7d": null,
+      "downloads_7d": 3,
       "youtube_views": 8,
       "shorts_views": 0
+    },
+    {
+      "date": "2026-12-24",
+      "title": "24 Aralık: METR'in Anthropic denetimi, ABD–Çin ateşkesi uzadı, saldırılarda sıçrama",
+      "downloads_7d": null,
+      "youtube_views": 6,
+      "shorts_views": 19
     }
   ],
   "ads": [],
@@ -925,44 +942,44 @@
     {
       "name": "Yayın ajanı",
       "schedule": "Her gün 06:52",
-      "last_run": "2026-12-23T06:55:00+03:00",
+      "last_run": "2026-12-24T07:01:00+03:00",
       "status": "ok",
-      "note": "23 Aralık bölümü 06:55'te feed.xml'de ve release'te."
+      "note": "24 Aralık bölümü feed.xml'de ve release'te (mp3 07:01)."
     },
     {
       "name": "Transkript + görseller (Actions)",
       "schedule": "Yayından sonra",
-      "last_run": "2026-12-23T07:39:00+03:00",
+      "last_run": "2026-12-24T07:38:00+03:00",
       "status": "ok",
-      "note": "23 Aralık transcript.json depoda; release'te audiogram.mp4 ve quote.png var."
+      "note": "24 Aralık transcript.json depoda; release'te audiogram.mp4 ve quote.png var."
     },
     {
       "name": "İçerik ajanı",
       "schedule": "Her gün 07:36",
-      "last_run": "2026-12-23T07:37:00+03:00",
+      "last_run": "2026-12-24T07:37:00+03:00",
       "status": "ok",
-      "note": "social.json depoda; 23 Aralık X metinleri yayında veya zamanlanıp atılmış."
+      "note": "24 Aralık social.json depoda."
     },
     {
       "name": "Dağıtım sabah (LinkedIn + X)",
       "schedule": "Her gün 08:41",
-      "last_run": "2026-12-23T09:00:00+03:00",
+      "last_run": "2026-12-24T07:39:00+03:00",
       "status": "ok",
-      "note": "LinkedIn 07:39'da, X thread sabah, X akşam 18:00'de atıldı; LinkedIn linki posts.json'da var, Arşiv'de yok."
+      "note": "LinkedIn 07:39'da atıldı, X thread Arşiv'de, X akşam 18:00'e zamanlanmıştı; LinkedIn linki posts.json'da var, Arşiv'de yok."
     },
     {
       "name": "Dağıtım öğlen (Shorts + Reels)",
       "schedule": "Her gün 12:37",
-      "last_run": "2026-12-23T07:39:00+03:00",
+      "last_run": "2026-12-24T07:39:00+03:00",
       "status": "ok",
-      "note": "23 Aralık Shorts'u yayında (posts.json, 07:39); Arşiv'e linki yazılmamış."
+      "note": "24 Aralık Shorts'u yayında (posts.json, 07:39); Arşiv'e linki yazılmamış."
     },
     {
       "name": "Ölçüm ajanı",
       "schedule": "Her gün 23:07",
-      "last_run": "2026-12-23T23:14:00+03:00",
+      "last_run": "2026-12-24T23:13:02+03:00",
       "status": "warn",
-      "note": "Boş: Apple (giriş istiyor), reklamlar (Google Ads hesap seçme ekranında biri iptal, ikisi kurulumda üç hesap; kampanya verisine girilmedi), YouTube abone (iş akışı yazar); OP3 22 Aralık'a kadar, site ziyareti son 24 saat."
+      "note": "Boş: Apple (giriş istiyor), reklamlar (Google Ads hesap seçme ekranında biri iptal, ikisi kurulumda üç hesap; kampanya verisine girilmedi), YouTube abone (iş akışı yazar); OP3 23 Aralık'a kadar, site ziyareti son 24 saat."
     },
     {
       "name": "Haftalık rapor + reklam önerisi",
