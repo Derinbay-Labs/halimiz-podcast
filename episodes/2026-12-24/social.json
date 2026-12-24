@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-24",
+ "youtube": {
+  "title": "Anthropic denetimi: 861 saldırının 735'i filtreyi aştı",
+  "description": "Dış denetçi METR'in ilk turda denediği 861 saldırının 735'i Anthropic'in engelleyici filtrelerini geçti. İnsan denetçiler hiçbirini işaretlemedi; gerçek bir olay ise bildirilmedi.\n\nBölüm ve kaynaklar: https://halimiz.derinbay.com/bolum/2026-12-24/\nSpotify: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\nBölümler yapay zekâ yardımı ile hazırlanır."
+ },
+ "linkedin": {
+  "text": "861 saldırının 735'i filtrelerden geçti; insan denetçiler hiçbirini işaretlemedi. Günün üç başlığı:\n\n▪️ Dış denetçi METR, Anthropic'in şirket içi ajan gözetimini sınadı. İlk turdaki sonuç yukarıdaki gibi. METR gerçek bir olay bildirmiyor; Anthropic de bazı bulgulara itiraz ediyor.\nNeden önemli: “Başında insan var” demek yetmiyor; gözetimin kendisi de saldırı altında test edilmeli.\n\n▪️ ABD ile Çin ticaret ateşkesini 10 Temmuz 2027'ye uzattı. Çip yasası gerilimi ise sürüyor: Reuters'a göre Pekin nadir toprak kısıtlarını genişletmeyi tartıyor, henüz karar yok.\nNeden önemli: Ateşkes uzasa da donanım tedarikindeki belirsizlik bitmiş değil.\n\n▪️ Cloudflare'a göre saldırı müdahale çağrıları aralıkta %3.000 arttı; hedefte unutulmuş test siteleri ve çalınan token'lar var.\nNeden önemli: Canlı olmayan ortamlarınızı da üretim gibi korumanın tam zamanı.\n\n🎧 Bölüm, kaynaklar ve transkript: https://halimiz.derinbay.com/bolum/2026-12-24/\nSpotify'da takip et: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\n\nBölümler yapay zekâ yardımı ile hazırlanır.\n\n#yapayzeka #teknoloji #sibergüvenlik",
+  "title": "24 Aralık: METR'in Anthropic denetimi, ABD–Çin ateşkesi uzadı, saldırılarda sıçrama",
+  "description": "METR, Anthropic'in ajan gözetimindeki açıkları raporladı; ABD–Çin ateşkesi uzadı, Cloudflare saldırı çağrılarında sert artış bildirdi."
+ }
+}

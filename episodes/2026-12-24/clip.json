@@ -1,0 +1,45 @@
+{
+ "start": 45.14,
+ "duration": 54.4,
+ "quote": "Tam 735 saldırı o çok övülen filtreleri tereyağından kıl çeker gibi geçmiş.",
+ "quote_time": "01:22",
+ "hook": "735 saldırı filtreyi geçti",
+ "topic": "METR'in Anthropic denetimi",
+ "beats": [
+  {
+   "at": 53.6,
+   "kind": "number",
+   "value": "861",
+   "label": "İlk turda denenen saldırı",
+   "icon": "shield"
+  },
+  {
+   "at": 61.46,
+   "kind": "number",
+   "value": "2 ay",
+   "label": "Araştırmacılar içeride çalıştı",
+   "icon": "clock"
+  },
+  {
+   "at": 82.16,
+   "kind": "number",
+   "value": "735",
+   "label": "Engelleyici filtreleri geçen saldırı",
+   "icon": "lock",
+   "tag": "GÜVENLİK"
+  },
+  {
+   "at": 89.94,
+   "kind": "number",
+   "value": "0",
+   "label": "İnsan denetçilerin işaretlediği",
+   "icon": "users"
+  }
+ ],
+ "captions": [
+  {
+   "at": 45.14,
+   "text": "Anthropic'in o en gelişmiş yapay zeka modellerini denetleyen iç güvenlik sistemleri var ya."
+  }
+ ]
+}
