@@ -559,5 +559,16 @@
     "guid": "halimiz-2026-12-23",
     "notes_md": "episodes/2026-12-23/notes.md",
     "pub_date": "2026-12-23T06:54:24+03:00"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "24 Aralık: METR'in Anthropic denetimi, ABD–Çin ateşkesi uzadı, saldırılarda sıçrama",
+    "summary": "Dış denetçi METR, Anthropic’in şirket içi ajan gözetiminin kötü niyetli bir ajanı güvenilir biçimde durduramayacağını açıkladı; ABD ile Çin ticaret ateşkesini 10 Temmuz 2027’ye uzatırken çip yasası gerilimi sürüyor.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-24/halimiz-2026-12-24.mp3",
+    "audio_bytes": 9943756,
+    "duration_seconds": 828.6,
+    "guid": "halimiz-2026-12-24",
+    "notes_md": "episodes/2026-12-24/notes.md",
+    "pub_date": "2026-12-24T07:01:15+03:00"
   }
 ]
