@@ -570,5 +570,16 @@
     "guid": "halimiz-2026-12-24",
     "notes_md": "episodes/2026-12-24/notes.md",
     "pub_date": "2026-12-24T07:01:15+03:00"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "25 Aralık: Trump'ın çip yasası sözü, Meta gözlüklerine satış yasağı, Altman'ın kurum önerisi",
+    "summary": "Trump çip ihracat yasasını imzalayacağını açıkladı, Amsterdam mahkemesi Meta’nın kameralı gözlüklerinin satışını yasakladı, Sam Altman da en güçlü modeller için sınır koyacak federal bir kurum önerdi.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-25/halimiz-2026-12-25.mp3",
+    "audio_bytes": 9616807,
+    "duration_seconds": 801.4,
+    "guid": "halimiz-2026-12-25",
+    "notes_md": "episodes/2026-12-25/notes.md",
+    "pub_date": "2026-12-25T06:54:22+03:00"
   }
 ]

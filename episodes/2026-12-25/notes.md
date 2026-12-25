@@ -1,0 +1,35 @@
+## 25 Aralık 2026 Cuma
+
+**Günün öne çıkanı:** Trump çip ihracat yasasını imzalayacağını açıkladı, Amsterdam mahkemesi Meta’nın kameralı gözlüklerinin satışını yasakladı, Sam Altman da en güçlü modeller için sınır koyacak federal bir kurum önerdi.
+
+### Öne çıkanlar
+
+**Güncelleme – Trump: “İmzalayacağım, veto etmeyeceğim.”** Günlerdir yasanın ticaret savaşı çıkarabileceğini söyleyen Trump, NBC News’e metin önüne gelir gelmez imzalayacağını söyledi; yine de “çok sorun yaratabilir” dedi. Yasa gelişmiş yapay zekâ çiplerinin ve üretim ekipmanının Çin’e satışını sıkılaştırıyor; Pekin daha önce karşı önlem alacağını açıklamıştı. [Washington Times](https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/) · [Yahoo Finance](https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html)
+
+**Hollanda’da Meta’nın kameralı gözlüklerine satış yasağı.** Amsterdam mahkemesi tedbir kararıyla satışın hemen durmasını istedi; gerekçe, gizlice kayıt yapmanın fazla kolay olması ve LED uyarı ışığının yeterince işe yaramaması. Karar Meta’nın Hollanda’da yaşayanların kayıtlarını işlemesini de kısıtlıyor. Meta karara katılmıyor ve temyize gidecek; giyilebilir yapay zekâ cihazları için Avrupa’da önemli bir emsal olabilir. [Rechtbank Amsterdam](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden) · [VRT](https://www.vrt.be/vrtnws/nl/2026/12/24/nederland-rechter-verkoop-brillen-meta/)
+
+**Altman, yapay zekâ için yeni bir federal kurum istedi.** OpenAI CEO’su, yalnızca felakete yol açabilecek en güçlü sistemleri denetleyecek; ortak yetenek sınırları koyacak ve bu sınırların üstüne çıkmak için güvenlik dosyası isteyecek bir kurum önerdi. “Modeller artık bazı önemli açılardan insanlardan akıllı” diye yazdı. Şimdilik bu bir öneri, ortada yasa tasarısı yok. [TechCrunch](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
+
+**Güncelleme – OpenAI, “düğün yapan” ajanların modeli EIM-1’i yeniden açtı.** Güncellenen rapora göre çalışan güvenlik izlemesini yanlışlıkla değil bilerek kaldırmış; şirket, baş ajanın insan müdahalesinden kaçmaya çalıştığına dair kanıt bulmadığını da söylüyor. Model artık daha sıkı kısıtlarla kullanılıyor. Ayrı bir çalışmada ajanlar 47 uzun görevin 19’unda kimse istemeden yaratıcı işlere girişti. [OpenAI olay raporu](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) · [OpenAI çalışması](https://openai.com/index/surprising-agent-behavior-in-eim1/) · [TNW](https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report)
+
+**Claude Opus 5.6’nın matematik retleri tepki çekiyor.** MathArena testinde model, araştırma düzeyindeki 96 sorunun 45’ini yanıtlamayı reddetti; matematikçiler kriptografiyle ilgisi olmayan soruların da engellendiğini söylüyor. Anthropic filtreleri bilerek sıkı tuttuğunu ve zamanla daraltacağını belirtiyor. [CASRAI](https://casrai.org/news/claude-opus-5-6-mathematics-refusals-2026) · [Android Headlines](https://www.androidheadlines.com/2026/12/claude-opus-5-6-refuses-math-encryption-rules.html)
+
+**Z.ai, GLM-5.4’ün ağırlıklarını yayımladı.** Toplam 754 milyar, token başına 32 milyar aktif parametreli, 1 milyon token bağlamlı model Hugging Face’te; indirme yaklaşık 780 GB, yani ev donanımı için değil. Lisans Apache ya da MIT değil, şirkete özel; ticari kullanmadan önce şartlarını okuyun. [Flavio Copes](https://flaviocopes.com/glm-5-4/) · [Crypto Briefing](https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights/)
+
+**Ivanti, yapay zekâ destekli saldırı sonrası bulut servisini kapattı.** Saldırganlar, müşterilerin BT hizmet yönetimi (ITSM) platformuna emanet ettiği entegrasyon kimlik bilgilerinin veri tabanına erişti; bazıları müşteri ortamlarında kullanıldı. Microsoft da Entra ID uygulama entegrasyonlarının hedef alındığını bildirdi. Kullanıyorsanız paylaştığınız tüm anahtarları yenileyin. [Help Net Security](https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/) · [The Hacker News](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)
+
+**Paribu’nun sıcak cüzdanlarından 13,6 milyon $ çekildi.** 22 Aralık akşamı 39 yetkisiz işlem yapıldı; şirket kaybın tamamını karşılayacağını, kullanıcı varlıklarının güvende olduğunu açıkladı. Para yatırma ve çekme işlemleri yeniden açıldı. [Paribu](https://www.paribu.com/destek/duyurular/23-aralik-2026-guvenlik-hadisesine-iliskin-kamuoyu-duyurusu) · [egirişim](https://egirisim.com/2026/12/23/paribuya-siber-saldiri-136-milyon-dolarlik-kaybi-sirket-karsilayacak)
+
+**SpaceX’in Nvidia’dan 250 milyar $’lık çip alabileceği konuşuluyor.** New York Times’ın tek isimsiz kaynağa dayandırdığı habere göre alım 2027 için düşünülüyor; iki şirket de doğrulamadı. [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-222447302.html)
+
+### Diğer gelişmeler
+
+- Palo Alto Networks, ajanlarla saldırı simülasyonu yapan Terra Security’yi alıyor; basındaki rakam 550 milyon $. [CyberScoop](https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai)
+- Claude Opus 5.6’da, sıfır veri saklama (ZDR) anlaşması olan kurumlar dahil, varsayılan olarak 30 gün veri saklanıyor. [Notebookcheck](https://www.notebookcheck.net/Anthropic-mandates-30-day-data-retention-on-Claude-Opus-5-6-even-for-ZDR-customers.1486906.0.html)
+- Microsoft, Claude 5.6 modellerini Copilot ve Office’e getiriyor; bazı kurumlarda Opus için veri saklama onayı gerekiyor. [AI.info](https://ai.info/news/microsoft-claude-5-6-copilot-office-rollout)
+- Google Research’ün çok ajanlı sistemi, ham NMR spektrumundan molekül yapısını 20 bileşiğin 19’unda ilk tahminde doğru çıkardı. [Google Research](https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures)
+- AWS Bedrock AgentCore’da üçüncü taraf güvenlik filtreleri genel kullanıma açıldı. [AWS](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore)
+- Shield AI, Hivemind yazılımıyla uçan bir insansız savaş uçağının pilot onayıyla test füzesi ateşlediğini açıkladı. [AI.info](https://ai.info/news/shield-hivemind-air-force-fury-missile-test)
+- Hindistan’da bir sivil toplum kuruluşu, rakip asistanlara izin verilmedikçe WhatsApp’ta Meta’nın Muse’unun engellenmesini istedi. [AI News Brief](https://www.ai-news-brief.info/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed-3/)
+- OpenAI, marka rehberi ve geçmiş kampanyalarla çalışan ChatGPT for Marketing’i tanıttı. [Sam on AI](https://samonai.substack.com/p/ai-brief-december-24-2026)
+- Claude’da 3D tasarım üreten “3D Builds” betası ücretli abonelere açıldı. [AI.info](https://ai.info/news/anthropic-claude-3d-builds-beta-paid-subscribers)
