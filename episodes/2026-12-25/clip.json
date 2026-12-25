@@ -1,0 +1,38 @@
+{
+ "start": 119.04,
+ "duration": 49.7,
+ "quote": "İnsanların kamusal alanda sürekli birileri tarafından gizlice videoya alındığını hissetmesi tam bir kabus.",
+ "quote_time": "02:30",
+ "hook": "Meta gözlüklerine satış yasağı",
+ "topic": "Hollanda'da Meta kararı",
+ "beats": [
+  {
+   "at": 125.44,
+   "kind": "term",
+   "value": "Satış yasağı",
+   "label": "Amsterdam mahkemesinden tedbir kararı",
+   "icon": "scales"
+  },
+  {
+   "at": 142.6,
+   "kind": "term",
+   "value": "LED ışığı",
+   "label": "Kayıt uyarısı yetersiz bulundu",
+   "tag": "MAHREMİYET",
+   "icon": "lock"
+  },
+  {
+   "at": 158.29,
+   "kind": "number",
+   "value": "100 bin €",
+   "label": "Günlük ihlal cezası, tavan 10 milyon €",
+   "icon": "money"
+  }
+ ],
+ "captions": [
+  {
+   "at": 129.82,
+   "text": "Sadece satışta değil, Meta Hollandalıların verilerini yapay zeka eğitimi için işleyemeyecek artık."
+  }
+ ]
+}
