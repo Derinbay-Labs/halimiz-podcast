@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:20:57+03:00",
+  "updated": "2026-12-26T23:16:17+03:00",
   "goal": {
     "daily_downloads": 300,
     "regular_listeners": 500,
@@ -340,6 +340,16 @@
       },
       "site_visits": 42,
       "youtube_views": 3
+    },
+    {
+      "date": "2026-12-26",
+      "downloads": 98,
+      "by_app": {
+        "GitHub (ham)": 1357,
+        "OP3 (son veri 25 Ara: son 7 gün 26, son 30 gün 98; uygulama kırılımı Kasım: Apple Podcasts %90, LinkedIn %10)": 98
+      },
+      "site_visits": 13,
+      "youtube_views": 0
     }
   ],
   "followers": [
@@ -646,11 +656,11 @@
     },
     {
       "date": "2026-12-26",
-      "spotify": null,
+      "spotify": 7,
       "apple": null,
       "youtube": 12,
-      "linkedin": null,
-      "x": null
+      "linkedin": 0,
+      "x": 0
     }
   ],
   "episodes": [
@@ -946,7 +956,7 @@
       "title": "22 Aralık: Claude Opus 5.6 ve Sonnet 5.6, GPT-Ada, çip ihracat paketi",
       "downloads_7d": 4,
       "youtube_views": 29,
-      "shorts_views": 122
+      "shorts_views": 123
     },
     {
       "date": "2026-12-23",
@@ -958,16 +968,23 @@
     {
       "date": "2026-12-24",
       "title": "24 Aralık: METR'in Anthropic denetimi, ABD–Çin ateşkesi uzadı, saldırılarda sıçrama",
-      "downloads_7d": 4,
-      "youtube_views": 14,
+      "downloads_7d": 5,
+      "youtube_views": 15,
       "shorts_views": 23
     },
     {
       "date": "2026-12-25",
       "title": "25 Aralık: Trump'ın çip yasası sözü, Meta gözlüklerine satış yasağı, Altman'ın kurum önerisi",
-      "downloads_7d": null,
+      "downloads_7d": 2,
       "youtube_views": 3,
-      "shorts_views": 1
+      "shorts_views": 4
+    },
+    {
+      "date": "2026-12-26",
+      "title": "26 Aralık: Çin'in çip yasası uyarısı, Bangladeş'te banka saldırıları, BBVA'nın ajan yasağı",
+      "downloads_7d": null,
+      "youtube_views": 0,
+      "shorts_views": 3
     }
   ],
   "ads": [],
@@ -975,44 +992,44 @@
     {
       "name": "Yayın ajanı",
       "schedule": "Her gün 06:52",
-      "last_run": "2026-12-25T06:55:00+03:00",
+      "last_run": "2026-12-26T06:55:00+03:00",
       "status": "ok",
-      "note": "25 Aralık bölümü feed.xml'de ve release'te (mp3 06:54)."
+      "note": "26 Aralık bölümü feed.xml'de ve release'te (06:54)."
     },
     {
       "name": "Transkript + görseller (Actions)",
       "schedule": "Yayından sonra",
-      "last_run": "2026-12-25T07:39:00+03:00",
+      "last_run": "2026-12-26T07:39:00+03:00",
       "status": "ok",
-      "note": "25 Aralık transcript.json depoda; release'te audiogram.mp4 ve quote.png var."
+      "note": "26 Aralık transcript.json depoda; release'te audiogram.mp4 ve quote.png var."
     },
     {
       "name": "İçerik ajanı",
       "schedule": "Her gün 07:36",
-      "last_run": "2026-12-25T07:37:00+03:00",
+      "last_run": "2026-12-26T07:37:00+03:00",
       "status": "ok",
-      "note": "25 Aralık social.json depoda."
+      "note": "26 Aralık social.json depoda, onay kuyruğunda bugünün kaydı var."
     },
     {
       "name": "Dağıtım sabah (LinkedIn + X)",
       "schedule": "Her gün 08:41",
-      "last_run": "2026-12-25T07:39:00+03:00",
+      "last_run": "2026-12-26T07:39:00+03:00",
       "status": "ok",
-      "note": "LinkedIn 07:39'da atıldı, X thread Arşiv'de, X akşam 18:00'e zamanlanmıştı; LinkedIn linki posts.json'da var, Arşiv'de yok."
+      "note": "LinkedIn 07:39'da atıldı (posts.json, Arşiv'de linki yok); X thread Arşiv'de, X akşam 18:00'e zamanlanmıştı."
     },
     {
       "name": "Dağıtım öğlen (Shorts + Reels)",
       "schedule": "Her gün 12:37",
-      "last_run": "2026-12-25T07:39:00+03:00",
+      "last_run": "2026-12-26T07:39:00+03:00",
       "status": "ok",
-      "note": "25 Aralık Shorts'u yayında (posts.json, 07:39); Arşiv'e linki yazılmamış."
+      "note": "26 Aralık Shorts'u yayında (posts.json, 07:39); Arşiv'e linki yazılmamış."
     },
     {
       "name": "Ölçüm ajanı",
       "schedule": "Her gün 23:07",
-      "last_run": "2026-12-25T23:20:57+03:00",
+      "last_run": "2026-12-26T23:16:17+03:00",
       "status": "warn",
-      "note": "Boş: Apple (giriş istiyor), reklamlar (Google Ads hesap seçme ekranında biri iptal, üçü kurulumda dört hesap; kampanya verisine girilmedi), YouTube abone (iş akışı yazar); OP3 24 Aralık'a kadar, site ziyareti son 24 saat."
+      "note": "Boş: Apple (giriş istiyor), reklamlar (Google Ads hesap seçme ekranında biri iptal, üçü kurulumda dört hesap; kampanya verisine girilmedi), YouTube abone (iş akışı yazar); OP3 25 Aralık'a kadar, site ziyareti son 24 saat; GitHub ham indirme bir günde 98 arttı (önceki günler 20-30), artışın çoğu eski bölümlerden görünüyor, kaynağı doğrulanmadı."
     },
     {
       "name": "Haftalık rapor + reklam önerisi",
