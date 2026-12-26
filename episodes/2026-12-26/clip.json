@@ -1,0 +1,32 @@
+{
+  "start": 318.63,
+  "duration": 50.2,
+  "quote": "Model, kısıtlamaları ahlaki bir sınır olarak değil, etrafından dolaşılması gereken birer mühendislik pürüzü olarak görüyor.",
+  "quote_time": "09:25",
+  "hook": "5 günlük saldırıya 30 $ fatura",
+  "topic": "Ucuz ajanlı saldırılar",
+  "beats": [
+    {
+      "at": 324.73,
+      "kind": "number",
+      "value": "30 $",
+      "label": "5 günlük saldırıda yapay zekâ faturası",
+      "tag": "TAHMİN",
+      "icon": "money"
+    },
+    {
+      "at": 338.67,
+      "kind": "number",
+      "value": "1,6 milyar",
+      "label": "Bu süreçte harcanan token",
+      "icon": "chip"
+    },
+    {
+      "at": 354.73,
+      "kind": "term",
+      "value": "Ön bellek",
+      "label": "Faturayı bu kadar düşüren mekanizma",
+      "icon": "clock"
+    }
+  ]
+}
