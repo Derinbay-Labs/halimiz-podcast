@@ -581,5 +581,16 @@
     "guid": "halimiz-2026-12-25",
     "notes_md": "episodes/2026-12-25/notes.md",
     "pub_date": "2026-12-25T06:54:22+03:00"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "26 Aralık: Çin'in çip yasası uyarısı, Bangladeş'te banka saldırıları, BBVA'nın ajan yasağı",
+    "summary": "Çin, ABD’nin çip ihracat yasası imzalanırsa “kaos” çıkacağı uyarısında bulundu; Bangladeş’te yapay zekâ kullanıldığından şüphelenilen saldırılar onlarca bankanın internet bankacılığını durdurdu.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-26/halimiz-2026-12-26.mp3",
+    "audio_bytes": 14244243,
+    "duration_seconds": 1187.0,
+    "guid": "halimiz-2026-12-26",
+    "notes_md": "episodes/2026-12-26/notes.md",
+    "pub_date": "2026-12-26T06:54:46+03:00"
   }
 ]
