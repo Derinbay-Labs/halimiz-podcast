@@ -50,6 +50,8 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://halimiz.derinbay.com/assets/cover.jpg"/>
+<podcast:transcript url="https://halimiz.derinbay.com/bolum/2026-12-27/transkript.srt" type="application/x-subrip" language="tr"/>
+<podcast:chapters url="https://halimiz.derinbay.com/bolum/2026-12-27/chapters.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>26 Aralık: Çin'in çip yasası uyarısı, Bangladeş'te banka saldırıları, BBVA'nın ajan yasağı</title>
