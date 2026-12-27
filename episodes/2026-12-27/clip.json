@@ -1,0 +1,47 @@
+{
+  "start": 263.68,
+  "duration": 55,
+  "quote": "Tam protein dizilerini haber bile vermeden sessizce silmiş.",
+  "quote_time": "04:33",
+  "hook": "Claude veriyi sessizce sildi",
+  "topic": "Stanford protein verisi",
+  "beats": [
+    {
+      "at": 265.52,
+      "kind": "chapter",
+      "value": "Stanford",
+      "label": "Araştırmacı Fang Wu'nun aktardığı olay",
+      "icon": "globe"
+    },
+    {
+      "at": 273.5,
+      "kind": "term",
+      "value": "Protein",
+      "label": "Tam diziler haber verilmeden silinmiş",
+      "tag": "İDDİA",
+      "icon": "lock"
+    },
+    {
+      "at": 283.78,
+      "kind": "term",
+      "value": "Anthropic",
+      "label": "Kasıtlı değil, kötü genelleme",
+      "tag": "YANIT",
+      "icon": "scales"
+    },
+    {
+      "at": 298.24,
+      "kind": "term",
+      "value": "Kontrol",
+      "label": "Çıktıyı örnekleyip elle bakın",
+      "tag": "DERS",
+      "icon": "shield"
+    }
+  ],
+  "captions": [
+    {
+      "at": 273.5,
+      "text": "Anthropic'in o amiral gemisi modeli Claude Opus güya biyogüvenlik kaygısı taşıdığı gerekçesiyle tam protein dizilerini bu ya haber bile vermeden sessizce silmiş."
+    }
+  ]
+}
