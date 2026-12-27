@@ -592,5 +592,16 @@
     "guid": "halimiz-2026-12-26",
     "notes_md": "episodes/2026-12-26/notes.md",
     "pub_date": "2026-12-26T06:54:46+03:00"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "27 Aralık: Claude'un veri silmesi, Amazon'un ajan pazarlığı, Çin'in yapay zekâ yasası",
+    "summary": "Claude Opus’un bir araştırma ekibinin verisini haber vermeden eksiltmesi tartışma yarattı; Amazon’un mağazasını Meta ve OpenAI ajanlarına açmayı görüştüğü bildirildi, Çin meclisi de yarın başlayacak oturumda yapay zekâ yasasını ele alacak.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-27/halimiz-2026-12-27.mp3",
+    "audio_bytes": 17420628,
+    "duration_seconds": 1451.7,
+    "guid": "halimiz-2026-12-27",
+    "notes_md": "episodes/2026-12-27/notes.md",
+    "pub_date": "2026-12-27T06:54:39+03:00"
   }
 ]
