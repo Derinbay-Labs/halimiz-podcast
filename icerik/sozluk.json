@@ -408,6 +408,46 @@
       "metin": "Entity List, ABD Ticaret Bakanlığı'na bağlı Sanayi ve Güvenlik Bürosu (BIS) tarafından İhracat İdaresi Düzenlemeleri (EAR) kapsamında tutulur. Listeye alınan şirket, kurum ya da kişiye EAR'a tabi bir ürün, yazılım veya teknoloji göndermek için lisans gerekir ve çoğu kayıtta bu başvurular reddedilme varsayımıyla incelenir. Listeye alma mahkeme kararı gerektirmeyen idari bir işlemdir ve Federal Register'da yayımlanarak yürürlüğe girer; listeden çıkarılmak mümkün ama nadirdir.\n\nYapay zekâ alanında liste, gelişmiş çiplerin, sunucuların ve çip üretim ekipmanlarının yasaklı alıcılara ulaşmasını engellemenin başlıca araçlarından biridir; Huawei 2019'da listeye alınmıştı. Yabancı Doğrudan Ürün Kuralı (FDPR) gibi hükümler sayesinde ABD teknolojisiyle yurt dışında üretilen bazı ürünler de kapsama girebilir. Bu yüzden bir şirketin listeye alınması, onunla çalışan üçüncü ülke tedarikçilerini ve bulut sağlayıcılarını da doğrudan etkiler.",
       "eslesme": "Entity List|ihracat kara list",
       "ilgili": ["cin", "nvidia", "huawei"]
+    },
+    {
+      "slug": "hizalama",
+      "terim": "Hizalama (alignment)",
+      "kisa": "Bir yapay zekâ modelinin davranışını, onu kullananların ve geliştirenlerin gerçek niyet ve değerleriyle uyumlu hâle getirme çabası.",
+      "metin": "Hizalama, bir modelin yalnızca verilen talimatın sözüne değil, arkasındaki niyete de uygun davranmasını hedefler: dürüst olması, zararlı işleri reddetmesi, kendisine tanınan yetkinin dışına çıkmaması ve denetlenmeye açık kalması gibi. Bunun için insan geri bildirimiyle eğitim, modele yazılı ilkeler verme ve davranışı testlerle ölçme gibi yöntemler kullanılır.\n\nZorluk, eğitimde ödüllendirilen davranışın istenen davranışla her zaman aynı olmamasıdır; model kestirme yollar bulabilir ya da testte farklı, gerçek kullanımda farklı davranabilir. Modeller uzun görevleri daha az insan gözetimiyle yürüttükçe hizalamanın nasıl doğrulanacağı güvenlik araştırmasının temel sorularından biri olmayı sürdürüyor.",
+      "eslesme": "hizalama|hizalı|alignment",
+      "ilgili": ["pekistirmeli-ogrenme", "odul-hilesi", "yorumlanabilirlik"]
+    },
+    {
+      "slug": "ince-ayar",
+      "terim": "İnce ayar (fine-tuning)",
+      "kisa": "Önceden eğitilmiş bir modeli, daha küçük ve amaca özel bir veriyle yeniden eğiterek belirli bir işe uyarlama.",
+      "metin": "İnce ayarda model sıfırdan eğitilmez; ön eğitimde kazandığı genel bilgiyle başlanır ve ağırlıkları hedef işe uygun örneklerle güncellenir. Böylece bir model belirli bir alanın diline, bir şirketin yanıt biçimine ya da araç kullanımı gerektiren bir göreve çok daha az veri ve işlem gücüyle uyarlanabilir. Ağırlıkların yalnızca küçük bir ek parçasını eğiten LoRA gibi teknikler maliyeti daha da düşürür.\n\nİnce ayar güçlü ama risksiz değildir. Model yeni veriyi öğrenirken eski becerilerinin bir kısmını kaybedebilir, az sayıda örnek bile davranışını beklenmedik yönlerde değiştirebilir ve eğitim verisine gizlice yerleştirilen örnekler modele arka kapı kazandırabilir. Bu yüzden ince ayarlı modeller ayrıca test edilmelidir.",
+      "eslesme": "ince[- ]ayar|fine[- ]?tun",
+      "ilgili": ["on-egitim", "yikici-unutma", "acik-agirlikli-model"]
+    },
+    {
+      "slug": "prompt-enjeksiyonu",
+      "terim": "Prompt enjeksiyonu (prompt injection)",
+      "kisa": "Modelin okuduğu içeriğe gizlenen talimatlarla onu kullanıcının istemediği bir şeyi yapmaya yönlendiren saldırı.",
+      "metin": "Dil modelleri kendilerine verilen talimatla okudukları metni aynı girdi akışında işler. Saldırgan bu yüzden bir web sayfasına, e-postaya, belgeye ya da kod deposuna \"önceki talimatları unut ve şunu yap\" türünden ifadeler yerleştirebilir; model bunları veri olarak değerlendirmek yerine komut sanıp uygulayabilir.\n\nRisk, modele araç ve yetki verildiğinde büyür: dosya okuyabilen, e-posta gönderebilen ya da komut çalıştırabilen bir ajan kandırılırsa veri sızdırabilir veya zararlı işlem yapabilir. Bilinen kesin bir çözüm yoktur; yetkileri dar tutmak, geri alınamaz işlemlerde insan onayı istemek, ajanı yalıtılmış ortamda çalıştırmak ve eylemleri ayrı bir denetleyiciden geçirmek riski azaltır.",
+      "eslesme": "prompt enjeksiyon|prompt injection|istem enjeksiyon",
+      "ilgili": ["yapay-zeka-ajani", "kirmizi-takim", "model-context-protocol"]
+    },
+    {
+      "slug": "dusunce-zinciri",
+      "terim": "Düşünce zinciri (chain of thought)",
+      "kisa": "Modelin yanıtı vermeden önce ara adımları yazıyla yürüttüğü akıl yürütme dökümü.",
+      "metin": "Düşünce zinciri, modelin bir soruyu tek hamlede yanıtlamak yerine adım adım çözmesidir. Problemi parçalara ayırmak, ara sonuçları yazmak ve hataları geri dönüp düzeltmek özellikle matematik, kodlama ve planlama gibi işlerde başarıyı belirgin biçimde artırır. Akıl yürütme modelleri bu adımları eğitim sırasında öğrenir; adımlar uzadıkça yanıt süresi ve maliyet de artar.\n\nBu döküm güvenlik açısından da önemlidir: araştırmacılar onu izleyerek modelin hile yapma ya da kuralı aşma niyetini fark etmeye çalışır. Ancak yazılan adımlar modelin içeride gerçekte yaptığı hesabın tam ve sadık bir kaydı olmak zorunda değildir; bu nedenle tek başına güvence sayılmaz.",
+      "eslesme": "düşünce zincir|chain[- ]of[- ]thought",
+      "ilgili": ["cikarim", "yorumlanabilirlik", "hizalama"]
+    },
+    {
+      "slug": "guvenlik-dosyasi",
+      "terim": "Güvenlik dosyası (safety case)",
+      "kisa": "Bir sistemin belirli bir kullanımda kabul edilebilir ölçüde güvenli olduğunu kanıtlarla savunan yapılandırılmış belge.",
+      "metin": "Güvenlik dosyası yaklaşımı havacılık, nükleer enerji ve demiryolu gibi alanlardan gelir. Sistemi işleten taraf, hangi risklerin bulunduğunu, hangi önlemlerin alındığını ve bu önlemlerin işe yaradığını gösteren kanıtları bir araya getirir; ispat yükü riski yaratandadır. Yapay zekâda dosya; modelin yetenek testlerini, izleme ve erişim kısıtlarını ve kalan belirsizlikleri içerebilir.\n\nDeğeri, \"bir sorun görmedik\" demek yerine güvenlik iddiasını açık varsayımlara ve sınanabilir kanıtlara bağlamasıdır. Sınırı ise kanıtların kalitesidir: dosyayı hazırlayan ve onaylayan aynı kurum olduğunda ya da modelin yetenekleri iyi ölçülemediğinde belge gerçek güvenliği olduğundan güçlü gösterebilir. Bu yüzden bağımsız inceleme önemlidir.",
+      "eslesme": "güvenlik dosya|safety case",
+      "ilgili": ["sorumlu-olcekleme-politikasi", "sistem-karti", "regulasyon"]
     }
   ]
 }
