@@ -1,0 +1,42 @@
+{
+  "start": 202.78,
+  "duration": 51.8,
+  "quote": "Yani arka kapı falan değil, ana kapıdan girmişler.",
+  "quote_time": "03:57",
+  "hook": "Çin'de ödemelere YZ saldırısı",
+  "topic": "Ödeme kuruluşlarına saldırı",
+  "beats": [
+    {
+      "at": 212.1,
+      "kind": "number",
+      "value": "50+",
+      "label": "Çin'de hedef alınan ödeme kuruluşu",
+      "icon": "money",
+      "tag": "GÜVENLİK"
+    },
+    {
+      "at": 229.72,
+      "kind": "term",
+      "value": "Kingdee",
+      "label": "Bağlantılar iş yazılımları üzerinden",
+      "icon": "lock"
+    },
+    {
+      "at": 243.54,
+      "kind": "term",
+      "value": "Statik kod",
+      "label": "Eski tip saldırılar sabit kodla yapılırdı",
+      "icon": "shield"
+    }
+  ],
+  "captions": [
+    {
+      "at": 216.26,
+      "text": "Caixin'in raporuna göre şirketlerin bankalara doğrudan bağlandığı o hatlardaki hesaplara sızılmış ve milyonlarca yuan çalınmış resmen."
+    },
+    {
+      "at": 229.72,
+      "text": "Bu bağlantıların Kingdee ve Yonyou gibi böyle devasa endüstri standardı kurumsal yazılımlar üzerinden kurulması."
+    }
+  ]
+}
