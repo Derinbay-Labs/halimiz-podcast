@@ -82,6 +82,12 @@
       "matchManagers": ["gradle", "gradle-wrapper"],
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "gradle and android"
+    },
+    {
+      "description": "Docker digest updates skip the 3-day release age: Renovate held them on renovate/stability-days without releasing them. They automerge on green CI; version updates keep the 3 days (CEO decision, company#1089).",
+      "matchDatasources": ["docker"],
+      "matchUpdateTypes": ["digest"],
+      "minimumReleaseAge": null
     }
   ],
   "vulnerabilityAlerts": {
