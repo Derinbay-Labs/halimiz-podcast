@@ -603,5 +603,16 @@
     "guid": "halimiz-2026-12-27",
     "notes_md": "episodes/2026-12-27/notes.md",
     "pub_date": "2026-12-27T06:54:39+03:00"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "28 Aralık: Trump'ın çip yasası kararı, Çin'de ödeme saldırıları, Claude kesintisi",
+    "summary": "Trump çip ihracat yasasını imzalamayacağını ama veto da etmeyeceğini açıkladı; Asya’da yapay zekâ destekli saldırı dalgası büyürken Claude’un bulut oturumlarındaki kesinti bazı dosyalara zarar verdi.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-28/halimiz-2026-12-28.mp3",
+    "audio_bytes": 16440723,
+    "duration_seconds": 1370.0,
+    "guid": "halimiz-2026-12-28",
+    "notes_md": "episodes/2026-12-28/notes.md",
+    "pub_date": "2026-12-28T06:54:26+03:00"
   }
 ]
