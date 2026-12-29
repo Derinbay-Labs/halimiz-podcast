@@ -614,5 +614,16 @@
     "guid": "halimiz-2026-12-28",
     "notes_md": "episodes/2026-12-28/notes.md",
     "pub_date": "2026-12-28T06:54:26+03:00"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "29 Aralık: Claude Desktop'ta gizli tarama, Çin'in yapay zekâ taslağı, OpenAI'da yavaşlama",
+    "summary": "Anthropic, Claude Desktop’taki habersiz cihaz tarama modülünü kaldırdı; Çin’in 81 maddelik yapay zekâ yasa taslağı meclise sunuldu, OpenAI’ın da dördüncü çeyrek hedefinin gerisinde kaldığı bildirildi.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-29/halimiz-2026-12-29.mp3",
+    "audio_bytes": 12755576,
+    "duration_seconds": 1062.9,
+    "guid": "halimiz-2026-12-29",
+    "notes_md": "episodes/2026-12-29/notes.md",
+    "pub_date": "2026-12-29T06:54:16+03:00"
   }
 ]
