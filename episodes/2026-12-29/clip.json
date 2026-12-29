@@ -1,0 +1,38 @@
+{
+  "start": 62.02,
+  "duration": 54.3,
+  "quote": "Bu modül sen hiç farkında olmadan bilgisayarında 130'dan fazla veri noktasını tarıyor.",
+  "quote_time": "01:16",
+  "hook": "Claude Desktop'ta gizli tarama",
+  "topic": "Habersiz cihaz taraması",
+  "beats": [
+    {
+      "at": 76.8,
+      "kind": "number",
+      "value": "130+",
+      "label": "Haber verilmeden taranan veri noktası",
+      "icon": "shield",
+      "tag": "MAHREMİYET"
+    },
+    {
+      "at": 94.32,
+      "kind": "term",
+      "value": "Port 7890",
+      "label": "Proxy ve VPN araçlarının varsayılan portu",
+      "icon": "lock"
+    },
+    {
+      "at": 108.7,
+      "kind": "term",
+      "value": "Sahte hesap",
+      "label": "Amaç: hesap çiftliklerini tespit etmek",
+      "icon": "users"
+    }
+  ],
+  "captions": [
+    {
+      "at": 62.02,
+      "text": "O zaman hemen şu ev sahibi hikayesine yani Anthropic'in Claude Desktop uygulamasındaki skandala girelim."
+    }
+  ]
+}

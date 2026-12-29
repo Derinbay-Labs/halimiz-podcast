@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-29",
+  "youtube": {
+    "title": "Claude Desktop'ta gizli tarama: modül kaldırıldı",
+    "description": "Claude Desktop'ta tuş ve fare hareketlerini sayabilen, açık portlara bakabilen habersiz bir modül bulundu; Anthropic bunun bir test olduğunu söyleyip modülü kaldırdı. Kullanıyorsanız uygulamayı güncelleyin ve masaüstü uygulamalarına ne kadar erişim verdiğinizi bir düşünün.\n\nBölüm ve kaynaklar: https://halimiz.derinbay.com/bolum/2026-12-29/\nSpotify: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\n\nBölümler yapay zekâ yardımı ile hazırlanır."
+  },
+  "linkedin": {
+    "text": "🔍 Bilgisayarınızdaki uygulama sizden habersiz neye bakıyor? Günün 3 haberi:\n\n• Geliştiriciler, Claude Desktop'ta tuş ve fare hareketlerini sayabilen, antivirüs durumu ile açık portlara bakabilen gizli bir modül buldu. Kapatma ayarı yoktu. Anthropic bunun erişim satanları yakalamaya yönelik bir test olduğunu, sohbetleri okumadığını söyledi ve modülü kaldırdı.\nNeden önemli: Masaüstü yapay zekâ uygulamaları cihazınıza derinden erişebiliyor. Claude Desktop kullanıyorsanız güncelleyin (20.3155.2 ve 19.39161.8 sürümlerinde modül yok).\n\n• Çin'in 6 bölüm, 81 maddelik yapay zekâ yasa taslağı ilk kez meclis görüşmesine sunuldu.\nNeden önemli: Kademeli denetim ve “kritik yapay zekâ” için özel hükümler geliyor; tam metin henüz yayımlanmadı.\n\n• FT'nin haberine göre OpenAI'ın büyümesi yavaşladı, dördüncü çeyrek şirket içi hedefin altında.\nNeden önemli: Son çeyrekte 13,5 milyar $ olarak bildirilen nakit yakımı, halka arz beklentisine soru işareti koyuyor.\n\n🎧 Bölüm, kaynaklar ve transkript: https://halimiz.derinbay.com/bolum/2026-12-29/\nSpotify'da takip et: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\nBölümler yapay zekâ yardımı ile hazırlanır.\n\n#yapayzeka #teknoloji #mahremiyet",
+    "title": "29 Aralık: Claude Desktop'ta gizli tarama, Çin'in yapay zekâ taslağı, OpenAI'da yavaşlama",
+    "description": "Anthropic, Claude Desktop’taki habersiz cihaz tarama modülünü kaldırdı; Çin’in 81 maddelik yapay zekâ yasa taslağı meclise sunuldu, OpenAI’ın da dördüncü çeyrek hedefinin gerisinde kaldığı bildirildi."
+  }
+}
