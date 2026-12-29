@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:12:25+03:00",
+  "updated": "2026-12-29T23:12:58+03:00",
   "goal": {
     "daily_downloads": 300,
     "regular_listeners": 500,
@@ -370,6 +370,16 @@
       },
       "site_visits": 7,
       "youtube_views": 2
+    },
+    {
+      "date": "2026-12-29",
+      "downloads": 24,
+      "by_app": {
+        "GitHub (ham)": 1438,
+        "OP3 (son veri 28 Ara: son 7 gün 80, son 30 gün 153; uygulama kırılımı Kasım: Apple Podcasts %90, LinkedIn %10)": 153
+      },
+      "site_visits": 8,
+      "youtube_views": 13
     }
   ],
   "followers": [
@@ -700,11 +710,11 @@
     },
     {
       "date": "2026-12-29",
-      "spotify": null,
+      "spotify": 8,
       "apple": null,
-      "youtube": 12,
-      "linkedin": null,
-      "x": null
+      "youtube": 13,
+      "linkedin": 0,
+      "x": 0
     }
   ],
   "episodes": [
@@ -1026,7 +1036,7 @@
     {
       "date": "2026-12-26",
       "title": "26 Aralık: Çin'in çip yasası uyarısı, Bangladeş'te banka saldırıları, BBVA'nın ajan yasağı",
-      "downloads_7d": 9,
+      "downloads_7d": 5,
       "youtube_views": 0,
       "shorts_views": 3
     },
@@ -1040,9 +1050,16 @@
     {
       "date": "2026-12-28",
       "title": "28 Aralık: Trump'ın çip yasası kararı, Çin'de ödeme saldırıları, Claude kesintisi",
+      "downloads_7d": 3,
+      "youtube_views": 3,
+      "shorts_views": 1
+    },
+    {
+      "date": "2026-12-29",
+      "title": "29 Aralık: Claude Desktop'ta gizli tarama, Çin'in yapay zekâ taslağı, OpenAI'da yavaşlama",
       "downloads_7d": null,
-      "youtube_views": 2,
-      "shorts_views": 0
+      "youtube_views": 13,
+      "shorts_views": 13
     }
   ],
   "ads": [],
@@ -1050,44 +1067,44 @@
     {
       "name": "Yayın ajanı",
       "schedule": "Her gün 06:52",
-      "last_run": "2026-12-28T06:55:00+03:00",
+      "last_run": "2026-12-29T06:55:27+03:00",
       "status": "ok",
-      "note": "28 Aralık bölümü feed.xml'de ve release'te (06:55)."
+      "note": "29 Aralık bölümü feed.xml'de ve release'te (06:55)."
     },
     {
       "name": "Transkript + görseller (Actions)",
       "schedule": "Yayından sonra",
-      "last_run": "2026-12-28T07:07:00+03:00",
+      "last_run": "2026-12-29T07:09:34+03:00",
       "status": "ok",
-      "note": "28 Aralık transcript.json depoda; release'te audiogram.mp4 ve quote.png var."
+      "note": "29 Aralık transcript.json depoda; release'te audiogram.mp4 ve quote.png var."
     },
     {
       "name": "İçerik ajanı",
       "schedule": "Her gün 07:36",
-      "last_run": "2026-12-28T07:37:00+03:00",
+      "last_run": "2026-12-29T07:37:27+03:00",
       "status": "ok",
-      "note": "28 Aralık social.json depoda, onay kuyruğu Arşiv'inde bugünün kaydı var."
+      "note": "29 Aralık social.json depoda, onay kuyruğu Arşiv'inde bugünün kaydı var."
     },
     {
       "name": "Dağıtım sabah (LinkedIn + X)",
       "schedule": "Her gün 08:41",
-      "last_run": "2026-12-28T07:39:00+03:00",
+      "last_run": "2026-12-29T07:39:31+03:00",
       "status": "ok",
       "note": "LinkedIn 07:39'da atıldı (posts.json, Arşiv'de linki yok); X thread Arşiv'de, X akşam 18:00'e zamanlanmıştı."
     },
     {
       "name": "Dağıtım öğlen (Shorts + Reels)",
       "schedule": "Her gün 12:37",
-      "last_run": "2026-12-28T07:39:00+03:00",
+      "last_run": "2026-12-29T07:39:25+03:00",
       "status": "ok",
-      "note": "28 Aralık Shorts'u yayında (posts.json, 07:39); Arşiv'e linki yazılmamış."
+      "note": "29 Aralık Shorts'u yayında (posts.json, 07:39); Arşiv'e linki yazılmamış."
     },
     {
       "name": "Ölçüm ajanı",
       "schedule": "Her gün 23:07",
-      "last_run": "2026-12-28T23:12:25+03:00",
+      "last_run": "2026-12-29T23:12:58+03:00",
       "status": "warn",
-      "note": "Boş: Apple (giriş istiyor), reklamlar (Google Ads hesap seçme ekranında biri iptal, ikisi kurulumda, biri başka ürünün; kampanya verisine girilmedi), YouTube abone (iş akışı yazar); OP3 27 Aralık'a kadar (son 7 gün 102'den 84'e, son 30 gün 170'ten 154'e indi, nedeni doğrulanmadı); site ziyareti Cloudflare'in varsayılan aralığı."
+      "note": "Boş: Apple (giriş istiyor), reklamlar (Google Ads hesap seçme ekranında biri iptal, ikisi kurulumda, biri başka ürünün; kampanya verisine girilmedi), YouTube abone (iş akışı yazar); OP3 28 Aralık'a kadar; site ziyareti Cloudflare son 24 saat."
     },
     {
       "name": "Haftalık rapor + reklam önerisi",
