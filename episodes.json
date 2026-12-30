@@ -625,5 +625,16 @@
     "guid": "halimiz-2026-12-29",
     "notes_md": "episodes/2026-12-29/notes.md",
     "pub_date": "2026-12-29T06:54:16+03:00"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "30 Aralık: Gemini 4 kodu çalındı, beş CEO Kongre'ye, Langlands ispatı iddiası",
+    "summary": "Google, Noel’de iki Gemini 4 modelinin kodunun çalındığını açıkladı; beş büyük yapay zekâ şirketinin yöneticisi şubatta Kongre’de ifade verecek ve isimsiz bir yazar, yapay zekâ destekli dev bir matematik ispatı iddiasıyla ortaya çıktı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-30/halimiz-2026-12-30.mp3",
+    "audio_bytes": 12104187,
+    "duration_seconds": 1008.6,
+    "guid": "halimiz-2026-12-30",
+    "notes_md": "episodes/2026-12-30/notes.md",
+    "pub_date": "2026-12-30T06:54:14+03:00"
   }
 ]
