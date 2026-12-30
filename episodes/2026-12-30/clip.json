@@ -1,0 +1,45 @@
+{
+  "start": 60.0,
+  "duration": 59,
+  "quote": "Kod dediğin şey sadece bir kabuktur, bir nevi motordur. Ama o model ağırlıkları… o asıl zekânın kendisidir.",
+  "quote_time": "01:39",
+  "hook": "Google'dan Gemini 4 kodu çalındı",
+  "topic": "Gemini 4 kod hırsızlığı",
+  "beats": [
+    {
+      "at": 65.7,
+      "kind": "term",
+      "value": "24–25 Aralık",
+      "label": "Çalışan kimlik bilgisiyle sızma",
+      "icon": "lock",
+      "tag": "GÜVENLİK"
+    },
+    {
+      "at": 73.3,
+      "kind": "term",
+      "value": "Gemini 4",
+      "label": "Hydrogen ve Carbon kodları kopyalandı",
+      "icon": "chip"
+    },
+    {
+      "at": 92.04,
+      "kind": "term",
+      "value": "Ağırlıklar",
+      "label": "Alınıp alınmadığı açıklanmadı",
+      "icon": "scales"
+    },
+    {
+      "at": 110.54,
+      "kind": "term",
+      "value": "Filtresiz",
+      "label": "Ağırlıklar da çalındıysa oluşacak risk",
+      "icon": "shield"
+    }
+  ],
+  "captions": [
+    {
+      "at": 69.2,
+      "text": "Ve Gemini 4 Hydrogen ile Carbon modellerinin kodları çalınıyor."
+    }
+  ]
+}

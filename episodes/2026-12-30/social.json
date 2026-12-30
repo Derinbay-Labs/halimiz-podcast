@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-30",
+  "youtube": {
+    "title": "Gemini 4 kodu çalındı: Ağırlıklar da mı gitti?",
+    "description": "Google, iki Gemini 4 modelinin kod kopyalarının bir bulut test ortamından çalındığını açıkladı. Ağırlıkların da alınıp alınmadığını söylemedi; kodla ağırlık arasındaki fark tam da bu yüzden önemli.\n\nBölüm ve kaynaklar: https://halimiz.derinbay.com/bolum/2026-12-30/\nSpotify: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\n\nBölümler yapay zekâ yardımı ile hazırlanır."
+  },
+  "linkedin": {
+    "text": "🔐 Kod çalındı, peki “beyin” de gitti mi? Günün 3 haberi:\n\n• Google, Noel'de iki Gemini 4 modelinin (Hydrogen ve Carbon) kod kopyalarının ayrı bir bulut test ortamından alındığını açıkladı. Müşteri, kullanıcı veya eğitim verisine erişim izi görmediğini söylüyor; ağırlıkların alınıp alınmadığını ise açıklamadı.\nNeden önemli: Kod modelin iskeleti, ağırlıklar öğrendikleri. Asıl risk o sorunun cevabında.\n\n• Musk, Altman, Zuckerberg, Pichai ve Amodei, 9 Şubat'ta ABD Temsilciler Meclisi'nin ilgili komitesinde yapay zekâ güvenliği üzerine ifade vermeyi kabul etti.\nNeden önemli: “Biz kendimizi denetleriz” dönemi, beş şirketin patronuna aynı komitede soru sorulan bir döneme dönüyor.\n\n• İsimsiz bir hesap, 18 milyon satırı aşan Lean koduyla Langlands programının büyük bir parçasını ispatladığını öne sürdü. Salı günü 8 kontrolün 5'i geçmişti; iddia henüz doğrulanmadı.\nNeden önemli: Bilgisayar adımları denetleyebilir, teoremin gerçekten iddia edileni söyleyip söylemediğine ise insanlar bakmalı.\n\n🎧 Bölüm, kaynaklar ve transkript: https://halimiz.derinbay.com/bolum/2026-12-30/\nSpotify'da takip et: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\nBölümler yapay zekâ yardımı ile hazırlanır.\n\n#yapayzeka #teknoloji #sibergüvenlik",
+    "title": "30 Aralık: Gemini 4 kodu çalındı, beş CEO Kongre'ye, Langlands ispatı iddiası",
+    "description": "Google Gemini 4 kodunun çalındığını açıkladı; beş yapay zekâ yöneticisi Kongre'de ifade verecek, isimsiz bir hesap da dev bir matematik ispatı iddiasında."
+  }
+}
