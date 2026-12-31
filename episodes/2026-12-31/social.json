@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-31",
+  "youtube": {
+    "title": "Grok, Claude'un yanıtlarıyla mı eğitildi?",
+    "description": "NYT'nin haberine göre SpaceX, Grok'u bir yıldan uzun süre Claude yanıtlarıyla eğitti; Musk ise “bozuk veri” anlaşmazlığından söz etti. Kesitte bunun adı olan “damıtma”nın ne demek olduğunu da anlatıyoruz.\n\nBölüm ve kaynaklar: https://halimiz.derinbay.com/bolum/2026-12-31/\nSpotify: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\n\nBölümler yapay zekâ yardımı ile hazırlanır."
+  },
+  "linkedin": {
+    "text": "🔑 Yapay zekâ, şifreleme takvimini öne mi çekti? Günün 3 haberi:\n\n• NSA ve dört ABD kurumu, Dijital İmza Algoritması, bazı eski Diffie-Hellman türleri ve eşleştirme tabanlı kriptografinin hemen değiştirilmesini istedi. Sırada P-256 ile Ed25519 var; RSA listede değil.\nNeden önemli: Altyapı değiştirmek yıllar alır, hazırlığın saldırıdan önce başlaması gerekir.\n\n• NYT'nin haberine göre SpaceX, Grok'u bir yıldan uzun süre Claude yanıtlarıyla, kullanım şartlarına aykırı biçimde eğitti. Musk ise bir “bozuk veri” anlaşmazlığından söz etti.\nNeden önemli: Güçlü bir modelin cevaplarından ders çıkarmak (damıtma), kural ile rekabetin en sert çarpıştığı yerlerden biri.\n\n• Fransa Başbakanı Lecornu, ülkenin yapay zekâ destekli bir siber saldırı dalgasıyla karşı karşıya olduğunu söyledi; Ulusal Meclis sitesi de saldırı sonrası kapandı. Bu olayda yapay zekânın nasıl kullanıldığı ise gösterilmiş değil.\nNeden önemli: “Yapay zekâlı saldırı” iddiasını da kanıtıyla birlikte okumak gerek.\n\n🎧 Bölüm, kaynaklar ve transkript: https://halimiz.derinbay.com/bolum/2026-12-31/\nSpotify'da takip et: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\nBölümler yapay zekâ yardımı ile hazırlanır.\n\n#yapayzeka #teknoloji #sibergüvenlik",
+    "title": "31 Aralık: NSA'nın şifre uyarısı, Grok–Claude eğitimi iddiası, Fransa'da saldırı dalgası",
+    "description": "NSA yaygın bazı şifrelemelerin değiştirilmesini istiyor; NYT'ye göre Grok, Claude yanıtlarıyla eğitildi; Fransa yapay zekâ destekli saldırı dalgasından söz ediyor."
+  }
+}

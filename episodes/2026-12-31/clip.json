@@ -1,0 +1,41 @@
+{
+  "start": 214.48,
+  "duration": 60,
+  "quote": "Habere göre Anthropic resmi erişimi kesiyor; SpaceX çalışanları ise kişisel hesaplar ve üçüncü taraflar üzerinden veri çekmeye devam ediyor.",
+  "quote_time": "04:22",
+  "hook": "Grok, Claude'dan mı öğrendi?",
+  "topic": "NYT'nin SpaceX–Grok iddiası",
+  "beats": [
+    {
+      "at": 223.96,
+      "kind": "number",
+      "value": "1+ yıl",
+      "label": "Habere göre Claude yanıtlarıyla eğitim",
+      "icon": "clock"
+    },
+    {
+      "at": 236.56,
+      "kind": "term",
+      "value": "Damıtma",
+      "label": "Güçlü modelin yanıtlarıyla öğretmek",
+      "icon": "chip"
+    },
+    {
+      "at": 262.68,
+      "kind": "term",
+      "value": "Erişim",
+      "label": "Habere göre Anthropic resmi erişimi kesti",
+      "icon": "lock"
+    }
+  ],
+  "captions": [
+    {
+      "at": 223.96,
+      "text": "SpaceX kendi yapay zekası Grok'u eğitmek için bir yıldan daha uzun bir süre boyunca gizlice Anthropic'in Claude modelinin yanıtlarını kullanmış."
+    },
+    {
+      "at": 245.62,
+      "text": "Onun yerine Claude gibi çok zeki bir modele milyonlarca soru sorup o mükemmel yanıtları alıyorlar."
+    }
+  ]
+}
