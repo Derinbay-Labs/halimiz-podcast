@@ -636,5 +636,16 @@
     "guid": "halimiz-2026-12-30",
     "notes_md": "episodes/2026-12-30/notes.md",
     "pub_date": "2026-12-30T06:54:14+03:00"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "31 Aralık: NSA'nın şifre uyarısı, Grok–Claude eğitimi iddiası, Fransa'da saldırı dalgası",
+    "summary": "ABD kurumları, yapay zekânın bulduğu zayıflıklar yüzünden yaygın şifreleme yöntemlerinden vazgeçilmesini istedi; SpaceX’in Grok’u Claude yanıtlarıyla eğittiği haberi patladı ve Fransa Başbakanı yapay zekâ destekli bir saldırı dalgasından söz etti.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2026-12-31/halimiz-2026-12-31.mp3",
+    "audio_bytes": 14258035,
+    "duration_seconds": 1188.1,
+    "guid": "halimiz-2026-12-31",
+    "notes_md": "episodes/2026-12-31/notes.md",
+    "pub_date": "2026-12-31T06:54:22+03:00"
   }
 ]
