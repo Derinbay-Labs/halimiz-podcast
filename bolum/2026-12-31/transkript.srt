@@ -1,0 +1,1075 @@
+1
+00:00:00,000 --> 00:00:04,020
+Halimiz ne olacağı? Hoş geldiniz. Bu bölüm yapay zeka yardımıyla hazırlanmıştır.
+
+2
+00:00:04,180 --> 00:00:05,280
+Evet, herkese merhabalar.
+
+3
+00:00:05,620 --> 00:00:11,320
+Yani hani her sabah önümüze böyle yığınla, haber, raporlar, makaleler falan düşüyor ya.
+
+4
+00:00:11,460 --> 00:00:14,480
+Ama bugünkü bültenin tablosu gerçekten çok farklı.
+
+5
+00:00:14,660 --> 00:00:16,680
+Kesinlikle, çok sarsıcı detaylar var bugün.
+
+6
+00:00:16,940 --> 00:00:27,380
+Şöyle düşün, hani internetin kapılarındaki tüm kilitlerin iç mekanizmasını, yay sistemini, şifre kombinasyonlarını falan milisaniyeler içinde ezberleyen bir çilingir doğdu desek ne hissederdin?
+
+7
+00:00:27,580 --> 00:00:29,100
+Gerçekten ürkütücü bir senaryo.
+
+8
+00:00:29,100 --> 00:00:36,380
+Aynen öyle. Bu derinlemesine analizimizde senin için o devasa kaynak yığınını tam olarak bu harita üzerinden damatacağız.
+
+9
+00:00:36,660 --> 00:00:40,760
+Önce yapay zekanın en temel güvenlik şifrelemelerimizi nasıl kırdığından başlayacağız.
+
+10
+00:00:41,020 --> 00:00:46,340
+Sonrasında da teknoloji devlerinin o 1.2 trilyon dolarlık akıl almaz donanım savaşına geçeceğiz.
+
+11
+00:00:46,580 --> 00:00:56,420
+Ve en sonunda da evimizde fiziksel olarak dolaşan hatta banka hesaplarımızı yöneten otonom yapay zeka ajanlarının hukuki sınırlarına kadar uzanacağız.
+
+12
+00:00:56,420 --> 00:01:00,700
+Önümüzde çok geniş ama birbirine sıkı sıkıya bağlı bir tablo var.
+
+13
+00:01:00,860 --> 00:01:04,580
+Hadi şu kilitleri kıran çilingirden güvenlik meselesinden başlayalım.
+
+14
+00:01:04,720 --> 00:01:12,520
+Başlayalım çünkü NSA, SISA ve diğer üç büyük ABD kurumu gerçekten çok nadir görülen bir aciliyet seviyesinde ortak bir uyarı yayınladı.
+
+15
+00:01:12,700 --> 00:01:13,980
+Ne diyorlar peki bu uyarıda?
+
+16
+00:01:14,560 --> 00:01:22,680
+Yapay zekanın neden olduğu zayıflıklar yüzünden bugüne kadar internetin güvenliğini sağlayan o yaygın şifreleme yöntemlerinin acilen terk edilmesini istiyorlar.
+
+17
+00:01:22,820 --> 00:01:25,920
+Dur bir saniye bu şifreleme yöntemleri dediğimiz şeyler tam olarak ne?
+
+18
+00:01:25,920 --> 00:01:28,780
+İsimlerini çok bilmiyoruz falan ama her gün kullanıyoruz herhalde.
+
+19
+00:01:29,040 --> 00:01:30,400
+Tabii ki. Hepimiz kullanıyoruz.
+
+20
+00:01:30,660 --> 00:01:33,540
+Bunlar internetteki güvenliğimizin görünmez tuğlaları aslında.
+
+21
+00:01:33,920 --> 00:01:40,280
+Yani dijital imza algoritması, eski Diffie-Hellman protokolleri veya işte eşleştirme tabanlı kriptografi falan.
+
+22
+00:01:40,500 --> 00:01:43,660
+Hani WhatsApp'tan mesaj atarken araya giren o güvenlik duvarları gibi.
+
+23
+00:01:43,880 --> 00:01:45,200
+Aynen. Tam olarak onlar.
+
+24
+00:01:45,660 --> 00:01:51,880
+Sen banka uygulamasının şifreni girdiğinde o verinin başkaları tarafından okunmasını engelleyen matematiksel kilitler bunlar.
+
+25
+00:01:52,500 --> 00:01:56,180
+NSA'nin uyarısına göre bu saydıklarım hemen, bugün terk edilmeli.
+
+26
+00:01:56,360 --> 00:01:57,420
+Yok artık hemen mi?
+
+27
+00:01:57,800 --> 00:02:04,080
+Evet, çünkü sırada webin asıl bel kemiği olan P256 ve AD25519 standartları var.
+
+28
+00:02:04,420 --> 00:02:12,560
+Hatta teknolojinin standartlarını belirleyen NIST bile 2027 sonundan itibaren P256'yı yeni sistemler için artık onaylamayacağını duyurdu.
+
+29
+00:02:12,720 --> 00:02:14,560
+Peki güvende olan hiçbir şey kalmadı mı?
+
+30
+00:02:14,880 --> 00:02:18,580
+İyi haber şu ki, RSA şifrelemesi henüz kırmızı listede değil.
+
+31
+00:02:19,200 --> 00:02:22,160
+Yani yapay zeka bu matematiği nasıl alt etti aklım almıyor.
+
+32
+00:02:22,340 --> 00:02:24,380
+Biz bu kilitler kırılmaz diye düşünüyorduk.
+
+33
+00:02:24,800 --> 00:02:28,680
+Yarın sabah uyandığımızda banka hesaplarımızın tamamen boşaltılmış olma ihtimali mi var?
+
+34
+00:02:29,160 --> 00:02:30,980
+Hayır hayır hemen panik yapmaya gerek yok.
+
+35
+00:02:31,140 --> 00:02:34,100
+Yani tehlike yarın sabah hesapların hacklenmesi değil aslında.
+
+36
+00:02:34,600 --> 00:02:35,480
+Oh biraz rahatladım.
+
+37
+00:02:35,700 --> 00:02:36,800
+Ne peki asıl tehlike?
+
+38
+00:02:37,000 --> 00:02:41,080
+Burada büyüleyici ve bir o kadar da ürkütücü olan şey mekanizmanın kendisi.
+
+39
+00:02:41,660 --> 00:02:48,420
+Anthropic ve OpenAI'in henüz halka açılmamış kapalı kapılar ardındaki yeni modelleri o teorik matematiği çözmeyi başardı.
+
+40
+00:02:48,580 --> 00:02:51,660
+Nasıl yani? O devasa asal sayıları falan mı buldular?
+
+41
+00:02:51,900 --> 00:02:56,620
+Kesinlikle. Kriptografi devasa asal sayıları çarpanlarını ayırmanın zorluğuna güvenir.
+
+42
+00:02:56,860 --> 00:03:00,660
+Yapay zeka ise bu çarpanları tahmin etmede beklenmedik bir ustalık gösterdi işte.
+
+43
+00:03:01,180 --> 00:03:03,860
+Ama bunu hemen pratik bir saldırıya dönüştüremezler herhalde.
+
+44
+00:03:04,340 --> 00:03:10,060
+Aynen. Teorik matematiğin çözülmesiyle bunun pratik bir saldırı aracına dönüşmesi arasında zaman var.
+
+45
+00:03:10,260 --> 00:03:13,900
+Kurumların altyapılarını değiştirmesi yıllar alacak devasa bir süreç.
+
+46
+00:03:14,380 --> 00:03:18,880
+NSA'nin şimdiden panik butonuna basmasının sebebi de bu zaman darlığı sanırım.
+
+47
+00:03:19,140 --> 00:03:23,960
+Aynen öyle. Matematik çözüldüyse sistemlerin çökmesi an meselesidir.
+
+48
+00:03:24,140 --> 00:03:28,360
+Yani kuralların falan çöpe atılması sadece matematiksel kilitlerle de sınırlı değil aslında.
+
+49
+00:03:28,520 --> 00:03:34,220
+Bu teknolojiyi üneten dev şirketler birbirlerinin yasal kilitlerini kırma konusunda da hiçbir çekince görmüyor.
+
+50
+00:03:34,480 --> 00:03:38,740
+Evet, The New York Times'ın patlattığı SpaceX haberi buna harika bir örnek.
+
+51
+00:03:39,240 --> 00:03:43,820
+Bu bana kelimenin tam anlamıyla silikon vadisi şımarıklığının zirvesi gibi geliyor ya.
+
+52
+00:03:43,960 --> 00:03:52,520
+SpaceX kendi yapay zekası Grok'u eğitmek için bir yıldan daha uzun bir süre boyunca gizlice Entropy'nin Cloud modelinin yanıtlarını kullanmış.
+
+53
+00:03:52,660 --> 00:03:56,020
+Sektördeki veri hırsızlığının ironisi gerçekten inanılmaz.
+
+54
+00:03:56,560 --> 00:03:59,060
+Burada model damıtma dediğimiz bir yöntem kullanıyorlar.
+
+55
+00:03:59,520 --> 00:04:02,100
+Hani şu zeki modelden kopya çekme olayı değil mi?
+
+56
+00:04:02,280 --> 00:04:02,860
+Aynen öyle.
+
+57
+00:04:03,200 --> 00:04:05,360
+Sıfırdan yapay zeka eğitmek çok maliyetli.
+
+58
+00:04:05,620 --> 00:04:10,980
+Onun yerine Cloud gibi çok zeki bir modele milyonlarca soru sorup o mükemmel yanıtları alıyorlar.
+
+59
+00:04:11,460 --> 00:04:15,000
+Sonra da kendi daha az zeki modelleri Grok'a öğretiyorlar.
+
+60
+00:04:15,160 --> 00:04:18,040
+Sınıfın en zeki öğrencisinin ödevini çalmak gibi düşün.
+
+61
+00:04:18,240 --> 00:04:22,300
+Ve bu Anthropic'in kullanım şartlarına falan tamamen aykırı.
+
+62
+00:04:22,680 --> 00:04:27,600
+Habere göre Anthropic durumu fark edip resmi erişimi kesiyor ama SpaceX çalışanları ne yapıyor biliyor musun?
+
+63
+00:04:27,840 --> 00:04:28,260
+Ne yapıyorlar?
+
+64
+00:04:28,420 --> 00:04:34,380
+Arka kapıdan dolanıp kişisel hesaplarını veya üçüncü taraf sağlayıcıları kullanarak veri çekmeye devam ediyorlar.
+
+65
+00:04:34,540 --> 00:04:35,460
+İnanılmaz gerçekten.
+
+66
+00:04:35,740 --> 00:04:36,840
+Ya kural tanımazlık bu.
+
+67
+00:04:36,840 --> 00:04:43,260
+İşin daha da absürt tarafı Elon Musk çıkıp bunu basit bir bozuk veri anlaşmazlığı diye yumuşatmaya çalıştı.
+
+68
+00:04:43,460 --> 00:04:50,020
+Sonra da hiçbir şey olmamış gibi entropikle uzun vadeli dev bir anlaşma imzaladığını duyurdu.
+
+69
+00:04:50,260 --> 00:04:52,040
+Parayı bastırıp işi çözdüler yani.
+
+70
+00:04:52,360 --> 00:04:56,340
+İşte kuralların sadece küçük oyunculara işlediği algısı tam olarak buradan çıkıyor.
+
+71
+00:04:56,620 --> 00:05:01,460
+Bireysel bir kullanıcı o hizmet şartlarını ihlal etse hesabı kalıcı olarak anında silinir.
+
+72
+00:05:01,600 --> 00:05:03,380
+Kesinlikle silinir bir daha da açamazsın.
+
+73
+00:05:03,380 --> 00:05:10,500
+Ama SpaceX gibi milyarlarca dolarlık devseniz hırsızlık yapsanız bile masaya para koyarak kendinizi yasal çerçevenin dışına çıkarabiliyorsunuz.
+
+74
+00:05:11,080 --> 00:05:14,660
+Yani tam Anthropic burada mağdur edilen taraf diyeceğiz.
+
+75
+00:05:15,020 --> 00:05:21,000
+Onlara üzüleceğiz ama onların da kendi müşterilerinin verilerine karşı ne kadar iştahlı olduklarını görüyoruz.
+
+76
+00:05:21,160 --> 00:05:24,640
+Yeni Opus 5.6 modelindeki değişiklikten bahsediyorsun sanırım.
+
+77
+00:05:24,840 --> 00:05:29,180
+Evet sıfır veri saklama dediğimiz o güvenli yapıyı ciddi şekilde sınırlamışlar.
+
+78
+00:05:29,340 --> 00:05:32,280
+Güvenlik bahanesiyle kurumsal verileri mi stokluyorlar şimdi?
+
+79
+00:05:32,280 --> 00:05:40,940
+Kurumsal dünya için çok sarsıcı bir hamle oldu bu. Normalde devasa bankalar, hastaneler bulut sağlayıcılarla sıfır veri saklama anlaşması yapar.
+
+80
+00:05:41,240 --> 00:05:44,480
+Yani veriler sonucu da asla tutulmaz işlenip silinir.
+
+81
+00:05:44,640 --> 00:05:58,430
+Eskiden öyleydi. Ama artık Opus 5.6'yı API üzerinden veya Bedrock, Foundry gibi kurumsal altyapılardan kullanıyorsan girdiğin istemler ve yanıtlar varsayılan olarak 30 gün boyunca Anthropic tarafından tutulacak.
+
+82
+00:05:58,430 --> 00:06:02,630
+İyi de bu şirketler ticari sırlarını korumak için milyon dolar harcıyor.
+
+83
+00:06:02,970 --> 00:06:06,750
+Ya o 30 günlük havuza birileri sızarsa? İstisnası falan yok mu bunun?
+
+84
+00:06:07,210 --> 00:06:13,110
+İstisna sadece eski model Opus 5.5'te kalanlar veya senin benim gibi bireysel uygulamayı kullananlar.
+
+85
+00:06:13,310 --> 00:06:15,010
+Peki neden buna ihtiyaç duyuyorlar?
+
+86
+00:06:15,390 --> 00:06:18,690
+Anthropic'in savunması siber güvenliğin geldiği noktayı gösteriyor aslında.
+
+87
+00:06:19,150 --> 00:06:22,650
+Artık tekil bir soruya bakarak bize yapılan saldırıları anlayamayız diyorlar.
+
+88
+00:06:22,990 --> 00:06:26,890
+Hani şu sistemi hacklemek için ard arda kelime oyunları yaptıkları taktikler mi?
+
+89
+00:06:26,890 --> 00:06:34,650
+Aynen. Best of n dediğimiz jailbreak taktikleri. Hacker yüzlerce farklı varyasyon gönderip güvenlik duvarını aşacak o tek kombinasyonu arıyor.
+
+90
+00:06:35,070 --> 00:06:39,530
+Devlet destekli casusluk ağları falan da var tabi sessiz sedasız aylarca veri toplayan.
+
+91
+00:06:39,750 --> 00:06:47,370
+Kesinlikle. Anthropic de işte bu endüstriyel tehditleri fark edebilmek için o teki sorguya değil 30 günlük genel örüntüye bakmak zorundayız diyor.
+
+92
+00:06:47,790 --> 00:06:52,350
+Veriyi model eğitmek için değil sırf bu tehdit haritasını görmek için tuttuklarını iddia ediyorlar.
+
+93
+00:06:52,350 --> 00:07:02,570
+Yani devlet destekli casusluk demişken yapay zekayı kendi karanlık siyasi emelleri için pervasızca kullanan devletler demokratik kurumlar için tam bir kabusa dönüşüyor.
+
+94
+00:07:02,750 --> 00:07:03,770
+Fransa'daki olay gibi.
+
+95
+00:07:04,010 --> 00:07:07,550
+Aynen. Fransa ulusal meclis sitesinin tamamen çökertildiğini gördük.
+
+96
+00:07:07,830 --> 00:07:15,250
+Başbakan Le Corneau çıktı ve Fransa'nın eşi görülmemiş bir yapay zeka destekli saldırı dalgasıyla karşı karşıya olduğunu açıkladı.
+
+97
+00:07:15,510 --> 00:07:16,630
+Çok sert bir uyarıydı bu.
+
+98
+00:07:16,850 --> 00:07:19,150
+Tabii burada kritik bir çizgi çekmemiz lazım.
+
+99
+00:07:19,150 --> 00:07:25,370
+Meclis sitesinin çökertilmesinde bizzat yapay zeka kullanıldığının kesin kanıtı henüz doğrulanmadı.
+
+100
+00:07:25,530 --> 00:07:28,790
+Yani bu şu an için hükümetten gelen doğrulanmamış bir iddia.
+
+101
+00:07:29,350 --> 00:07:33,170
+Yine de başbakanın bunu ortaya atması bile tehlikenin boyutunu gösteriyor bence.
+
+102
+00:07:33,430 --> 00:07:34,150
+Kesinlikle.
+
+103
+00:07:34,530 --> 00:07:39,910
+Eğer devletler yapay zekayı siber savaşta kullanırsa bu endüstriyel ölçekte bir yıkım demek.
+
+104
+00:07:40,350 --> 00:07:47,190
+Yapay zeka insanın haftalarca uğraşacağı sistem açıklarını saniyeler içinde tarayıp binlerce oltalama saldırısı düzenleyebiliyor.
+
+105
+00:07:47,790 --> 00:07:50,670
+Hız ve ölçek insan kapasitesinin çok ötesinde yani.
+
+106
+00:07:50,930 --> 00:07:54,050
+Ve bu saldırıların rotası sadece devlet kurumları da değil.
+
+107
+00:07:54,210 --> 00:07:57,390
+Bizzat bu yapay zeka laboratuvarları da hedeflerin tam merkezinde.
+
+108
+00:07:57,630 --> 00:08:00,270
+Evet, Reuters'ın çok çarpıcı bir iddiası var o konuda.
+
+109
+00:08:00,710 --> 00:08:04,030
+Şirket doğrulamadı ve tek kaynağa dayanıyor ama oldukça önemli.
+
+110
+00:08:04,650 --> 00:08:09,470
+Geçtiğimiz aylarda FBI'in soruşturduğu o Google Gemini 4 kod hırsızlığı olayı vardı ya,
+
+111
+00:08:09,930 --> 00:08:14,190
+tam olarak aynı günlerde Anthropic sistemlerine de sızılmaya çalışılmış diyorlar.
+
+112
+00:08:14,650 --> 00:08:21,270
+Neyse ki Anthropic tarafında kod veya model ağırlığı çalınmamış ama bu eş zamanlı saldırılar pek tesadüf gibi durmuyor.
+
+113
+00:08:21,510 --> 00:08:24,450
+Neden aynı anda hem Google'a hem Anthropic'e saldırıyorlar ki?
+
+114
+00:08:24,650 --> 00:08:27,990
+Çünkü model ağırlıkları dediğimiz şeyin değeri inanılmaz arttı.
+
+115
+00:08:28,110 --> 00:08:33,050
+Bu ağırlıklar milyarlarca parametrelik eğitilmiş bir sinir ağının hafızasıdır, ruhudur aslında.
+
+116
+00:08:33,490 --> 00:08:36,590
+Bugün o dosyalar nükleer fırlatma kodları kadar değerli.
+
+117
+00:08:36,730 --> 00:08:39,750
+Çaldığında direkt rakibin teknolojisine sahip oluyorsun.
+
+118
+00:08:39,750 --> 00:08:47,330
+Sadece sahip olmakla kalmıyorsun. O modeli alıp içindeki tüm güvenlik filtrelerini ve zarar verme engellerini kaldırarak kendi silahına dürüştürebiliyorsun.
+
+119
+00:08:47,550 --> 00:08:54,930
+İşte işin çileden çıkarıcı kısmı da tam burası bence. Yani ortadan nükleer kod değerinde veriler var. Devlet destekli saldırılar var falan.
+
+120
+00:08:55,250 --> 00:08:59,270
+Normalde şirketlerin gelin bizi denetleyin diye sıraya girmesini beklersin değil mi?
+
+121
+00:08:59,390 --> 00:09:01,170
+Beklersin ama pek oralı olmuyorlar.
+
+122
+00:09:01,290 --> 00:09:09,510
+Hiç olmuyorlar. Bugün 31 Aralık. OpenAI, Anthropic, Meta falan Beyaz Saray'da kameralar karşısına geçip gönüllü bir söz vermişti.
+
+123
+00:09:09,750 --> 00:09:13,670
+Dış denetçi tutacağız, bağımsız iç güvenlik ekipleri kuracağız demişlerdi.
+
+124
+00:09:13,830 --> 00:09:15,690
+O taahhüdün son günü bugün.
+
+125
+00:09:15,890 --> 00:09:19,750
+Ve henüz hiçbirinden resmi bir bağımsız denetçi duyurusu gelmedi maalesef.
+
+126
+00:09:19,910 --> 00:09:29,410
+Bu şirketler sahnede vizyon satmayı çok seviyorlar ama iş kapıları açıp şeffaf, gerçek bir bağımsız denetime girmeye gelince nasıl da ölü taklidi yapıyorlar.
+
+127
+00:09:29,670 --> 00:09:31,050
+Bu devasa bir şımarıklık.
+
+128
+00:09:31,310 --> 00:09:36,910
+Bu şeffaflık eksikliği sektör içinden gelen son uyarılarla birleşince durum daha da netleşiyor.
+
+129
+00:09:37,410 --> 00:09:42,730
+Microsoft'un yapay zeka şefi Mustafa Süleyman, 2027 için çok çarpıcı öngörülerde bulundu.
+
+130
+00:09:43,110 --> 00:09:44,650
+Ne diyor 2027 için?
+
+131
+00:09:45,090 --> 00:09:48,590
+İlaç tasarımı ve hastalık teşhisinde çok büyük atılımlar bekliyor.
+
+132
+00:09:48,950 --> 00:09:50,370
+Burası işin aydınlık yüzü.
+
+133
+00:09:50,570 --> 00:10:00,370
+Ama diğer tarafta, kendi işlem maliyetini kendi ödeyen ajanlar veya kritik altyapılara yapılacak siber saldırılar yüzünden ciddi bir kontrol kaybı olayı yaşanacağını söylüyor.
+
+134
+00:10:00,550 --> 00:10:03,750
+Kendi maliyetini ödeyen ajanlar yüzünden kontrolü kaybetmek mi?
+
+135
+00:10:04,330 --> 00:10:08,350
+İçerideki adam bunu derken şirketlerin denetimden kaçması büyük bir tezat gerçekten.
+
+136
+00:10:08,690 --> 00:10:09,230
+Maalesef.
+
+137
+00:10:09,490 --> 00:10:14,390
+Liderlerin gerçeklikle bağı bazen o kadar kopuyor ki insanlığa tamamen tepeden bakmaya başlıyorlar.
+
+138
+00:10:14,750 --> 00:10:19,550
+Meta'nın yapay zeka şefi Alexander Weng'in internete sızan o ses kaydından bahsediyorsun.
+
+139
+00:10:19,730 --> 00:10:20,450
+Aynen öyle.
+
+140
+00:10:20,650 --> 00:10:28,590
+İnsanlar için kullandığı hakaret içeren sözler, yapay zekanın çalışanların yerini alacağını böyle böbürlenerek anlatması falan çok rahatsız ediciydi.
+
+141
+00:10:28,710 --> 00:10:31,110
+Sonra da klasik PR metni devreye girdi tabii.
+
+142
+00:10:31,110 --> 00:10:34,810
+Sözlerim bağlamdan koptu diyerek o zoraki özrünü diledi.
+
+143
+00:10:35,290 --> 00:10:36,630
+Dinleyiciye sormak lazım.
+
+144
+00:10:36,850 --> 00:10:41,690
+Bu trilyon dolarlık gücü elinde tutan teknoloji biraderlerinin kibri size de korkutucu gelmiyor mu?
+
+145
+00:10:41,870 --> 00:10:43,490
+Empatiden tamamen yoksunlar.
+
+146
+00:10:43,550 --> 00:10:47,590
+Kibre ve veri krizlerine rağmen bir yandan da o devasa donanım inşası sürüyor.
+
+147
+00:10:47,850 --> 00:10:48,830
+Kimse frene basmıyor.
+
+148
+00:10:49,170 --> 00:10:51,350
+Google çip üretiminde gaza basmış sanırım.
+
+149
+00:10:51,750 --> 00:10:54,450
+Evet Reuters ve UBS'in öngörülerine göre Google,
+
+150
+00:10:54,890 --> 00:11:00,770
+TSMC aracılığıyla ürettirdiği yapay zeka çiplerinde 2027'de 8.8 milyon adede ulaşacak.
+
+151
+00:11:01,110 --> 00:11:05,730
+Bu da pazar lideri NVIDIA'nın 9 milyonluk harcabini neredeyse yakalayacakları anlamına geliyor.
+
+152
+00:11:06,210 --> 00:11:12,290
+Kağıt üzerinde saf performans olarak NVIDIA hala önde ama Google kendi ekosistemini inanılmaz bir hızla kuruyor.
+
+153
+00:11:12,690 --> 00:11:16,530
+Yani sadece çip adetleri de değil o faturanın ölçeğini aklın alıyor mu senin?
+
+154
+00:11:16,750 --> 00:11:19,970
+Amazon, Alphabet, Meta, Microsoft ve Oracle.
+
+155
+00:11:20,250 --> 00:11:27,530
+Sadece bu 5 şirketin 2027 yılındaki toplam sermaye harcaması tam 1.2 trilyon dolar.
+
+156
+00:11:27,650 --> 00:11:28,950
+İnanılmaz bir rakam gerçekten.
+
+157
+00:11:28,950 --> 00:11:38,710
+S&P 500 endeksindeki geri kalan tüm şirketlerin toplamından daha büyük. Bu adamlar artık yazılım şirketi değil bildiğin kendi yasaları olan dijital kıtalar inşa ediyorlar.
+
+158
+00:11:38,950 --> 00:11:51,070
+Ve bu 1.2 trilyon dolarlık çılgınlık tedarik zincirlerini tamamen absürt kapalı devre finansal ağlara dönüştürüyor. Broadcom'un Oracle'a 15.7 milyar dolar borç vermesi gibi.
+
+159
+00:11:51,310 --> 00:11:54,890
+Broadcom çip tasarımcısı değil miydi neden Oracle'a kredi atıyor ki?
+
+160
+00:11:54,890 --> 00:12:01,350
+Şöyle ki Oracle bu parayla gidip OpenAI'in Halapenyo kodu adlı o ilk özel tasarım çipini satın alabilsin diye.
+
+161
+00:12:01,650 --> 00:12:03,730
+Peki Oracle o çiplerle ne yapacak?
+
+162
+00:12:04,010 --> 00:12:08,390
+Sonra da Oracle o çiplerle kurduğu sunucuları tekrar OpenAI'e kiralayacak.
+
+163
+00:12:08,790 --> 00:12:12,930
+Yani Broadcom kendi tasarladığı çipin üretilmesi için müşteriye kredi açıyor.
+
+164
+00:12:13,210 --> 00:12:18,190
+Çipler OpenAI için kuruluyor. Sonra OpenAI kendi tasarladığı çipi kullanmak için kira ödüyor.
+
+165
+00:12:18,290 --> 00:12:20,250
+Bu bildiğin devasa bir saadet zinciri.
+
+166
+00:12:20,410 --> 00:12:23,890
+Aynen öyle. Herkes birbirinin müşterisi ve alacaklısı durumunda.
+
+167
+00:12:23,890 --> 00:12:34,470
+Üstelik OpenAI yöneticisi Richard Ho, gelecekte işi sadece tasarımda bırakmayıp kendi dev çip fabrikalarını kuracaklarının, yani tam dike entegrasyona geçeceklerinin sinyalini veriyor.
+
+168
+00:12:34,630 --> 00:12:36,050
+Her şeyi içeride çözecekler.
+
+169
+00:12:36,350 --> 00:12:42,650
+Ama tabii siz böyle devasa dijital kıtalar inşa ederken fiziksel dünyada da sismik dalgalar yaratıyorsunuz ister istemez.
+
+170
+00:12:42,970 --> 00:12:47,290
+ABD'nin bu donanım tekelini elinde tutma çabası jeopolitik satırancı tetikliyor.
+
+171
+00:12:47,510 --> 00:12:50,870
+Çin'in yeni ABD çip yasasına tepkisi merak ediliyordu aslında.
+
+172
+00:12:51,170 --> 00:12:53,790
+Beklendiği gibi ilk tepki ölçülü olacak gibi duruyor.
+
+173
+00:12:53,890 --> 00:12:56,890
+Ölçülü mü? Yani masayı bir anda devirmeyecekler mi?
+
+174
+00:12:57,190 --> 00:13:00,550
+Bloomberg kaynaklarına göre Çin nokta atışı uyarılar planlıyor.
+
+175
+00:13:00,870 --> 00:13:10,270
+Tarım alımlarını kısmak, bazı ilaç kısıtlamaları ve özellikle çip üretiminde çok kritik olan itriyum gibi nadir toprak elementlerinin ihracatını sıkılaştırmak gibi.
+
+176
+00:13:10,610 --> 00:13:15,870
+Çin uzun soluklu bir maraton koştuğunun farkında herhalde. Asıl büyük kozlarını hemen harcamak istemiyorlar.
+
+177
+00:13:16,030 --> 00:13:19,790
+Kesinlikle. Bir yandan da inovasyon yarışında kalmaya devam ediyorlar.
+
+178
+00:13:19,790 --> 00:13:24,550
+Ali Baba'nın duyurduğu yeni Qwen Image 3.5 modeli oldukça ilginç mesela.
+
+179
+00:13:24,870 --> 00:13:26,390
+Ne özelliği var bu modelin?
+
+180
+00:13:26,610 --> 00:13:33,530
+Ali Baba diyor ki aynı görseli 100 kereden fazla üst üste düzenleseniz bile resmin geri kalan orijinal kısımları bozulmuyor.
+
+181
+00:13:33,890 --> 00:13:40,490
+Üstelik kapalı ağırlıklı bu modeli 1000 görsel için sadece 0.012 dolar gibi agresif bir fiyattan sunuyorlar.
+
+182
+00:13:40,670 --> 00:13:43,590
+Fiyat çok iyi de benim burada bir itirazım var.
+
+183
+00:13:43,750 --> 00:13:44,210
+Dinliyorum.
+
+184
+00:13:44,210 --> 00:13:52,290
+Bu yüz düzenleme boyunca bozulmuyor iddiası henüz bağımsız araştırmacılar tarafından hiç test edilmedi, doğrulanmadı.
+
+185
+00:13:52,570 --> 00:13:57,510
+Yani şu an sadece kendi PR metinlerine ve gösterişli demolarına dayanarak bunu söylüyorlar.
+
+186
+00:13:57,670 --> 00:13:58,810
+Kesinlikle haklısın.
+
+187
+00:13:59,370 --> 00:14:02,830
+Bağımsız ölçümler yayınlanmadan bu iddialara hep temkinli yaklaşmalıyız.
+
+188
+00:14:03,130 --> 00:14:06,410
+Şirketlerin PR metinlerine her zaman şüpheyle bakmak lazım.
+
+189
+00:14:06,410 --> 00:14:14,410
+Ama işte inovasyon falan derken bu teknolojilerin sıradan bireylerin elinde nasıl asimetrik silahlara dönüştüğüne de bakmamız lazım.
+
+190
+00:14:14,930 --> 00:14:17,290
+İspanya'daki haberi okuyunca gerçekten ürperdim ben.
+
+191
+00:14:17,590 --> 00:14:19,590
+Trafik idaresine yapılan saldırıdan bahsediyorsun.
+
+192
+00:14:19,670 --> 00:14:22,410
+Evet, 21 yaşında bir genç tutuklandı. Neden biliyor musun?
+
+193
+00:14:22,770 --> 00:14:35,210
+Yapay zeka aracı kullanarak İspanya Trafik İdaresi DGT'ye saldırdığı için ve o kadar insanüstü bir işleme acımı üretmiş ki koskoca devlet kurumunun tüm araç tescil kayıt sistemleri tamamen felç olmuş.
+
+194
+00:14:35,210 --> 00:14:40,930
+Siber savaşın artık devasa karargahlardan çıkıp bir gencin dizüstü bilgisayarına indiğini gösteriyor bu.
+
+195
+00:14:41,370 --> 00:14:44,650
+Kurumlar otomasyonun getirdiği bu hıza tamamen hazırlıksız.
+
+196
+00:14:44,830 --> 00:14:46,230
+Gerçekten dehşet verici.
+
+197
+00:14:46,910 --> 00:14:51,430
+İspanya'da trafik sistemi çökerken Çin'de doğrudan paranın kalbine saldırılar oluyor.
+
+198
+00:14:51,850 --> 00:14:57,190
+Çin Kamu Güvenliği Bakanlığı otonom ödeme saldırılarına karşı acil olarak tam 7 yeni önlem açıkladı.
+
+199
+00:14:57,490 --> 00:14:58,630
+Nasıl saldırılar bunlar?
+
+200
+00:14:59,380 --> 00:15:07,370
+Yapay zeka destekli botlar banka dışı ödeme sağlayıcılarının sistemlerindeki boşlukları bulup o milisaniyeler içinde milyonlarca yuan çalmış.
+
+201
+00:15:07,950 --> 00:15:14,610
+Çin'in aldığı önlemler arasında manuel onay şartı, katı transfer limitleri ve uzaktan erişimin tamamen kapatılması var.
+
+202
+00:15:14,750 --> 00:15:16,870
+Ya buradaki mükemmel ironiyi fark ediyor musun?
+
+203
+00:15:17,010 --> 00:15:21,650
+Yıllarca sistemi hızlandırmak için insan faktörünü çıkardık, parayı dijitalleştirdik.
+
+204
+00:15:21,650 --> 00:15:30,150
+Şimdi yapay zekanın hızından o kadar korkuyoruz ki güvenliği sağlamak için sisteme tekrar insan nöbetçiler, butona basacak memurlar falan koyuyoruz.
+
+205
+00:15:30,430 --> 00:15:32,270
+İleri giderken 100 yıl geriye döndük resmen.
+
+206
+00:15:32,510 --> 00:15:33,050
+Çok doğru.
+
+207
+00:15:33,270 --> 00:15:37,730
+İnsanları sisteme geri koymaya çalışırken açık kaynak dünyası da durmuyor maalesef.
+
+208
+00:15:38,090 --> 00:15:44,890
+DGT'yi çökerten sistemlerin nasıl hızla yayıldığını anlamak için son 24 saate çıkan iki modele bakmak yeterli.
+
+209
+00:15:45,070 --> 00:15:46,070
+Ne var yeni çıkan?
+
+210
+00:15:46,070 --> 00:15:55,790
+Çin merkezli OpenBNB Mini CPM O5.5 modelini Apache 2.0 lisansıyla yani tamamen ticari kullanımı açık şekilde yayınladı.
+
+211
+00:15:56,190 --> 00:16:00,650
+Bu model çift yönlü etkileşim kurup internetteki araçları falan kullanabiliyor.
+
+212
+00:16:01,210 --> 00:16:05,230
+Diğer taraftan da Telegram'da TinyASR adlı bir model duyurdu.
+
+213
+00:16:05,490 --> 00:16:06,390
+O ne işe yarıyor?
+
+214
+00:16:06,750 --> 00:16:12,550
+Doğrudan telefon işlemcisinde çevrim dışı çalışan 75 dili destekleyen bir konuşma tanıma modeli.
+
+215
+00:16:13,310 --> 00:16:16,590
+Yalnız Telegram haberi için şunu hemen araya girip eklemeliyim.
+
+216
+00:16:16,750 --> 00:16:24,070
+Kendi yayınladıkları raporlarda hata oranlarının çok düşük olduğunu söylüyorlar ama bağımsız testlerde bu oranların hiç de gerçeği yansıtmadığı ortaya çıktı.
+
+217
+00:16:24,610 --> 00:16:29,170
+Yani Telegram'ın iddialarının fazlasıyla abartılı ve doğrulanmamış olduğunu belirtelim.
+
+218
+00:16:29,350 --> 00:16:31,630
+Haklısın. Bağımsız testler her zaman şart.
+
+219
+00:16:31,830 --> 00:16:35,550
+Tabii buraya kadar hep yazılımlardan işte API'lerden falan bahsettik.
+
+220
+00:16:35,650 --> 00:16:38,630
+Ama bu incelemenin en çarpıcı kısmı şu.
+
+221
+00:16:39,070 --> 00:16:41,690
+Yapay zeka artık sadece ekranda yaşamıyor.
+
+222
+00:16:41,690 --> 00:16:44,710
+Fiziksel dünyada senin benim evimde dolaşmaya başladı.
+
+223
+00:16:44,950 --> 00:16:47,650
+Bir X şirketinin Neo robotundan bahsediyorsun sanırım.
+
+224
+00:16:47,770 --> 00:16:48,550
+Aynen öyle.
+
+225
+00:16:48,850 --> 00:16:54,350
+Bu insansız robot San Francisco'da arkadaşlar ve aile çevresinde gerçek ev teslimatlarına başladı.
+
+226
+00:16:54,630 --> 00:16:57,490
+Eşyaları taşıyor, kapıyı açıyor, evin içinde yürüyor.
+
+227
+00:16:57,690 --> 00:17:02,810
+Evimizde dolaşan otonom robotlar ve internet adımıza banka hesaplarına giren yazılım ajanları.
+
+228
+00:17:03,150 --> 00:17:05,210
+Hayatımızın her hücresine sızıyorlar.
+
+229
+00:17:05,570 --> 00:17:07,430
+İşte tam burada o soru devreye giriyor.
+
+230
+00:17:07,430 --> 00:17:13,110
+Bir robot veya ajan benim adıma işlem yaparken onun yetki sınırlarını kim nasıl kontrol edecek?
+
+231
+00:17:13,290 --> 00:17:17,110
+Yani bu ajan gerçekten benim adıma mı hareket ediyor yoksa hacklendi mi?
+
+232
+00:17:17,530 --> 00:17:20,870
+Entrust şirketi de tam bu sorunu çölmek için dev bir hamle yaptı zaten.
+
+233
+00:17:21,450 --> 00:17:28,350
+Yapay zeka ajanları için yetkilendirme teknolojisi geliştiren İsrailli girişim Plain ID'yi 250 milyon dolara satın aldılar.
+
+234
+00:17:28,550 --> 00:17:29,930
+Bu teknoloji ne yapıyor peki?
+
+235
+00:17:30,350 --> 00:17:33,370
+Sisteme giren bu otonom ajan kimin adına hareket ediyor?
+
+236
+00:17:33,370 --> 00:17:40,870
+Benim hangi verime ulaşmaya yetkisi var ve daha önemlisi neleri yapması yasak, bunu denetleyen bir kimlik kartı sistemi gibi düşünebilirsin.
+
+237
+00:17:41,330 --> 00:17:43,730
+Yetki sınırlarını saniyeler içinde denetliyor yani.
+
+238
+00:17:44,010 --> 00:17:48,130
+Aynen. Ama teknolojinin sınırlarından çok daha büyük bir problemimiz var.
+
+239
+00:17:48,270 --> 00:17:51,270
+Hukuk. Analizimizin de can alıcı noktası burası.
+
+240
+00:17:51,890 --> 00:17:56,290
+Hindistan Merkez Bankası, ülkedeki tüm bankalara sarsıcı bir uyarım etni gönderdi.
+
+241
+00:17:56,470 --> 00:17:57,310
+Uyarıda ne diyor?
+
+242
+00:17:57,310 --> 00:18:04,150
+Diyorlar ki bir yapay zeka ajanı kendi kendine inisiyatif alıp finansal bir hata yaptığında yasal olarak kim sorumlu olacak?
+
+243
+00:18:04,630 --> 00:18:09,890
+Bankalardan sistemlerindeki insan müdahalesi sınırlarını çok net çizgilerle belirlemelerini istiyorlar.
+
+244
+00:18:10,330 --> 00:18:12,530
+Kararı makine mi aldı, insan mı onayladı?
+
+245
+00:18:12,750 --> 00:18:19,810
+Hukuk, teknolojinin bu baş döndürücü hızına yetişmek için çırpınıyor gerçekten ama teknoloji ışık hızında uzaklaşıyor.
+
+246
+00:18:19,810 --> 00:18:29,650
+İşte tam burada, bu karmaşık tabloyu toparlarken sana, yani dinleyicimize, kaynaklarda yazmayan ama tüm bu haritayı birleştiren o kışkırtıcı soruyu sormak istiyorum.
+
+247
+00:18:29,830 --> 00:18:30,670
+Meraklı bekliyorum.
+
+248
+00:18:31,050 --> 00:18:40,710
+21 yaşındaki bir gencin elinde, trafik idaresini çökerten sistemler, evimizde otonom dolaşan robotlar, bankada adımıza bağımsız karar alan ajanlar.
+
+249
+00:18:41,130 --> 00:18:46,350
+Yarın bir gün bu ajanlar telafisi imkansız devasa bir hata yaptığında ne olacak?
+
+250
+00:18:46,350 --> 00:18:56,390
+Senin çalıştığın şirketin veya senin bireysel sigortanın değil, bizzat yapay zekanın, kendi adına zorunlu bir hata sigortası poliçesi satın alması gerekecek mi?
+
+251
+00:18:56,830 --> 00:19:06,010
+Ajanlar kendi işlem maliyetlerini ödeyip, kendi cüzdanlarını yönetecek kadar bağımsızlaşıyorsa, kendi sigorta primlerini de bizzat kendileri ödemek zorunda değiller mi?
+
+252
+00:19:06,270 --> 00:19:09,390
+Üzerine uzun uzun düşünmeye değer bir ufuk çizgisi bu.
+
+253
+00:19:09,770 --> 00:19:15,510
+Teknolojinin, hukukun ve bireysel varoluşumuzun kesiştiği o noktada gerçekten muazzam bir soru bu.
+
+254
+00:19:15,510 --> 00:19:16,830
+kesinlikle düşünmeye değer.
+
+255
+00:19:17,130 --> 00:19:19,690
+Bugünlük bu devasa haritamızın sonuna
+
+256
+00:19:19,690 --> 00:19:21,670
+geldik. Yarın sabah yeni bölümle
+
+257
+00:19:21,670 --> 00:19:23,550
+görüşmek üzere. Görüşmek üzere. Kendinize
+
+258
+00:19:23,550 --> 00:19:25,450
+çok iyi bakın. Programımız Spotify,
+
+259
+00:19:25,750 --> 00:19:27,610
+Apple Podcasts, YouTube, Amazon
+
+260
+00:19:27,610 --> 00:19:29,610
+Music, Deezer ve aklınıza gelebilecek
+
+261
+00:19:29,610 --> 00:19:31,390
+tüm diğer podcast platformlarında
+
+262
+00:19:31,390 --> 00:19:33,670
+yayında. Hangi uygulamadan dinliyorsanız
+
+263
+00:19:33,670 --> 00:19:35,290
+oradan bizi takip etmeyi unutmayın.
+
+264
+00:19:35,510 --> 00:19:37,590
+Bu yayında konuştuğumuz konuların bölüm
+
+265
+00:19:37,590 --> 00:19:39,370
+notlarına ve detaylı kaynaklarına
+
+266
+00:19:39,370 --> 00:19:41,690
+halimiz.derinbay.com
+
+267
+00:19:41,690 --> 00:19:43,650
+adresinden ulaşabilirsiniz. Ve son
+
+268
+00:19:43,650 --> 00:19:45,510
+bir hatırlatma. Bu bölüm yapay
+
+269
+00:19:45,510 --> 00:19:47,830
+zeka yardımıyla hazırlanmıştır. Hoşçakalın.
