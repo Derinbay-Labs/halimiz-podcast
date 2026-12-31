@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:12:12+03:00",
+  "updated": "2026-12-31T23:12:59+03:00",
   "goal": {
     "daily_downloads": 300,
     "regular_listeners": 500,
@@ -390,6 +390,16 @@
       },
       "site_visits": 8,
       "youtube_views": 10
+    },
+    {
+      "date": "2026-12-31",
+      "downloads": 34,
+      "by_app": {
+        "GitHub (ham)": 1500,
+        "OP3 (son veri 30 Ara: son 7 gün 113, son 30 gün 191; uygulama kırılımı Kasım: Apple Podcasts %90, LinkedIn %10)": 191
+      },
+      "site_visits": 7,
+      "youtube_views": 25
     }
   ],
   "followers": [
@@ -736,11 +746,11 @@
     },
     {
       "date": "2026-12-31",
-      "spotify": null,
+      "spotify": 8,
       "apple": null,
-      "youtube": 13,
-      "linkedin": null,
-      "x": null
+      "youtube": 15,
+      "linkedin": 0,
+      "x": 0
     }
   ],
   "episodes": [
@@ -1063,36 +1073,43 @@
       "date": "2026-12-26",
       "title": "26 Aralık: Çin'in çip yasası uyarısı, Bangladeş'te banka saldırıları, BBVA'nın ajan yasağı",
       "downloads_7d": 6,
-      "youtube_views": 0,
+      "youtube_views": 2,
       "shorts_views": 3
     },
     {
       "date": "2026-12-27",
       "title": "27 Aralık: Claude'un veri silmesi, Amazon'un ajan pazarlığı, Çin'in yapay zekâ yasası",
       "downloads_7d": 3,
-      "youtube_views": 14,
+      "youtube_views": 16,
       "shorts_views": 1
     },
     {
       "date": "2026-12-28",
       "title": "28 Aralık: Trump'ın çip yasası kararı, Çin'de ödeme saldırıları, Claude kesintisi",
-      "downloads_7d": 3,
-      "youtube_views": 3,
+      "downloads_7d": 4,
+      "youtube_views": 4,
       "shorts_views": 1
     },
     {
       "date": "2026-12-29",
       "title": "29 Aralık: Claude Desktop'ta gizli tarama, Çin'in yapay zekâ taslağı, OpenAI'da yavaşlama",
-      "downloads_7d": 2,
-      "youtube_views": 14,
+      "downloads_7d": 3,
+      "youtube_views": 17,
       "shorts_views": 13
     },
     {
       "date": "2026-12-30",
       "title": "30 Aralık: Gemini 4 kodu çalındı, beş CEO Kongre'ye, Langlands ispatı iddiası",
-      "downloads_7d": null,
-      "youtube_views": 10,
+      "downloads_7d": 2,
+      "youtube_views": 17,
       "shorts_views": 18
+    },
+    {
+      "date": "2026-12-31",
+      "title": "31 Aralık: NSA'nın şifre uyarısı, Grok–Claude eğitimi iddiası, Fransa'da saldırı dalgası",
+      "downloads_7d": null,
+      "youtube_views": 25,
+      "shorts_views": 0
     }
   ],
   "ads": [],
@@ -1100,44 +1117,44 @@
     {
       "name": "Yayın ajanı",
       "schedule": "Her gün 06:52",
-      "last_run": "2026-12-30T06:54:49+03:00",
+      "last_run": "2026-12-31T06:55:01+03:00",
       "status": "ok",
-      "note": "30 Aralık bölümü feed.xml'de ve release'te (06:54)."
+      "note": "31 Aralık bölümü feed.xml'de ve release'te (06:55)."
     },
     {
       "name": "Transkript + görseller (Actions)",
       "schedule": "Yayından sonra",
-      "last_run": "2026-12-30T07:43:56+03:00",
+      "last_run": "2026-12-31T07:39:10+03:00",
       "status": "ok",
-      "note": "30 Aralık transcript.json depoda; release'te audiogram.mp4 ve quote.png var."
+      "note": "31 Aralık transcript.json depoda; release'te audiogram.mp4 ve quote.png var."
     },
     {
       "name": "İçerik ajanı",
       "schedule": "Her gün 07:36",
-      "last_run": "2026-12-30T07:37:25+03:00",
+      "last_run": "2026-12-31T07:37:43+03:00",
       "status": "ok",
-      "note": "30 Aralık social.json depoda, onay kuyruğu Arşiv'inde bugünün kaydı var."
+      "note": "31 Aralık social.json depoda, onay kuyruğu Arşiv'inde bugünün kaydı var."
     },
     {
       "name": "Dağıtım sabah (LinkedIn + X)",
       "schedule": "Her gün 08:41",
-      "last_run": "2026-12-30T07:44:33+03:00",
+      "last_run": "2026-12-31T07:39:32+03:00",
       "status": "ok",
-      "note": "LinkedIn 07:44'te atıldı (posts.json, Arşiv'de linki yok); X thread Arşiv'de, X akşam 18:00'e zamanlanmıştı."
+      "note": "LinkedIn 07:39'da atıldı (posts.json, Arşiv'de linki yok); X thread Arşiv'de, akşam gönderisi 18:00 için zamanlanmıştı ve profil yayında."
     },
     {
       "name": "Dağıtım öğlen (Shorts + Reels)",
       "schedule": "Her gün 12:37",
-      "last_run": "2026-12-30T07:44:27+03:00",
+      "last_run": "2026-12-31T07:39:26+03:00",
       "status": "ok",
-      "note": "30 Aralık Shorts'u yayında (posts.json, 07:44); Arşiv'e linki yazılmamış."
+      "note": "31 Aralık Shorts'u yayında (posts.json, 07:39); Arşiv'e linki yazılmamış."
     },
     {
       "name": "Ölçüm ajanı",
       "schedule": "Her gün 23:07",
-      "last_run": "2026-12-30T23:12:12+03:00",
+      "last_run": "2026-12-31T23:12:59+03:00",
       "status": "warn",
-      "note": "Boş: Apple (giriş istiyor), reklamlar (Google Ads hesap seçme ekranında biri iptal, ikisi kurulumda, biri başka ürünün; kampanya verisine girilmedi), YouTube abone (iş akışı yazar); OP3 29 Aralık'a kadar; site ziyareti Cloudflare özet ekranından."
+      "note": "Boş: Apple (giriş istiyor), reklamlar (Google Ads hesap seçme ekranında biri iptal, ikisi kurulumda, biri başka ürünün; kampanya verisine girilmedi), YouTube abone (iş akışı yazar); OP3 30 Aralık'a kadar; site ziyareti Cloudflare özet ekranından."
     },
     {
       "name": "Haftalık rapor + reklam önerisi",
