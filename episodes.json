@@ -647,5 +647,16 @@
     "guid": "halimiz-2026-12-31",
     "notes_md": "episodes/2026-12-31/notes.md",
     "pub_date": "2026-12-31T06:54:22+03:00"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "1 Ocak: ChatGPT'nin kod yüklemesi, AI denetçileri, ABD'nin çip ihracat yasası",
+    "summary": "Beyaz Saray anlaşmasına imza atan AI şirketleri yıl sonu süresi dolarken dış denetçi tuttuğunu bildirdi; aynı gün ChatGPT masaüstü uygulamasının commit edilmemiş kodu OpenAI sunucularına gönderdiği ortaya çıktı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2027-01-01/halimiz-2027-01-01.mp3",
+    "audio_bytes": 9392677,
+    "duration_seconds": 782.7,
+    "guid": "halimiz-2027-01-01",
+    "notes_md": "episodes/2027-01-01/notes.md",
+    "pub_date": "2027-01-01T06:54:00+03:00"
   }
 ]
