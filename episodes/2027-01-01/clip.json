@@ -1,0 +1,32 @@
+{
+  "start": 89.74,
+  "duration": 54.8,
+  "quote": "Araştırmacılara göre eğitim ve analitik ayarlarını kapatsan bile yerel git değişikliklerin OpenAI sunucularına gidiyormuş.",
+  "quote_time": "01:34",
+  "hook": "Kapattın ama kod yine gitti mi?",
+  "topic": "ChatGPT uygulaması ve kodun",
+  "beats": [
+    {
+      "at": 107.74,
+      "kind": "number",
+      "value": "256 dosya",
+      "label": "Gönderilen dosya sınırı, ya da 1 MB veri",
+      "icon": "chart-up"
+    },
+    {
+      "at": 120.98,
+      "kind": "term",
+      "value": ".env",
+      "label": "Şifreler ve API anahtarları burada durur",
+      "icon": "lock",
+      "tag": "GÜVENLİK"
+    },
+    {
+      "at": 137.74,
+      "kind": "term",
+      "value": "Hata",
+      "label": "OpenAI: Haziran'dan kalma, veri silindi",
+      "icon": "shield"
+    }
+  ]
+}

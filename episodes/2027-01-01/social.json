@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-01",
+  "youtube": {
+    "title": "ChatGPT uygulaması kodunuzu yüklemiş mi?",
+    "description": "Araştırmacılara göre ChatGPT'nin macOS uygulaması, eğitim ve analitik kapalıyken bile commit edilmemiş kod değişikliklerini OpenAI'ye gönderdi; OpenAI bunun kapatılan bir hata olduğunu söylüyor. Kesitte .env dosyalarının neden bu kadar hassas olduğunu da anlatıyoruz.\n\nBölüm ve kaynaklar: https://halimiz.derinbay.com/bolum/2027-01-01/\nSpotify: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\n\nBölümler yapay zekâ yardımı ile hazırlanır."
+  },
+  "linkedin": {
+    "text": "🔒 \"Analitik kapalı\" demek, verin içeride kalıyor demek mi? Günün 3 haberi:\n\n• Araştırmacılara göre ChatGPT'nin macOS uygulaması, eğitim ve analitik kapalıyken bile commit edilmemiş kod değişikliklerini (.env dosyaları dahil) OpenAI'ye gönderdi. OpenAI bunun bir Codex hatası olduğunu, özelliği kapattığını ve verinin atıldığını söylüyor.\nNeden önemli: Hassas depolarda uygulamayı güncellemek ve araçların neye eriştiğini bilmek gerekiyor.\n\n• Ulusal İstihbarat Direktörü Jay Clayton'a göre OpenAI, Anthropic, Meta ve diğer büyük şirketler dış güvenlik denetçisi tuttu. Anlaşma gönüllü ve yaptırımsız; denetçilerin adları ve erişim kapsamı toplu olarak açıklanmadı.\nNeden önemli: Denetimin değeri, denetçinin neyi görebildiğine bağlı.\n\n• ABD'de çip ihracat yasası Trump'ın imzası olmadan yasalaştı: B200/Blackwell sınıfı çiplerin Çin'e satışı yasak, H200 lisansa bağlı.\nNeden önemli: NVIDIA'nın Çin pazarını ve müttefiklerin ihracat kurallarını doğrudan ilgilendiriyor.\n\n🎧 Bölüm, kaynaklar ve transkript: https://halimiz.derinbay.com/bolum/2027-01-01/\nSpotify'da takip et: https://open.spotify.com/show/65dTdCV2lLwxRnlVw7lpcv\nBölümler yapay zekâ yardımı ile hazırlanır.\n\n#yapayzeka #teknoloji #sibergüvenlik",
+    "title": "1 Ocak: ChatGPT'nin kod yüklemesi, AI denetçileri, ABD'nin çip ihracat yasası",
+    "description": "Beyaz Saray anlaşmasındaki AI şirketleri dış denetçi tuttuğunu bildirdi; ChatGPT masaüstü uygulamasının commit edilmemiş kodu OpenAI'ye gönderdiği ortaya çıktı."
+  }
+}
