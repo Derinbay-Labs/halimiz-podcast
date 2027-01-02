@@ -658,5 +658,16 @@
     "guid": "halimiz-2027-01-01",
     "notes_md": "episodes/2027-01-01/notes.md",
     "pub_date": "2027-01-01T06:54:00+03:00"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "2 Ocak: Anthropic'in sohbet başlığı özrü, Çin'in yapay zekâ yasa taslağı, Grok 5 betası",
+    "summary": "Anthropic, Claude sohbet başlıklarını iki buçuk yıl boyunca istemeden bir dolandırıcılık önleme firmasına gönderdiğini kabul edip özür diledi; Çin’in yapay zekâ yasa taslağının tam metni yayımlandı ve Grok 5 betaya açıldı.",
+    "audio_url": "https://github.com/Derinbay-Labs/halimiz-podcast/releases/download/2027-01-02/halimiz-2027-01-02.mp3",
+    "audio_bytes": 8176416,
+    "duration_seconds": 681.3,
+    "guid": "halimiz-2027-01-02",
+    "notes_md": "episodes/2027-01-02/notes.md",
+    "pub_date": "2027-01-02T06:57:31+03:00"
   }
 ]
