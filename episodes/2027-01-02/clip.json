@@ -1,0 +1,38 @@
+{
+  "start": 27.34,
+  "duration": 54.7,
+  "quote": "Mektubu postalamak için zarfa koyuyorsun ama en derin sırlarını yanlışlıkla zarfın dışına yazıyorsun.",
+  "quote_time": "01:16",
+  "hook": "Sohbet başlığın nereye gitti?",
+  "topic": "Anthropic'in özrü",
+  "beats": [
+    {
+      "at": 41.82,
+      "kind": "number",
+      "value": "2,5 yıl",
+      "label": "Haziran 2024 – Aralık 2026 arası",
+      "icon": "clock"
+    },
+    {
+      "at": 52.18,
+      "kind": "term",
+      "value": "Sift",
+      "label": "Dolandırıcılık önleme firması",
+      "icon": "shield"
+    },
+    {
+      "at": 67.6,
+      "kind": "term",
+      "value": "Komut kaydı",
+      "label": "Prompt logging: yazdıklarının kaydı",
+      "icon": "lock",
+      "tag": "GİZLİLİK"
+    }
+  ],
+  "captions": [
+    {
+      "at": 48.8,
+      "text": "Claude sohbet başlıklarını Sift adlı bir firmaya göndermiş."
+    }
+  ]
+}
